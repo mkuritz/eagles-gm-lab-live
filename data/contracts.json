@@ -330,7 +330,7 @@
    "is_active": true,
    "otc_id": 13212,
    "player": "Markel Bell",
-   "position": "LT",
+   "position": "RT",
    "team": "Eagles",
    "value": 7.361,
    "year_signed": 2026,
@@ -386,7 +386,7 @@
    "is_active": true,
    "otc_id": 10889,
    "player": "Tyler Steen",
-   "position": "RT",
+   "position": "RG",
    "team": "Eagles",
    "value": 5.75,
    "year_signed": 2023,
@@ -498,7 +498,7 @@
    "is_active": true,
    "otc_id": 11366,
    "player": "John Ojukwu",
-   "position": "RT",
+   "position": "LT",
    "team": "Eagles",
    "value": 2.405,
    "year_signed": 2026,
@@ -736,7 +736,7 @@
    "is_active": true,
    "otc_id": 12775,
    "player": "Willie Lampkin",
-   "position": "RG",
+   "position": "LG",
    "team": "Eagles",
    "value": 2.995,
    "year_signed": 2025,
@@ -1009,5 +1009,5 @@
    "years": 1
   }
  ],
- "updated": "2026-11-26T13:05:56-05:00"
+ "updated": "2026-11-30T07:00:50-05:00"
 }

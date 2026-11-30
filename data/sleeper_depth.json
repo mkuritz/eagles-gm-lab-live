@@ -507,18 +507,18 @@
   {
    "depthOrder": 2,
    "depthPos": "TE",
-   "espnId": 15835,
+   "espnId": null,
    "injury": null,
-   "name": "Zach Ertz",
+   "name": "Eli Stowers",
    "pos": "TE",
    "status": "Active"
   },
   {
    "depthOrder": 3,
    "depthPos": "TE",
-   "espnId": null,
+   "espnId": 15835,
    "injury": null,
-   "name": "Eli Stowers",
+   "name": "Zach Ertz",
    "pos": "TE",
    "status": "Active"
   },
@@ -730,5 +730,5 @@
    "status": "Active"
   }
  ],
- "updated": "2026-11-28T07:00:56-05:00"
+ "updated": "2026-11-30T07:00:50-05:00"
 }
