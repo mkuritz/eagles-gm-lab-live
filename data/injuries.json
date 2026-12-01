@@ -3,26 +3,6 @@
   "live": true,
   "players": [
    {
-    "espnId": "4240585",
-    "gameStatus": "Out",
-    "gsisId": null,
-    "injury": null,
-    "name": "AJ Epenesa",
-    "pos": "DE",
-    "practice": "",
-    "statusDate": "2026-11-26T20:14Z"
-   },
-   {
-    "espnId": "4696203",
-    "gameStatus": "Out",
-    "gsisId": null,
-    "injury": null,
-    "name": "Ajani Cornelius",
-    "pos": "OT",
-    "practice": "",
-    "statusDate": "2026-11-26T20:14Z"
-   },
-   {
     "espnId": "4250510",
     "gameStatus": "IR",
     "gsisId": null,
@@ -35,22 +15,12 @@
    {
     "espnId": "4257591",
     "gameStatus": "Out",
-    "gsisId": "00-0038116",
-    "injury": "Oblique",
-    "name": "Arnold Ebiketie",
-    "pos": "LB",
-    "practice": "Did Not Participate In Practice",
-    "statusDate": "2026-11-25T22:25Z"
-   },
-   {
-    "espnId": "4879250",
-    "gameStatus": "Out",
     "gsisId": null,
     "injury": null,
-    "name": "Cole Payton",
-    "pos": "QB",
+    "name": "Arnold Ebiketie",
+    "pos": "LB",
     "practice": "",
-    "statusDate": "2026-11-26T20:20Z"
+    "statusDate": "2026-11-30T16:33Z"
    },
    {
     "espnId": "4682618",
@@ -65,31 +35,21 @@
    {
     "espnId": "3121023",
     "gameStatus": "Questionable",
-    "gsisId": "00-0034351",
-    "injury": "Shin",
-    "name": "Dallas Goedert",
-    "pos": "TE",
-    "practice": "Full Participation in Practice",
-    "statusDate": "2026-11-27T02:30Z"
-   },
-   {
-    "espnId": "4360238",
-    "gameStatus": "Questionable",
     "gsisId": null,
     "injury": null,
-    "name": "Dameon Pierce",
-    "pos": "RB",
+    "name": "Dallas Goedert",
+    "pos": "TE",
     "practice": "",
-    "statusDate": "2026-11-07T00:38Z"
+    "statusDate": "2026-11-27T02:30Z"
    },
    {
     "espnId": "4241478",
     "gameStatus": "Questionable",
-    "gsisId": "00-0036912",
-    "injury": "Hamstring",
+    "gsisId": null,
+    "injury": null,
     "name": "DeVonta Smith",
     "pos": "WR",
-    "practice": "Full Participation in Practice",
+    "practice": "",
     "statusDate": "2026-11-27T02:39Z"
    },
    {
@@ -111,16 +71,6 @@
     "pos": "DT",
     "practice": "",
     "statusDate": "2026-11-27T00:46Z"
-   },
-   {
-    "espnId": "4241374",
-    "gameStatus": "Out",
-    "gsisId": null,
-    "injury": null,
-    "name": "Grant Calcaterra",
-    "pos": "TE",
-    "practice": "",
-    "statusDate": "2026-11-26T20:14Z"
    },
    {
     "espnId": "4040715",
@@ -145,12 +95,12 @@
    {
     "espnId": "2971027",
     "gameStatus": "Out",
-    "gsisId": "00-0032580",
-    "injury": "Ankle",
+    "gsisId": null,
+    "injury": null,
     "name": "Jonathan Jones",
     "pos": "CB",
-    "practice": "Did Not Participate In Practice",
-    "statusDate": "2026-11-25T22:23Z"
+    "practice": "",
+    "statusDate": "2026-11-30T16:33Z"
    },
    {
     "espnId": "3139368",
@@ -165,11 +115,11 @@
    {
     "espnId": "3929630",
     "gameStatus": "Questionable",
-    "gsisId": "00-0034844",
-    "injury": "Neck",
+    "gsisId": null,
+    "injury": null,
     "name": "Saquon Barkley",
     "pos": "RB",
-    "practice": "Full Participation in Practice",
+    "practice": "",
     "statusDate": "2026-11-26T22:49Z"
    },
    {
@@ -223,7 +173,7 @@
     "statusDate": "2026-11-22T00:14Z"
    }
   ],
-  "week": 12
+  "week": null
  },
- "updated": "2026-11-27T07:00:58-05:00"
+ "updated": "2026-12-01T07:01:32-05:00"
 }

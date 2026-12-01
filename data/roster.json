@@ -58,8 +58,8 @@
    "exp": 5,
    "group": "offense",
    "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4241374.png",
-   "injury": "Out",
-   "injuryDate": "2026-11-26T20:14Z",
+   "injury": null,
+   "injuryDate": null,
    "jersey": "81",
    "name": "Grant Calcaterra",
    "pos": "TE",
@@ -84,9 +84,9 @@
    "exp": 2,
    "group": "offense",
    "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4696203.png",
-   "injury": "Out",
-   "injuryDate": "2026-11-26T20:14Z",
-   "jersey": "65",
+   "injury": null,
+   "injuryDate": null,
+   "jersey": "74",
    "name": "Ajani Cornelius",
    "pos": "OT",
    "status": "Active"
@@ -222,19 +222,6 @@
    "status": "Active"
   },
   {
-   "age": 28,
-   "espnId": "4241555",
-   "exp": 6,
-   "group": "offense",
-   "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4241555.png",
-   "injury": null,
-   "injuryDate": null,
-   "jersey": "38",
-   "name": "Elijah Mitchell",
-   "pos": "RB",
-   "status": "Active"
-  },
-  {
    "age": 26,
    "espnId": "4372414",
    "exp": 6,
@@ -292,24 +279,11 @@
    "exp": 0,
    "group": "offense",
    "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4879250.png",
-   "injury": "Out",
-   "injuryDate": "2026-11-26T20:20Z",
+   "injury": null,
+   "injuryDate": null,
    "jersey": "18",
    "name": "Cole Payton",
    "pos": "QB",
-   "status": "Active"
-  },
-  {
-   "age": 26,
-   "espnId": "4360238",
-   "exp": 5,
-   "group": "offense",
-   "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4360238.png",
-   "injury": "Questionable",
-   "injuryDate": "2026-11-07T00:38Z",
-   "jersey": "39",
-   "name": "Dameon Pierce",
-   "pos": "RB",
    "status": "Active"
   },
   {
@@ -436,7 +410,7 @@
    "group": "defense",
    "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4257591.png",
    "injury": "Out",
-   "injuryDate": "2026-11-25T22:25Z",
+   "injuryDate": "2026-11-30T16:33Z",
    "jersey": "17",
    "name": "Arnold Ebiketie",
    "pos": "LB",
@@ -448,10 +422,10 @@
    "exp": 7,
    "group": "defense",
    "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4240585.png",
-   "injury": "Out",
-   "injuryDate": "2026-11-26T20:14Z",
+   "injury": null,
+   "injuryDate": null,
    "jersey": "57",
-   "name": "AJ Epenesa",
+   "name": "A.J. Epenesa",
    "pos": "DE",
    "status": "Active"
   },
@@ -508,33 +482,20 @@
    "status": "Active"
   },
   {
-   "age": 24,
-   "espnId": "5165139",
-   "exp": 0,
-   "group": "defense",
-   "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/5165139.png",
-   "injury": null,
-   "injuryDate": null,
-   "jersey": "50",
-   "name": "Keyshawn James-Newby",
-   "pos": "LB",
-   "status": "Active"
-  },
-  {
    "age": 33,
    "espnId": "2971027",
    "exp": 11,
    "group": "defense",
    "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/2971027.png",
    "injury": "Out",
-   "injuryDate": "2026-11-25T22:23Z",
+   "injuryDate": "2026-11-30T16:33Z",
    "jersey": "31",
    "name": "Jonathan Jones",
    "pos": "CB",
    "status": "Active"
   },
   {
-   "age": 24,
+   "age": 25,
    "espnId": "4689651",
    "exp": 2,
    "group": "defense",
@@ -609,19 +570,6 @@
    "jersey": "97",
    "name": "Moro Ojomo",
    "pos": "DT",
-   "status": "Active"
-  },
-  {
-   "age": 26,
-   "espnId": "4567535",
-   "exp": null,
-   "group": "defense",
-   "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4567535.png",
-   "injury": null,
-   "injuryDate": null,
-   "jersey": "45",
-   "name": "Anfernee Orji",
-   "pos": "LB",
    "status": "Active"
   },
   {
@@ -840,9 +788,22 @@
    "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4883090.png",
    "injury": null,
    "injuryDate": null,
-   "jersey": null,
+   "jersey": "73",
    "name": "Kiran Amegadjie",
    "pos": "OT",
+   "status": "Practice Squad"
+  },
+  {
+   "age": 26,
+   "espnId": "4572675",
+   "exp": 0,
+   "group": "practiceSquad",
+   "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4572675.png",
+   "injury": null,
+   "injuryDate": null,
+   "jersey": "64",
+   "name": "Evan Beerntsen",
+   "pos": "G",
    "status": "Practice Squad"
   },
   {
@@ -866,7 +827,7 @@
    "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4257580.png",
    "injury": null,
    "injuryDate": null,
-   "jersey": null,
+   "jersey": "21",
    "name": "Christian Braswell",
    "pos": "CB",
    "status": "Practice Squad"
@@ -892,22 +853,74 @@
    "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4035666.png",
    "injury": null,
    "injuryDate": null,
-   "jersey": null,
+   "jersey": "77",
    "name": "Leki Fotu",
    "pos": "DT",
    "status": "Practice Squad"
   },
   {
+   "age": 24,
+   "espnId": "5165139",
+   "exp": 0,
+   "group": "practiceSquad",
+   "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/5165139.png",
+   "injury": null,
+   "injuryDate": null,
+   "jersey": "50",
+   "name": "Keyshawn James-Newby",
+   "pos": "LB",
+   "status": "Practice Squad"
+  },
+  {
+   "age": 24,
+   "espnId": "4430814",
+   "exp": 1,
+   "group": "practiceSquad",
+   "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4430814.png",
+   "injury": null,
+   "injuryDate": null,
+   "jersey": "75",
+   "name": "Jake Majors",
+   "pos": "C",
+   "status": "Practice Squad"
+  },
+  {
+   "age": 28,
+   "espnId": "4241555",
+   "exp": 6,
+   "group": "practiceSquad",
+   "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4241555.png",
+   "injury": null,
+   "injuryDate": null,
+   "jersey": "38",
+   "name": "Elijah Mitchell",
+   "pos": "RB",
+   "status": "Practice Squad"
+  },
+  {
    "age": 26,
    "espnId": "4567134",
-   "exp": null,
+   "exp": 5,
    "group": "practiceSquad",
    "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4567134.png",
    "injury": null,
    "injuryDate": null,
-   "jersey": null,
+   "jersey": "79",
    "name": "Evan Neal",
    "pos": "G",
+   "status": "Practice Squad"
+  },
+  {
+   "age": 26,
+   "espnId": "4567535",
+   "exp": 3,
+   "group": "practiceSquad",
+   "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4567535.png",
+   "injury": null,
+   "injuryDate": null,
+   "jersey": "45",
+   "name": "Anfernee Orji",
+   "pos": "LB",
    "status": "Practice Squad"
   },
   {
@@ -931,7 +944,7 @@
    "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4428396.png",
    "injury": null,
    "injuryDate": null,
-   "jersey": null,
+   "jersey": "47",
    "name": "Hayden Rucci",
    "pos": "TE",
    "status": "Practice Squad"
@@ -944,7 +957,7 @@
    "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4613050.png",
    "injury": null,
    "injuryDate": null,
-   "jersey": null,
+   "jersey": "84",
    "name": "Quentin Skinner",
    "pos": "WR",
    "status": "Practice Squad"
@@ -989,5 +1002,5 @@
    "status": "Practice Squad"
   }
  ],
- "updated": "2026-11-29T07:00:57-05:00"
+ "updated": "2026-12-01T07:01:32-05:00"
 }

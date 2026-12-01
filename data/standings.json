@@ -265,6 +265,18 @@
    "w": 7
   },
   {
+   "abbr": "CAR",
+   "conf": "NFC",
+   "l": 5,
+   "name": "Carolina Panthers",
+   "pa": 289,
+   "pf": 292,
+   "seed": "4",
+   "streak": "W3",
+   "t": 0,
+   "w": 6
+  },
+  {
    "abbr": "GB",
    "conf": "NFC",
    "l": 5,
@@ -287,18 +299,6 @@
    "streak": "L1",
    "t": 0,
    "w": 6
-  },
-  {
-   "abbr": "CAR",
-   "conf": "NFC",
-   "l": 5,
-   "name": "Carolina Panthers",
-   "pa": 269,
-   "pf": 254,
-   "seed": "4",
-   "streak": "W2",
-   "t": 0,
-   "w": 5
   },
   {
    "abbr": "WSH",
@@ -339,12 +339,12 @@
   {
    "abbr": "TB",
    "conf": "NFC",
-   "l": 7,
+   "l": 8,
    "name": "Tampa Bay Buccaneers",
-   "pa": 209,
-   "pf": 223,
+   "pa": 247,
+   "pf": 243,
    "seed": "13",
-   "streak": "L2",
+   "streak": "L3",
    "t": 0,
    "w": 3
   },
@@ -385,5 +385,5 @@
    "w": 3
   }
  ],
- "updated": "2026-11-30T07:00:46-05:00"
+ "updated": "2026-12-01T07:01:32-05:00"
 }
