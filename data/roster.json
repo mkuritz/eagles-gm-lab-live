@@ -40,19 +40,6 @@
    "status": "Active"
   },
   {
-   "age": 22,
-   "espnId": "4685279",
-   "exp": 2,
-   "group": "offense",
-   "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4685279.png",
-   "injury": null,
-   "injuryDate": null,
-   "jersey": "30",
-   "name": "Jaydon Blue",
-   "pos": "RB",
-   "status": "Active"
-  },
-  {
    "age": 27,
    "espnId": "4241374",
    "exp": 5,
@@ -217,7 +204,7 @@
    "injury": null,
    "injuryDate": null,
    "jersey": "14",
-   "name": "Joe Milton",
+   "name": "Joe Milton III",
    "pos": "QB",
    "status": "Active"
   },
@@ -409,8 +396,8 @@
    "exp": 5,
    "group": "defense",
    "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4257591.png",
-   "injury": "Out",
-   "injuryDate": "2026-11-30T16:33Z",
+   "injury": "Questionable",
+   "injuryDate": "2026-12-01T12:33Z",
    "jersey": "17",
    "name": "Arnold Ebiketie",
    "pos": "LB",
@@ -487,8 +474,8 @@
    "exp": 11,
    "group": "defense",
    "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/2971027.png",
-   "injury": "Out",
-   "injuryDate": "2026-11-30T16:33Z",
+   "injury": "Questionable",
+   "injuryDate": "2026-12-01T12:33Z",
    "jersey": "31",
    "name": "Jonathan Jones",
    "pos": "CB",
@@ -794,19 +781,6 @@
    "status": "Practice Squad"
   },
   {
-   "age": 26,
-   "espnId": "4572675",
-   "exp": 0,
-   "group": "practiceSquad",
-   "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4572675.png",
-   "injury": null,
-   "injuryDate": null,
-   "jersey": "64",
-   "name": "Evan Beerntsen",
-   "pos": "G",
-   "status": "Practice Squad"
-  },
-  {
    "age": 22,
    "espnId": "5344966",
    "exp": 0,
@@ -882,19 +856,6 @@
    "jersey": "75",
    "name": "Jake Majors",
    "pos": "C",
-   "status": "Practice Squad"
-  },
-  {
-   "age": 28,
-   "espnId": "4241555",
-   "exp": 6,
-   "group": "practiceSquad",
-   "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4241555.png",
-   "injury": null,
-   "injuryDate": null,
-   "jersey": "38",
-   "name": "Elijah Mitchell",
-   "pos": "RB",
    "status": "Practice Squad"
   },
   {
@@ -1002,5 +963,5 @@
    "status": "Practice Squad"
   }
  ],
- "updated": "2026-12-01T07:01:32-05:00"
+ "updated": "2026-12-02T07:00:55-05:00"
 }
