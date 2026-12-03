@@ -19,38 +19,38 @@
     "injury": "Oblique",
     "name": "Arnold Ebiketie",
     "pos": "LB",
-    "practice": "Did Not Participate In Practice",
+    "practice": "Limited Participation in Practice",
     "statusDate": "2026-12-01T12:33Z"
    },
    {
     "espnId": "4682618",
     "gameStatus": "Questionable",
-    "gsisId": null,
-    "injury": null,
+    "gsisId": "00-0039841",
+    "injury": "Concussion",
     "name": "Cooper DeJean",
     "pos": "CB",
-    "practice": "",
-    "statusDate": "2026-11-26T22:08Z"
+    "practice": "Limited Participation in Practice",
+    "statusDate": "2026-12-03T01:58Z"
    },
    {
     "espnId": "3121023",
     "gameStatus": "Doubtful",
     "gsisId": "00-0034351",
-    "injury": "Shin",
+    "injury": "Shoulder",
     "name": "Dallas Goedert",
     "pos": "TE",
-    "practice": "Full Participation in Practice",
+    "practice": "Did Not Participate In Practice",
     "statusDate": "2026-12-02T18:26Z"
    },
    {
     "espnId": "4241478",
     "gameStatus": "Questionable",
     "gsisId": "00-0036912",
-    "injury": "Hamstring",
+    "injury": "Glute",
     "name": "DeVonta Smith",
     "pos": "WR",
-    "practice": "Full Participation in Practice",
-    "statusDate": "2026-12-02T23:06Z"
+    "practice": "Did Not Participate In Practice",
+    "statusDate": "2026-12-02T20:08Z"
    },
    {
     "espnId": "4428850",
@@ -65,11 +65,11 @@
    {
     "espnId": "4567802",
     "gameStatus": "Questionable",
-    "gsisId": null,
-    "injury": null,
+    "gsisId": "00-0040587",
+    "injury": "Heel",
     "name": "Drew Kendall",
     "pos": "C",
-    "practice": "",
+    "practice": "Limited Participation in Practice",
     "statusDate": "2026-12-02T22:53Z"
    },
    {
@@ -100,26 +100,26 @@
     "name": "Jonathan Jones",
     "pos": "CB",
     "practice": "Did Not Participate In Practice",
-    "statusDate": "2026-12-01T12:33Z"
+    "statusDate": "2026-12-03T01:59Z"
    },
    {
     "espnId": "3139368",
     "gameStatus": "Questionable",
-    "gsisId": null,
-    "injury": null,
+    "gsisId": "00-0034993",
+    "injury": "Foot",
     "name": "Marcus Epps",
     "pos": "S",
-    "practice": "",
-    "statusDate": "2026-11-27T00:13Z"
+    "practice": "Did Not Participate In Practice",
+    "statusDate": "2026-12-03T01:54Z"
    },
    {
     "espnId": "5219831",
     "gameStatus": "Questionable",
-    "gsisId": null,
-    "injury": null,
+    "gsisId": "00-0041554",
+    "injury": "Illness",
     "name": "Markel Bell",
     "pos": "OT",
-    "practice": "",
+    "practice": "Did Not Participate In Practice",
     "statusDate": "2026-12-02T22:52Z"
    },
    {
@@ -129,7 +129,7 @@
     "injury": "Abdomen",
     "name": "Michael Carter II",
     "pos": "CB",
-    "practice": "Full Participation in Practice",
+    "practice": "Limited Participation in Practice",
     "statusDate": "2026-12-02T22:53Z"
    },
    {
@@ -139,7 +139,7 @@
     "injury": "Neck",
     "name": "Saquon Barkley",
     "pos": "RB",
-    "practice": "Full Participation in Practice",
+    "practice": "Limited Participation in Practice",
     "statusDate": "2026-12-02T22:59Z"
    },
    {
@@ -155,11 +155,11 @@
    {
     "espnId": "4429013",
     "gameStatus": "IR",
-    "gsisId": null,
-    "injury": null,
+    "gsisId": "00-0038555",
+    "injury": "Abdomen",
     "name": "Tank Bigsby",
     "pos": "RB",
-    "practice": "",
+    "practice": "Limited Participation in Practice",
     "statusDate": "2026-12-02T23:35Z"
    },
    {
@@ -213,7 +213,7 @@
     "statusDate": "2026-11-22T00:14Z"
    }
   ],
-  "week": 12
+  "week": 13
  },
- "updated": "2026-12-02T19:05:49-05:00"
+ "updated": "2026-12-03T07:02:04-05:00"
 }

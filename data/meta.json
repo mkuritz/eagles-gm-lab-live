@@ -1,58 +1,58 @@
 {
- "lastRun": "2026-12-02T19:05:49-05:00",
+ "lastRun": "2026-12-03T07:02:07-05:00",
  "sources": {
   "contracts.json": {
    "error": null,
    "label": "Public contract data",
    "lastAttempt": "2026-11-08T07:06:18-05:00",
-   "lastChange": "2026-11-30T07:00:50-05:00",
-   "lastSuccess": "2026-12-02T07:00:59-05:00",
+   "lastChange": "2026-12-03T07:02:07-05:00",
+   "lastSuccess": "2026-12-03T07:02:07-05:00",
    "ok": true
   },
   "depth.json": {
    "error": null,
    "label": "Public depth charts",
    "lastAttempt": "2026-11-08T07:04:18-05:00",
-   "lastChange": "2026-12-02T07:00:58-05:00",
-   "lastSuccess": "2026-12-02T07:00:58-05:00",
+   "lastChange": "2026-12-03T07:02:06-05:00",
+   "lastSuccess": "2026-12-03T07:02:06-05:00",
    "ok": true
   },
   "injuries.json": {
    "error": null,
    "label": "Same-day injury statuses (+ official report notes)",
-   "lastChange": "2026-12-02T19:05:49-05:00",
-   "lastSuccess": "2026-12-02T19:05:49-05:00",
+   "lastChange": "2026-12-03T07:02:04-05:00",
+   "lastSuccess": "2026-12-03T07:02:04-05:00",
    "ok": true
   },
   "roster.json": {
    "error": null,
    "label": "League team roster",
-   "lastChange": "2026-12-02T07:00:55-05:00",
-   "lastSuccess": "2026-12-02T07:00:55-05:00",
+   "lastChange": "2026-12-03T07:02:03-05:00",
+   "lastSuccess": "2026-12-03T07:02:03-05:00",
    "ok": true
   },
   "schedule.json": {
    "error": null,
    "label": "League team schedule",
    "lastChange": "2026-11-26T22:01:09-05:00",
-   "lastSuccess": "2026-12-02T07:00:55-05:00",
+   "lastSuccess": "2026-12-03T07:02:03-05:00",
    "ok": true
   },
   "sleeper_depth.json": {
    "error": null,
    "label": "Second depth source (backup, max 1/day)",
-   "lastChange": "2026-12-02T07:00:59-05:00",
-   "lastSuccess": "2026-12-02T07:00:59-05:00",
+   "lastChange": "2026-12-03T07:02:07-05:00",
+   "lastSuccess": "2026-12-03T07:02:07-05:00",
    "ok": true
   },
   "standings.json": {
    "error": null,
    "label": "League standings",
    "lastChange": "2026-12-01T07:01:32-05:00",
-   "lastSuccess": "2026-12-02T07:00:55-05:00",
+   "lastSuccess": "2026-12-03T07:02:03-05:00",
    "ok": true
   }
  },
  "timezone": "America/New_York",
- "updated": "2026-12-02T19:05:49-05:00"
+ "updated": "2026-12-03T07:02:07-05:00"
 }
