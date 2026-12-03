@@ -50,7 +50,7 @@
     "name": "DeVonta Smith",
     "pos": "WR",
     "practice": "Full Participation in Practice",
-    "statusDate": "2026-11-27T02:39Z"
+    "statusDate": "2026-12-02T23:06Z"
    },
    {
     "espnId": "4428850",
@@ -63,14 +63,14 @@
     "statusDate": "2026-11-21T21:09Z"
    },
    {
-    "espnId": "4429731",
+    "espnId": "4567802",
     "gameStatus": "Questionable",
     "gsisId": null,
     "injury": null,
-    "name": "Gabe Hall",
-    "pos": "DT",
+    "name": "Drew Kendall",
+    "pos": "C",
     "practice": "",
-    "statusDate": "2026-11-27T00:46Z"
+    "statusDate": "2026-12-02T22:53Z"
    },
    {
     "espnId": "4040715",
@@ -113,6 +113,26 @@
     "statusDate": "2026-11-27T00:13Z"
    },
    {
+    "espnId": "5219831",
+    "gameStatus": "Questionable",
+    "gsisId": null,
+    "injury": null,
+    "name": "Markel Bell",
+    "pos": "OT",
+    "practice": "",
+    "statusDate": "2026-12-02T22:52Z"
+   },
+   {
+    "espnId": "4240456",
+    "gameStatus": "Questionable",
+    "gsisId": "00-0036501",
+    "injury": "Abdomen",
+    "name": "Michael Carter II",
+    "pos": "CB",
+    "practice": "Full Participation in Practice",
+    "statusDate": "2026-12-02T22:53Z"
+   },
+   {
     "espnId": "3929630",
     "gameStatus": "Questionable",
     "gsisId": "00-0034844",
@@ -120,7 +140,17 @@
     "name": "Saquon Barkley",
     "pos": "RB",
     "practice": "Full Participation in Practice",
-    "statusDate": "2026-11-26T22:49Z"
+    "statusDate": "2026-12-02T22:59Z"
+   },
+   {
+    "espnId": "4431573",
+    "gameStatus": "Questionable",
+    "gsisId": "00-0040013",
+    "injury": "Ankle",
+    "name": "Smael Mondon Jr.",
+    "pos": "LB",
+    "practice": "Limited Participation in Practice",
+    "statusDate": "2026-12-02T22:53Z"
    },
    {
     "espnId": "4429013",
@@ -130,7 +160,7 @@
     "name": "Tank Bigsby",
     "pos": "RB",
     "practice": "",
-    "statusDate": "2026-12-02T20:03Z"
+    "statusDate": "2026-12-02T23:35Z"
    },
    {
     "espnId": "4259590",
@@ -163,6 +193,16 @@
     "statusDate": "2026-10-10T02:19Z"
    },
    {
+    "espnId": "4431545",
+    "gameStatus": "Questionable",
+    "gsisId": "00-0039746",
+    "injury": "Foot",
+    "name": "Will Shipley",
+    "pos": "RB",
+    "practice": "Limited Participation in Practice",
+    "statusDate": "2026-12-02T23:29Z"
+   },
+   {
     "espnId": "3917657",
     "gameStatus": "IR",
     "gsisId": null,
@@ -175,5 +215,5 @@
   ],
   "week": 12
  },
- "updated": "2026-12-02T18:05:48-05:00"
+ "updated": "2026-12-02T19:05:49-05:00"
 }
