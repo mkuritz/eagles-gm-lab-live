@@ -13,13 +13,25 @@
    "w": 10
   },
   {
+   "abbr": "KC",
+   "conf": "AFC",
+   "l": 3,
+   "name": "Kansas City Chiefs",
+   "pa": 186,
+   "pf": 298,
+   "seed": "2",
+   "streak": "W1",
+   "t": 0,
+   "w": 9
+  },
+  {
    "abbr": "JAX",
    "conf": "AFC",
    "l": 3,
    "name": "Jacksonville Jaguars",
    "pa": 187,
    "pf": 324,
-   "seed": "2",
+   "seed": "3",
    "streak": "W1",
    "t": 0,
    "w": 8
@@ -31,7 +43,7 @@
    "name": "Cincinnati Bengals",
    "pa": 224,
    "pf": 317,
-   "seed": "3",
+   "seed": "4",
    "streak": "W1",
    "t": 0,
    "w": 8
@@ -43,18 +55,6 @@
    "name": "Denver Broncos",
    "pa": 237,
    "pf": 241,
-   "seed": "4",
-   "streak": "L1",
-   "t": 0,
-   "w": 8
-  },
-  {
-   "abbr": "KC",
-   "conf": "AFC",
-   "l": 3,
-   "name": "Kansas City Chiefs",
-   "pa": 176,
-   "pf": 281,
    "seed": "5",
    "streak": "L1",
    "t": 0,
@@ -255,12 +255,12 @@
   {
    "abbr": "LAR",
    "conf": "NFC",
-   "l": 4,
+   "l": 5,
    "name": "Los Angeles Rams",
-   "pa": 200,
-   "pf": 274,
+   "pa": 217,
+   "pf": 284,
    "seed": "7",
-   "streak": "W5",
+   "streak": "L1",
    "t": 0,
    "w": 7
   },
@@ -385,5 +385,5 @@
    "w": 3
   }
  ],
- "updated": "2026-12-01T07:01:32-05:00"
+ "updated": "2026-12-04T07:00:48-05:00"
 }

@@ -7,7 +7,7 @@
    "group": "offense",
    "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3929630.png",
    "injury": "Questionable",
-   "injuryDate": "2026-12-02T22:59Z",
+   "injuryDate": "2026-12-03T22:42Z",
    "jersey": "26",
    "name": "Saquon Barkley",
    "pos": "RB",
@@ -111,7 +111,7 @@
    "group": "offense",
    "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3121023.png",
    "injury": "Doubtful",
-   "injuryDate": "2026-12-02T18:26Z",
+   "injuryDate": "2026-12-03T20:00Z",
    "jersey": "88",
    "name": "Dallas Goedert",
    "pos": "TE",
@@ -267,7 +267,7 @@
    "group": "offense",
    "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4431545.png",
    "injury": "Questionable",
-   "injuryDate": "2026-12-02T23:29Z",
+   "injuryDate": "2026-12-03T23:37Z",
    "jersey": "28",
    "name": "Will Shipley",
    "pos": "RB",
@@ -280,7 +280,7 @@
    "group": "offense",
    "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4241478.png",
    "injury": "Questionable",
-   "injuryDate": "2026-12-02T20:08Z",
+   "injuryDate": "2026-12-03T22:45Z",
    "jersey": "6",
    "name": "DeVonta Smith",
    "pos": "WR",
@@ -357,8 +357,8 @@
    "exp": 6,
    "group": "defense",
    "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4240456.png",
-   "injury": "Questionable",
-   "injuryDate": "2026-12-02T22:53Z",
+   "injury": null,
+   "injuryDate": null,
    "jersey": "35",
    "name": "Michael Carter II",
    "pos": "CB",
@@ -696,7 +696,7 @@
    "group": "injuredReserveOrOut",
    "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4429013.png",
    "injury": "Injured Reserve",
-   "injuryDate": "2026-12-02T23:35Z",
+   "injuryDate": "2026-12-03T23:39Z",
    "jersey": "8",
    "name": "Tank Bigsby",
    "pos": "RB",
@@ -807,6 +807,19 @@
    "status": "Practice Squad"
   },
   {
+   "age": 22,
+   "espnId": "4685279",
+   "exp": 2,
+   "group": "practiceSquad",
+   "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4685279.png",
+   "injury": null,
+   "injuryDate": null,
+   "jersey": "30",
+   "name": "Jaydon Blue",
+   "pos": "RB",
+   "status": "Practice Squad"
+  },
+  {
    "age": 27,
    "espnId": "4257580",
    "exp": 3,
@@ -827,7 +840,7 @@
    "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4426921.png",
    "injury": null,
    "injuryDate": null,
-   "jersey": null,
+   "jersey": "48",
    "name": "Dean Clark",
    "pos": "S",
    "status": "Practice Squad"
@@ -840,7 +853,7 @@
    "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4239934.png",
    "injury": null,
    "injuryDate": null,
-   "jersey": null,
+   "jersey": "34",
    "name": "AJ Dillon",
    "pos": "RB",
    "status": "Practice Squad"
@@ -957,7 +970,7 @@
    "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4361426.png",
    "injury": null,
    "injuryDate": null,
-   "jersey": null,
+   "jersey": "39",
    "name": "Justin Shorter",
    "pos": "WR",
    "status": "Practice Squad"
@@ -1002,5 +1015,5 @@
    "status": "Practice Squad"
   }
  ],
- "updated": "2026-12-03T07:02:03-05:00"
+ "updated": "2026-12-04T07:00:48-05:00"
 }

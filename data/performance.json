@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T07:02:12-05:00",
+ "updated": "2026-12-04T07:00:55-05:00",
  "data": {
   "season": 2026,
   "window": [
@@ -137,7 +137,7 @@
      {
       "m": "PD+INT per snap",
       "v": 0.016,
-      "pct": 78
+      "pct": 77
      },
      {
       "m": "Missed tackle %",
@@ -146,7 +146,7 @@
      }
     ],
     "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/xmacplimntxaq6aohzpb",
-    "rank": 20,
+    "rank": 21,
     "of": 162,
     "pct": 88,
     "key": "jakorian bennett"
@@ -159,7 +159,7 @@
     "current": 58.6,
     "talent": 58.6,
     "currentRaw": null,
-    "talentRaw": 71,
+    "talentRaw": 70,
     "sampleCur": 15,
     "sampleWin": 216,
     "unit": "def_snaps",
@@ -196,7 +196,7 @@
      {
       "m": "PD+INT per snap",
       "v": 0.014,
-      "pct": 62
+      "pct": 61
      },
      {
       "m": "Missed tackle %",
@@ -213,9 +213,9 @@
     "name": "Cooper DeJean",
     "team": "PHI",
     "pos": "CB",
-    "score": 54.6,
+    "score": 54.5,
     "current": 47.6,
-    "talent": 61.6,
+    "talent": 61.4,
     "currentRaw": 45,
     "talentRaw": 63,
     "sampleCur": 696,
@@ -280,7 +280,7 @@
      {
       "m": "PD+INT per snap",
       "v": 0.013,
-      "pct": 52
+      "pct": 51
      },
      {
       "m": "Missed tackle %",
@@ -289,7 +289,7 @@
      }
     ],
     "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/aifrssmqxtoiydq9r1uo",
-    "rank": 57,
+    "rank": 58,
     "of": 162,
     "pct": 65,
     "key": "cooper dejean"
@@ -357,7 +357,7 @@
     "team": "PHI",
     "pos": "CB",
     "score": 51.5,
-    "current": 37.7,
+    "current": 37.6,
     "talent": 65.3,
     "currentRaw": 33,
     "talentRaw": 67,
@@ -432,7 +432,7 @@
      }
     ],
     "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/aodr0vp93fzhdsff9fzj",
-    "rank": 69,
+    "rank": 68,
     "of": 162,
     "pct": 58,
     "key": "riq woolen"
@@ -500,11 +500,11 @@
     "name": "Jonathan Jones",
     "team": "PHI",
     "pos": "CB",
-    "score": 44.6,
+    "score": 44.5,
     "current": 55.8,
-    "talent": 33.4,
+    "talent": 33.3,
     "currentRaw": 84,
-    "talentRaw": 30,
+    "talentRaw": 29,
     "sampleCur": 94,
     "sampleWin": 1290,
     "unit": "def_snaps",
@@ -576,7 +576,7 @@
      }
     ],
     "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/dtvgbbw3jqdekkq155hl",
-    "rank": 94,
+    "rank": 95,
     "of": 162,
     "pct": 42,
     "key": "jonathan jones"
@@ -670,11 +670,11 @@
     "name": "Byron Young",
     "team": "PHI",
     "pos": "DL",
-    "score": 80.9,
-    "current": 81.5,
-    "talent": 80.4,
-    "currentRaw": 82,
-    "talentRaw": 84,
+    "score": 82.3,
+    "current": 83.5,
+    "talent": 81.2,
+    "currentRaw": 84,
+    "talentRaw": 85,
     "sampleCur": 754,
     "sampleWin": 2790,
     "unit": "def_snaps",
@@ -704,13 +704,13 @@
      },
      {
       "m": "TFL/snap",
-      "v": 0.015,
-      "pct": 84
+      "v": 0.017,
+      "pct": 89
      },
      {
       "m": "QB hits/snap",
-      "v": 0.021,
-      "pct": 78
+      "v": 0.023,
+      "pct": 81
      }
     ],
     "metricsWin": [
@@ -727,18 +727,18 @@
      {
       "m": "TFL/snap",
       "v": 0.014,
-      "pct": 81
+      "pct": 85
      },
      {
       "m": "QB hits/snap",
-      "v": 0.022,
-      "pct": 82
+      "v": 0.023,
+      "pct": 83
      }
     ],
     "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/dwybonqyn3rrvi94yw9r",
-    "rank": 21,
+    "rank": 19,
     "of": 243,
-    "pct": 92,
+    "pct": 93,
     "key": "byron young"
    },
    {
@@ -789,18 +789,18 @@
      }
     ],
     "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/e6iqegrredwqev7qx81m",
-    "rank": 36,
+    "rank": 37,
     "of": 243,
-    "pct": 86,
+    "pct": 85,
     "key": "brandon graham"
    },
    {
     "name": "Jalen Carter",
     "team": "PHI",
     "pos": "DL",
-    "score": 60.9,
-    "current": 60.0,
-    "talent": 61.7,
+    "score": 60.8,
+    "current": 59.9,
+    "talent": 61.6,
     "currentRaw": 60,
     "talentRaw": 63,
     "sampleCur": 651,
@@ -873,7 +873,7 @@
     "name": "Ty Robinson",
     "team": "PHI",
     "pos": "DL",
-    "score": 49.6,
+    "score": 49.5,
     "current": 53.0,
     "talent": 46.1,
     "currentRaw": 62,
@@ -907,7 +907,7 @@
      {
       "m": "TFL/snap",
       "v": 0.022,
-      "pct": 95
+      "pct": 94
      },
      {
       "m": "QB hits/snap",
@@ -998,8 +998,8 @@
     "name": "Moro Ojomo",
     "team": "PHI",
     "pos": "DL",
-    "score": 46.2,
-    "current": 46.9,
+    "score": 46.1,
+    "current": 46.7,
     "talent": 45.5,
     "currentRaw": 47,
     "talentRaw": 45,
@@ -1033,7 +1033,7 @@
      {
       "m": "TFL/snap",
       "v": 0.008,
-      "pct": 53
+      "pct": 52
      },
      {
       "m": "QB hits/snap",
@@ -1108,7 +1108,7 @@
      {
       "m": "TFL/snap",
       "v": 0.013,
-      "pct": 76
+      "pct": 75
      },
      {
       "m": "QB hits/snap",
@@ -1125,10 +1125,10 @@
     "name": "Jake Elliott",
     "team": "PHI",
     "pos": "K",
-    "score": 58.2,
-    "current": 74.6,
+    "score": 58.5,
+    "current": 75.2,
     "talent": 41.9,
-    "currentRaw": 89,
+    "currentRaw": 90,
     "talentRaw": 40,
     "sampleCur": 14,
     "sampleWin": 77,
@@ -1150,7 +1150,7 @@
      {
       "m": "FG %",
       "v": 0.929,
-      "pct": 90
+      "pct": 93
      },
      {
       "m": "50+ makes/att",
@@ -1181,9 +1181,9 @@
      }
     ],
     "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/gxy1mhbnz1p2nufkg8qz",
-    "rank": 10,
+    "rank": 9,
     "of": 36,
-    "pct": 74,
+    "pct": 77,
     "key": "jake elliott"
    },
    {
@@ -1191,7 +1191,7 @@
     "team": "PHI",
     "pos": "LB",
     "score": 68.7,
-    "current": 70.3,
+    "current": 70.2,
     "talent": 67.2,
     "currentRaw": 71,
     "talentRaw": 76,
@@ -1256,9 +1256,9 @@
      }
     ],
     "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/fbgpf6iqljasd4h1miw2",
-    "rank": 3,
+    "rank": 4,
     "of": 187,
-    "pct": 99,
+    "pct": 98,
     "key": "jeremiah trotter"
    },
    {
@@ -1340,8 +1340,8 @@
     "name": "Nolan Smith",
     "team": "PHI",
     "pos": "LB",
-    "score": 56.4,
-    "current": 50.2,
+    "score": 56.3,
+    "current": 50.0,
     "talent": 62.6,
     "currentRaw": 47,
     "talentRaw": 65,
@@ -1401,9 +1401,9 @@
      }
     ],
     "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/mutic3dzmrlfruwqlgcb",
-    "rank": 52,
+    "rank": 55,
     "of": 187,
-    "pct": 73,
+    "pct": 71,
     "key": "nolan smith"
    },
    {
@@ -1455,9 +1455,9 @@
      }
     ],
     "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/hprr0vl8ruh0veetztij",
-    "rank": 55,
+    "rank": 56,
     "of": 187,
-    "pct": 71,
+    "pct": 70,
     "key": "aj epenesa"
    },
    {
@@ -1581,17 +1581,17 @@
      }
     ],
     "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/njvl2eabvfekcqqa4jmq",
-    "rank": 121,
+    "rank": 120,
     "of": 187,
-    "pct": 35,
+    "pct": 36,
     "key": "jihaad campbell"
    },
    {
     "name": "Arnold Ebiketie",
     "team": "PHI",
     "pos": "LB",
-    "score": 45.3,
-    "current": 32.4,
+    "score": 45.2,
+    "current": 32.2,
     "talent": 58.3,
     "currentRaw": 23,
     "talentRaw": 60,
@@ -1651,9 +1651,9 @@
      }
     ],
     "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/jia6cmwobjo9tbywt3ml",
-    "rank": 125,
+    "rank": 127,
     "of": 187,
-    "pct": 33,
+    "pct": 32,
     "key": "arnold ebiketie"
    },
    {
@@ -1845,101 +1845,23 @@
     "key": "jalyx hunt"
    },
    {
-    "name": "Willie Lampkin",
+    "name": "Jack Driscoll",
     "team": "PHI",
-    "pos": "OL",
-    "score": null,
-    "note": "No free per-player OL blocking stats; availability & snap share only",
-    "sampleCur": 131,
-    "sampleWin": 131,
-    "unit": "off_snaps",
-    "snapPct": 19,
-    "gp": 11,
-    "teamG": 11,
-    "availability": 1.0,
-    "injuryRisk": "Low",
-    "seasons": [
-     2026
-    ],
-    "key": "willie lampkin"
-   },
-   {
-    "name": "Jake Majors",
-    "team": "PHI",
-    "pos": "OL",
-    "score": null,
-    "note": "No free per-player OL blocking stats; availability & snap share only",
-    "sampleCur": 126,
-    "sampleWin": 126,
-    "unit": "off_snaps",
-    "snapPct": 100,
-    "gp": 2,
-    "teamG": 11,
-    "availability": 0.18,
-    "injuryRisk": "High",
-    "seasons": [
-     2026
-    ],
-    "key": "jake majors"
-   },
-   {
-    "name": "John Ojukwu",
-    "team": "PHI",
-    "pos": "OL",
-    "score": null,
-    "note": "No free per-player OL blocking stats; availability & snap share only",
-    "sampleCur": 3,
-    "sampleWin": 364,
-    "unit": "off_snaps",
-    "snapPct": 2,
-    "gp": 15,
-    "teamG": 45,
-    "availability": 0.33,
-    "injuryRisk": "High",
-    "seasons": [
-     2024,
-     2025,
-     2026
-    ],
-    "key": "john ojukwu"
-   },
-   {
-    "name": "Evan Neal",
-    "team": "NYG",
     "pos": "OL",
     "score": null,
     "note": "No free per-player OL blocking stats; availability & snap share only",
     "sampleCur": 0,
-    "sampleWin": 460,
+    "sampleWin": 110,
     "unit": "off_snaps",
     "snapPct": null,
-    "gp": 9,
+    "gp": 13,
     "teamG": 17,
-    "availability": 0.53,
-    "injuryRisk": "High",
+    "availability": 0.76,
+    "injuryRisk": "Moderate",
     "seasons": [
      2024
     ],
-    "key": "evan neal"
-   },
-   {
-    "name": "Brett Toth",
-    "team": "PHI",
-    "pos": "OL",
-    "score": null,
-    "note": "No free per-player OL blocking stats; availability & snap share only",
-    "sampleCur": 0,
-    "sampleWin": 363,
-    "unit": "off_snaps",
-    "snapPct": null,
-    "gp": 17,
-    "teamG": 17,
-    "availability": 1.0,
-    "injuryRisk": "Low",
-    "seasons": [
-     2025
-    ],
-    "key": "brett toth"
+    "key": "jack driscoll"
    },
    {
     "name": "Jordan Mailata",
@@ -1963,27 +1885,6 @@
     "key": "jordan mailata"
    },
    {
-    "name": "Lane Johnson",
-    "team": "PHI",
-    "pos": "OL",
-    "score": null,
-    "note": "No free per-player OL blocking stats; availability & snap share only",
-    "sampleCur": 181,
-    "sampleWin": 1568,
-    "unit": "off_snaps",
-    "snapPct": 100,
-    "gp": 28,
-    "teamG": 45,
-    "availability": 0.62,
-    "injuryRisk": "High",
-    "seasons": [
-     2024,
-     2025,
-     2026
-    ],
-    "key": "lane johnson"
-   },
-   {
     "name": "Markel Bell",
     "team": "PHI",
     "pos": "OL",
@@ -2001,6 +1902,47 @@
      2026
     ],
     "key": "markel bell"
+   },
+   {
+    "name": "Drew Kendall",
+    "team": "PHI",
+    "pos": "OL",
+    "score": null,
+    "note": "No free per-player OL blocking stats; availability & snap share only",
+    "sampleCur": 505,
+    "sampleWin": 594,
+    "unit": "off_snaps",
+    "snapPct": 89,
+    "gp": 16,
+    "teamG": 28,
+    "availability": 0.57,
+    "injuryRisk": "High",
+    "seasons": [
+     2025,
+     2026
+    ],
+    "key": "drew kendall"
+   },
+   {
+    "name": "John Ojukwu",
+    "team": "PHI",
+    "pos": "OL",
+    "score": null,
+    "note": "No free per-player OL blocking stats; availability & snap share only",
+    "sampleCur": 3,
+    "sampleWin": 364,
+    "unit": "off_snaps",
+    "snapPct": 2,
+    "gp": 15,
+    "teamG": 45,
+    "availability": 0.33,
+    "injuryRisk": "High",
+    "seasons": [
+     2024,
+     2025,
+     2026
+    ],
+    "key": "john ojukwu"
    },
    {
     "name": "Tyler Steen",
@@ -2024,23 +1966,63 @@
     "key": "tyler steen"
    },
    {
-    "name": "Jack Driscoll",
+    "name": "Brett Toth",
     "team": "PHI",
     "pos": "OL",
     "score": null,
     "note": "No free per-player OL blocking stats; availability & snap share only",
     "sampleCur": 0,
-    "sampleWin": 110,
+    "sampleWin": 363,
     "unit": "off_snaps",
     "snapPct": null,
-    "gp": 13,
+    "gp": 17,
     "teamG": 17,
-    "availability": 0.76,
-    "injuryRisk": "Moderate",
+    "availability": 1.0,
+    "injuryRisk": "Low",
     "seasons": [
-     2024
+     2025
     ],
-    "key": "jack driscoll"
+    "key": "brett toth"
+   },
+   {
+    "name": "Jake Majors",
+    "team": "PHI",
+    "pos": "OL",
+    "score": null,
+    "note": "No free per-player OL blocking stats; availability & snap share only",
+    "sampleCur": 126,
+    "sampleWin": 126,
+    "unit": "off_snaps",
+    "snapPct": 100,
+    "gp": 2,
+    "teamG": 11,
+    "availability": 0.18,
+    "injuryRisk": "High",
+    "seasons": [
+     2026
+    ],
+    "key": "jake majors"
+   },
+   {
+    "name": "Lane Johnson",
+    "team": "PHI",
+    "pos": "OL",
+    "score": null,
+    "note": "No free per-player OL blocking stats; availability & snap share only",
+    "sampleCur": 181,
+    "sampleWin": 1568,
+    "unit": "off_snaps",
+    "snapPct": 100,
+    "gp": 28,
+    "teamG": 45,
+    "availability": 0.62,
+    "injuryRisk": "High",
+    "seasons": [
+     2024,
+     2025,
+     2026
+    ],
+    "key": "lane johnson"
    },
    {
     "name": "Landon Dickerson",
@@ -2064,6 +2046,25 @@
     "key": "landon dickerson"
    },
    {
+    "name": "Willie Lampkin",
+    "team": "PHI",
+    "pos": "OL",
+    "score": null,
+    "note": "No free per-player OL blocking stats; availability & snap share only",
+    "sampleCur": 131,
+    "sampleWin": 131,
+    "unit": "off_snaps",
+    "snapPct": 19,
+    "gp": 11,
+    "teamG": 11,
+    "availability": 1.0,
+    "injuryRisk": "Low",
+    "seasons": [
+     2026
+    ],
+    "key": "willie lampkin"
+   },
+   {
     "name": "Kiran Amegadjie",
     "team": "CHI",
     "pos": "OL",
@@ -2083,24 +2084,23 @@
     "key": "kiran amegadjie"
    },
    {
-    "name": "Drew Kendall",
-    "team": "PHI",
+    "name": "Evan Neal",
+    "team": "NYG",
     "pos": "OL",
     "score": null,
     "note": "No free per-player OL blocking stats; availability & snap share only",
-    "sampleCur": 505,
-    "sampleWin": 594,
+    "sampleCur": 0,
+    "sampleWin": 460,
     "unit": "off_snaps",
-    "snapPct": 89,
-    "gp": 16,
-    "teamG": 28,
-    "availability": 0.57,
+    "snapPct": null,
+    "gp": 9,
+    "teamG": 17,
+    "availability": 0.53,
     "injuryRisk": "High",
     "seasons": [
-     2025,
-     2026
+     2024
     ],
-    "key": "drew kendall"
+    "key": "evan neal"
    },
    {
     "name": "Braden Mann",
@@ -2236,11 +2236,11 @@
     "name": "Joe Milton",
     "team": "PHI",
     "pos": "QB",
-    "score": 49.0,
-    "current": 47.8,
-    "talent": 50.2,
-    "currentRaw": 46,
-    "talentRaw": 50,
+    "score": 49.5,
+    "current": 48.3,
+    "talent": 50.7,
+    "currentRaw": 47,
+    "talentRaw": 51,
     "sampleCur": 101,
     "sampleWin": 154,
     "unit": "dropbacks",
@@ -2276,7 +2276,7 @@
      {
       "m": "INT rate",
       "v": 0.012,
-      "pct": 78
+      "pct": 80
      }
     ],
     "metricsWin": [
@@ -2288,12 +2288,12 @@
      {
       "m": "Adj. net yds/att",
       "v": 7.266,
-      "pct": 67
+      "pct": 69
      },
      {
       "m": "CPOE",
       "v": 1.555,
-      "pct": 65
+      "pct": 67
      },
      {
       "m": "INT rate",
@@ -2437,9 +2437,9 @@
     "name": "Saquon Barkley",
     "team": "PHI",
     "pos": "RB",
-    "score": 74.3,
+    "score": 74.5,
     "current": 70.9,
-    "talent": 77.8,
+    "talent": 78.0,
     "currentRaw": 68,
     "talentRaw": 82,
     "sampleCur": 208,
@@ -2484,7 +2484,7 @@
      {
       "m": "Rush EPA/carry",
       "v": 0.026,
-      "pct": 78
+      "pct": 79
      },
      {
       "m": "Yds/carry",
@@ -2559,7 +2559,7 @@
      {
       "m": "Rush EPA/carry",
       "v": 0.023,
-      "pct": 74
+      "pct": 75
      },
      {
       "m": "Yds/carry",
@@ -2574,7 +2574,7 @@
      {
       "m": "TDs/snap",
       "v": 0.018,
-      "pct": 85
+      "pct": 84
      }
     ],
     "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/vfkdjfpiyrcuzahrmfvn",
@@ -2966,10 +2966,10 @@
     "name": "Michael Carter II",
     "team": "PHI",
     "pos": "S",
-    "score": 60.8,
-    "current": 69.7,
+    "score": 60.7,
+    "current": 69.5,
     "talent": 51.8,
-    "currentRaw": 82,
+    "currentRaw": 81,
     "talentRaw": 53,
     "sampleCur": 181,
     "sampleWin": 718,
@@ -3001,12 +3001,12 @@
      {
       "m": "PD+INT per snap",
       "v": 0.017,
-      "pct": 85
+      "pct": 84
      },
      {
       "m": "Tackles/snap",
       "v": 0.11,
-      "pct": 67
+      "pct": 66
      },
      {
       "m": "Missed tackle %",
@@ -3051,9 +3051,9 @@
     "name": "Dean Clark",
     "team": "NYJ",
     "pos": "S",
-    "score": 48.6,
-    "current": 48.6,
-    "talent": 48.6,
+    "score": 48.5,
+    "current": 48.5,
+    "talent": 48.5,
     "currentRaw": null,
     "talentRaw": 46,
     "sampleCur": 0,
@@ -3090,7 +3090,7 @@
      {
       "m": "Tackles/snap",
       "v": 0.078,
-      "pct": 18
+      "pct": 17
      },
      {
       "m": "Missed tackle %",
@@ -3107,11 +3107,11 @@
     "name": "Marcus Epps",
     "team": "PHI",
     "pos": "S",
-    "score": 35.2,
-    "current": 38.1,
-    "talent": 32.2,
-    "currentRaw": 41,
-    "talentRaw": 25,
+    "score": 35.0,
+    "current": 37.9,
+    "talent": 32.1,
+    "currentRaw": 40,
+    "talentRaw": 24,
     "sampleCur": 276,
     "sampleWin": 702,
     "unit": "def_snaps",
@@ -3147,7 +3147,7 @@
      {
       "m": "Tackles/snap",
       "v": 0.12,
-      "pct": 76
+      "pct": 74
      },
      {
       "m": "Missed tackle %",
@@ -3174,7 +3174,7 @@
      {
       "m": "Tackles/snap",
       "v": 0.101,
-      "pct": 65
+      "pct": 64
      },
      {
       "m": "Missed tackle %",
@@ -3192,10 +3192,10 @@
     "name": "Andrew Mukuba",
     "team": "PHI",
     "pos": "S",
-    "score": 26.7,
-    "current": 27.4,
+    "score": 26.6,
+    "current": 27.2,
     "talent": 26.0,
-    "currentRaw": 28,
+    "currentRaw": 27,
     "talentRaw": 21,
     "sampleCur": 771,
     "sampleWin": 1443,
@@ -3231,7 +3231,7 @@
      {
       "m": "Tackles/snap",
       "v": 0.075,
-      "pct": 17
+      "pct": 16
      },
      {
       "m": "Missed tackle %",
@@ -3267,7 +3267,7 @@
      }
     ],
     "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/eurn0h9z78sclv1eq5jp",
-    "rank": 127,
+    "rank": 128,
     "of": 134,
     "pct": 5,
     "key": "andrew mukuba"
@@ -3430,9 +3430,9 @@
      }
     ],
     "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/inpyxw55sxo96shrt4si",
-    "rank": 53,
+    "rank": 54,
     "of": 93,
-    "pct": 43,
+    "pct": 42,
     "key": "grant calcaterra"
    },
    {
@@ -3770,9 +3770,9 @@
      }
     ],
     "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/k724kq3hyv7jc0y9s03x",
-    "rank": 13,
+    "rank": 14,
     "of": 171,
-    "pct": 93,
+    "pct": 92,
     "key": "devonta smith"
    },
    {
@@ -3781,7 +3781,7 @@
     "pos": "WR",
     "score": 55.7,
     "current": 47.4,
-    "talent": 64.0,
+    "talent": 63.9,
     "currentRaw": 31,
     "talentRaw": 70,
     "sampleCur": 120,
@@ -3854,10 +3854,10 @@
     "name": "Dontayvion Wicks",
     "team": "PHI",
     "pos": "WR",
-    "score": 52.3,
-    "current": 58.5,
+    "score": 52.1,
+    "current": 58.2,
     "talent": 46.1,
-    "currentRaw": 64,
+    "currentRaw": 63,
     "talentRaw": 45,
     "sampleCur": 289,
     "sampleWin": 1283,
@@ -3879,12 +3879,12 @@
      {
       "m": "Rec yds/snap",
       "v": 0.983,
-      "pct": 67
+      "pct": 66
      },
      {
       "m": "Rec EPA/target",
       "v": 0.397,
-      "pct": 84
+      "pct": 83
      },
      {
       "m": "Targets/snap",
@@ -3894,7 +3894,7 @@
      {
       "m": "Catch rate",
       "v": 0.594,
-      "pct": 47
+      "pct": 46
      }
     ],
     "metricsWin": [
@@ -3930,7 +3930,7 @@
     "team": "PHI",
     "pos": "WR",
     "score": 49.7,
-    "current": 50.6,
+    "current": 50.8,
     "talent": 48.7,
     "currentRaw": 51,
     "talentRaw": 48,
@@ -3993,9 +3993,9 @@
      }
     ],
     "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/ys2i2o7c0bl36xvlrojz",
-    "rank": 84,
+    "rank": 83,
     "of": 171,
-    "pct": 51,
+    "pct": 52,
     "key": "makai lemon"
    },
    {
@@ -4027,7 +4027,7 @@
      {
       "m": "Rec yds/snap",
       "v": 0.561,
-      "pct": 28
+      "pct": 27
      },
      {
       "m": "Rec EPA/target",
@@ -4037,12 +4037,12 @@
      {
       "m": "Targets/snap",
       "v": 0.083,
-      "pct": 30
+      "pct": 29
      },
      {
       "m": "Catch rate",
       "v": 0.636,
-      "pct": 61
+      "pct": 62
      }
     ],
     "metricsWin": [
@@ -4077,9 +4077,9 @@
     "name": "Darius Cooper",
     "team": "PHI",
     "pos": "WR",
-    "score": 31.2,
-    "current": 29.7,
-    "talent": 32.7,
+    "score": 31.1,
+    "current": 29.6,
+    "talent": 32.6,
     "currentRaw": 29,
     "talentRaw": 25,
     "sampleCur": 482,
@@ -4142,7 +4142,7 @@
      }
     ],
     "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/pe71oe4eoyyfnq80fkxc",
-    "rank": 147,
+    "rank": 148,
     "of": 171,
     "pct": 14,
     "key": "darius cooper"
@@ -4216,7 +4216,7 @@
     {
      "name": "Jared Goff",
      "team": "DET",
-     "score": 80.0,
+     "score": 80.2,
      "rank": 3
     },
     {
@@ -4228,13 +4228,13 @@
     {
      "name": "Patrick Mahomes",
      "team": "KC",
-     "score": 74.5,
+     "score": 72.0,
      "rank": 5
     },
     {
      "name": "Dak Prescott",
      "team": "DAL",
-     "score": 71.2,
+     "score": 71.7,
      "rank": 6
     },
     {
@@ -4266,13 +4266,13 @@
     {
      "name": "Jahmyr Gibbs",
      "team": "DET",
-     "score": 93.2,
+     "score": 93.3,
      "rank": 1
     },
     {
      "name": "James Cook",
      "team": "BUF",
-     "score": 88.5,
+     "score": 88.6,
      "rank": 2
     },
     {
@@ -4288,33 +4288,33 @@
      "rank": 4
     },
     {
-     "name": "Kenneth Walker III",
-     "team": "KC",
-     "score": 82.4,
+     "name": "Bijan Robinson",
+     "team": "ATL",
+     "score": 81.6,
      "rank": 5
     },
     {
      "name": "Bucky Irving",
      "team": "TB",
-     "score": 81.6,
+     "score": 81.5,
      "rank": 6
     },
     {
-     "name": "Bijan Robinson",
-     "team": "ATL",
-     "score": 81.5,
+     "name": "Kenneth Walker III",
+     "team": "KC",
+     "score": 81.4,
      "rank": 7
     },
     {
      "name": "Chuba Hubbard",
      "team": "CAR",
-     "score": 77.4,
+     "score": 77.5,
      "rank": 8
     },
     {
      "name": "Saquon Barkley",
      "team": "PHI",
-     "score": 74.3,
+     "score": 74.5,
      "rank": 9
     },
     {
@@ -4334,37 +4334,37 @@
     {
      "name": "Puka Nacua",
      "team": "LA",
-     "score": 88.2,
+     "score": 88.4,
      "rank": 2
     },
     {
      "name": "Amon-Ra St. Brown",
      "team": "DET",
-     "score": 87.1,
+     "score": 87.2,
      "rank": 3
     },
     {
      "name": "Ja'Marr Chase",
      "team": "CIN",
-     "score": 86.4,
+     "score": 86.3,
      "rank": 4
     },
     {
      "name": "Tee Higgins",
      "team": "CIN",
-     "score": 84.3,
+     "score": 84.2,
      "rank": 5
     },
     {
      "name": "Stefon Diggs",
      "team": "WAS",
-     "score": 80.3,
+     "score": 80.4,
      "rank": 6
     },
     {
      "name": "Zay Flowers",
      "team": "BAL",
-     "score": 80.3,
+     "score": 80.4,
      "rank": 7
     },
     {
@@ -4376,7 +4376,7 @@
     {
      "name": "Nico Collins",
      "team": "HOU",
-     "score": 79.8,
+     "score": 79.7,
      "rank": 9
     },
     {
@@ -4390,25 +4390,25 @@
     {
      "name": "Brock Bowers",
      "team": "LV",
-     "score": 87.9,
+     "score": 88.0,
      "rank": 1
     },
     {
      "name": "Dalton Kincaid",
      "team": "BUF",
-     "score": 86.4,
+     "score": 86.5,
      "rank": 2
-    },
-    {
-     "name": "George Kittle",
-     "team": "SF",
-     "score": 85.9,
-     "rank": 3
     },
     {
      "name": "Travis Kelce",
      "team": "KC",
-     "score": 85.7,
+     "score": 85.9,
+     "rank": 3
+    },
+    {
+     "name": "George Kittle",
+     "team": "SF",
+     "score": 85.8,
      "rank": 4
     },
     {
@@ -4420,7 +4420,7 @@
     {
      "name": "Trey McBride",
      "team": "ARI",
-     "score": 82.5,
+     "score": 82.7,
      "rank": 6
     },
     {
@@ -4438,7 +4438,7 @@
     {
      "name": "Hunter Henry",
      "team": "NE",
-     "score": 78.6,
+     "score": 78.8,
      "rank": 9
     },
     {
@@ -4452,25 +4452,25 @@
     {
      "name": "Will Anderson",
      "team": "HOU",
-     "score": 94.6,
+     "score": 94.5,
      "rank": 1
+    },
+    {
+     "name": "George Karlaftis III",
+     "team": "KC",
+     "score": 90.8,
+     "rank": 2
     },
     {
      "name": "Za'Darius Smith",
      "team": "ATL",
      "score": 89.7,
-     "rank": 2
+     "rank": 3
     },
     {
      "name": "Micah Parsons",
      "team": "GB",
-     "score": 89.7,
-     "rank": 3
-    },
-    {
-     "name": "George Karlaftis III",
-     "team": "KC",
-     "score": 89.4,
+     "score": 89.6,
      "rank": 4
     },
     {
@@ -4488,7 +4488,7 @@
     {
      "name": "Chase Young",
      "team": "NO",
-     "score": 87.7,
+     "score": 87.6,
      "rank": 7
     },
     {
@@ -4504,8 +4504,8 @@
      "rank": 9
     },
     {
-     "name": "Maxx Crosby",
-     "team": "LV",
+     "name": "David Bailey",
+     "team": "NYJ",
      "score": 86.0,
      "rank": 10
     }
@@ -4520,19 +4520,19 @@
     {
      "name": "Trenton Simpson",
      "team": "BAL",
-     "score": 70.1,
+     "score": 70.0,
      "rank": 2
+    },
+    {
+     "name": "Omar Speights",
+     "team": "LA",
+     "score": 68.8,
+     "rank": 3
     },
     {
      "name": "Jeremiah Trotter Jr.",
      "team": "PHI",
      "score": 68.7,
-     "rank": 3
-    },
-    {
-     "name": "Omar Speights",
-     "team": "LA",
-     "score": 68.6,
      "rank": 4
     },
     {
@@ -4544,7 +4544,7 @@
     {
      "name": "Trevor Nowaske",
      "team": "DET",
-     "score": 68.4,
+     "score": 68.3,
      "rank": 6
     },
     {
@@ -4556,7 +4556,7 @@
     {
      "name": "Devin Bush Jr.",
      "team": "CHI",
-     "score": 68.1,
+     "score": 68.0,
      "rank": 8
     },
     {
@@ -4576,7 +4576,7 @@
     {
      "name": "Trent McDuffie",
      "team": "LA",
-     "score": 87.9,
+     "score": 88.4,
      "rank": 1
     },
     {
@@ -4604,15 +4604,15 @@
      "rank": 5
     },
     {
-     "name": "Rasul Douglas",
-     "team": "WAS",
+     "name": "Nohl Williams",
+     "team": "KC",
      "score": 76.8,
      "rank": 6
     },
     {
-     "name": "Nohl Williams",
-     "team": "KC",
-     "score": 76.5,
+     "name": "Rasul Douglas",
+     "team": "WAS",
+     "score": 76.7,
      "rank": 7
     },
     {
@@ -4624,7 +4624,7 @@
     {
      "name": "Denzel Ward",
      "team": "CLE",
-     "score": 72.9,
+     "score": 72.8,
      "rank": 9
     },
     {
@@ -4638,7 +4638,7 @@
     {
      "name": "Brian Branch",
      "team": "DET",
-     "score": 79.9,
+     "score": 79.7,
      "rank": 1
     },
     {
@@ -4650,37 +4650,37 @@
     {
      "name": "Dane Belton",
      "team": "NYJ",
-     "score": 74.5,
+     "score": 74.3,
      "rank": 3
     },
     {
      "name": "Dillon Thieneman",
      "team": "CHI",
-     "score": 74.4,
+     "score": 74.3,
      "rank": 4
     },
     {
      "name": "Evan Williams",
      "team": "GB",
-     "score": 73.1,
+     "score": 72.9,
      "rank": 5
-    },
-    {
-     "name": "Xavier McKinney",
-     "team": "GB",
-     "score": 69.4,
-     "rank": 6
-    },
-    {
-     "name": "Ar'Darius Washington",
-     "team": "NYG",
-     "score": 69.2,
-     "rank": 7
     },
     {
      "name": "Quentin Lake",
      "team": "LA",
-     "score": 68.5,
+     "score": 71.6,
+     "rank": 6
+    },
+    {
+     "name": "Xavier McKinney",
+     "team": "GB",
+     "score": 69.3,
+     "rank": 7
+    },
+    {
+     "name": "Ar'Darius Washington",
+     "team": "NYG",
+     "score": 69.1,
      "rank": 8
     },
     {
@@ -4692,7 +4692,7 @@
     {
      "name": "Devon Key",
      "team": "DEN",
-     "score": 67.6,
+     "score": 67.5,
      "rank": 10
     }
    ],
@@ -4700,61 +4700,61 @@
     {
      "name": "Ka'imi Fairbairn",
      "team": "HOU",
-     "score": 81.5,
+     "score": 81.9,
      "rank": 1
     },
     {
      "name": "Will Reichard",
      "team": "MIN",
-     "score": 75.3,
+     "score": 75.5,
      "rank": 2
     },
     {
      "name": "Cam Little",
      "team": "JAX",
-     "score": 71.5,
+     "score": 72.1,
      "rank": 3
     },
     {
      "name": "Chris Boswell",
      "team": "PIT",
-     "score": 70.2,
+     "score": 70.7,
      "rank": 4
     },
     {
      "name": "Chase McLaughlin",
      "team": "TB",
-     "score": 70.2,
+     "score": 70.6,
      "rank": 5
     },
     {
      "name": "Evan McPherson",
      "team": "CIN",
-     "score": 64.9,
+     "score": 65.3,
      "rank": 6
     },
     {
      "name": "Spencer Shrader",
      "team": "IND",
-     "score": 64.8,
+     "score": 65.0,
      "rank": 7
     },
     {
      "name": "Matt Gay",
      "team": "LV",
-     "score": 59.4,
+     "score": 59.8,
      "rank": 8
-    },
-    {
-     "name": "Joey Slye",
-     "team": "TEN",
-     "score": 58.2,
-     "rank": 9
     },
     {
      "name": "Jake Elliott",
      "team": "PHI",
-     "score": 58.2,
+     "score": 58.5,
+     "rank": 9
+    },
+    {
+     "name": "Joey Slye",
+     "team": "TEN",
+     "score": 58.4,
      "rank": 10
     }
    ],
