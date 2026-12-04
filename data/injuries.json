@@ -50,7 +50,7 @@
     "name": "DeVonta Smith",
     "pos": "WR",
     "practice": "Did Not Participate In Practice",
-    "statusDate": "2026-12-03T19:45Z"
+    "statusDate": "2026-12-03T22:45Z"
    },
    {
     "espnId": "4428850",
@@ -123,16 +123,6 @@
     "statusDate": "2026-12-02T22:52Z"
    },
    {
-    "espnId": "4240456",
-    "gameStatus": "Questionable",
-    "gsisId": "00-0036501",
-    "injury": "Abdomen",
-    "name": "Michael Carter II",
-    "pos": "CB",
-    "practice": "Limited Participation in Practice",
-    "statusDate": "2026-12-02T22:53Z"
-   },
-   {
     "espnId": "3929630",
     "gameStatus": "Questionable",
     "gsisId": "00-0034844",
@@ -140,7 +130,7 @@
     "name": "Saquon Barkley",
     "pos": "RB",
     "practice": "Limited Participation in Practice",
-    "statusDate": "2026-12-03T19:49Z"
+    "statusDate": "2026-12-03T22:42Z"
    },
    {
     "espnId": "4431573",
@@ -160,7 +150,7 @@
     "name": "Tank Bigsby",
     "pos": "RB",
     "practice": "Limited Participation in Practice",
-    "statusDate": "2026-12-02T23:35Z"
+    "statusDate": "2026-12-03T23:39Z"
    },
    {
     "espnId": "4259590",
@@ -200,7 +190,7 @@
     "name": "Will Shipley",
     "pos": "RB",
     "practice": "Limited Participation in Practice",
-    "statusDate": "2026-12-02T23:29Z"
+    "statusDate": "2026-12-03T23:37Z"
    },
    {
     "espnId": "3917657",
@@ -215,5 +205,5 @@
   ],
   "week": 13
  },
- "updated": "2026-12-03T16:05:48-05:00"
+ "updated": "2026-12-03T19:05:51-05:00"
 }
