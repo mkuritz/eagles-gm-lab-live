@@ -50,7 +50,7 @@
     "name": "Jalen Hurts",
     "pos": "QB",
     "practice": "",
-    "statusDate": "2026-10-19T14:18Z"
+    "statusDate": "2026-12-05T00:32Z"
    },
    {
     "espnId": "4686104",
@@ -70,7 +70,7 @@
     "name": "Jonathan Jones",
     "pos": "CB",
     "practice": "Did Not Participate In Practice",
-    "statusDate": "2026-12-04T22:01Z"
+    "statusDate": "2026-12-05T02:22Z"
    },
    {
     "espnId": "3139368",
@@ -80,7 +80,7 @@
     "name": "Marcus Epps",
     "pos": "S",
     "practice": "Did Not Participate In Practice",
-    "statusDate": "2026-12-04T22:00Z"
+    "statusDate": "2026-12-05T01:09Z"
    },
    {
     "espnId": "4429013",
@@ -89,7 +89,7 @@
     "injury": "Abdomen",
     "name": "Tank Bigsby",
     "pos": "RB",
-    "practice": "Limited Participation in Practice",
+    "practice": "Full Participation in Practice",
     "statusDate": "2026-12-04T22:05Z"
    },
    {
@@ -135,5 +135,5 @@
   ],
   "week": 13
  },
- "updated": "2026-12-04T19:05:56-05:00"
+ "updated": "2026-12-05T07:00:55-05:00"
 }

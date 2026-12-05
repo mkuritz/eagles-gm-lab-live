@@ -715,20 +715,6 @@
    "years": 4
   },
   {
-   "apy": 1.005,
-   "apy_cap_pct": 0.003,
-   "gsis_id": "00-0040586",
-   "guaranteed": 0.0,
-   "is_active": true,
-   "otc_id": 12509,
-   "player": "Jaydon Blue",
-   "position": "RB",
-   "team": "Eagles",
-   "value": 1.005,
-   "year_signed": 2026,
-   "years": 1
-  },
-  {
    "apy": 0.998,
    "apy_cap_pct": 0.004,
    "gsis_id": "00-0040631",
@@ -783,20 +769,6 @@
    "value": 1.935,
    "year_signed": 2026,
    "years": 2
-  },
-  {
-   "apy": 0.368,
-   "apy_cap_pct": 0.001,
-   "gsis_id": "00-0036567",
-   "guaranteed": 0.0,
-   "is_active": true,
-   "otc_id": 9658,
-   "player": "Elijah Mitchell",
-   "position": "RB",
-   "team": "Eagles",
-   "value": 0.368,
-   "year_signed": 2026,
-   "years": 1
   },
   {
    "apy": 0.33,
@@ -913,20 +885,6 @@
   {
    "apy": 0.247,
    "apy_cap_pct": 0.001,
-   "gsis_id": "00-0040909",
-   "guaranteed": 0.0,
-   "is_active": true,
-   "otc_id": 13397,
-   "player": "Evan Beerntsen",
-   "position": "LG",
-   "team": "Eagles",
-   "value": 0.247,
-   "year_signed": 2026,
-   "years": 1
-  },
-  {
-   "apy": 0.247,
-   "apy_cap_pct": 0.001,
    "gsis_id": "00-0039489",
    "guaranteed": 0.0,
    "is_active": true,
@@ -1009,5 +967,5 @@
    "years": 1
   }
  ],
- "updated": "2026-12-03T07:02:07-05:00"
+ "updated": "2026-12-05T07:00:59-05:00"
 }
