@@ -92,6 +92,19 @@
    "status": "Active"
   },
   {
+   "age": 28,
+   "espnId": "4239934",
+   "exp": 7,
+   "group": "offense",
+   "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4239934.png",
+   "injury": null,
+   "injuryDate": null,
+   "jersey": "34",
+   "name": "AJ Dillon",
+   "pos": "RB",
+   "status": "Active"
+  },
+  {
    "age": 36,
    "espnId": "15835",
    "exp": 14,
@@ -548,6 +561,19 @@
   },
   {
    "age": 24,
+   "espnId": "4691903",
+   "exp": 0,
+   "group": "defense",
+   "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4691903.png",
+   "injury": null,
+   "injuryDate": null,
+   "jersey": "90",
+   "name": "Mason Reiger",
+   "pos": "LB",
+   "status": "Active"
+  },
+  {
+   "age": 24,
    "espnId": "4428992",
    "exp": 4,
    "group": "defense",
@@ -696,7 +722,7 @@
    "group": "injuredReserveOrOut",
    "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4429013.png",
    "injury": "Injured Reserve",
-   "injuryDate": "2026-12-04T22:05Z",
+   "injuryDate": "2026-12-05T21:16Z",
    "jersey": "8",
    "name": "Tank Bigsby",
    "pos": "RB",
@@ -846,19 +872,6 @@
    "status": "Practice Squad"
   },
   {
-   "age": 28,
-   "espnId": "4239934",
-   "exp": 7,
-   "group": "practiceSquad",
-   "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4239934.png",
-   "injury": null,
-   "injuryDate": null,
-   "jersey": "34",
-   "name": "AJ Dillon",
-   "pos": "RB",
-   "status": "Practice Squad"
-  },
-  {
    "age": 26,
    "espnId": "4362186",
    "exp": 4,
@@ -937,19 +950,6 @@
    "status": "Practice Squad"
   },
   {
-   "age": 24,
-   "espnId": "4691903",
-   "exp": 0,
-   "group": "practiceSquad",
-   "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4691903.png",
-   "injury": null,
-   "injuryDate": null,
-   "jersey": "90",
-   "name": "Mason Reiger",
-   "pos": "LB",
-   "status": "Practice Squad"
-  },
-  {
    "age": 25,
    "espnId": "4428396",
    "exp": 1,
@@ -1015,5 +1015,5 @@
    "status": "Practice Squad"
   }
  ],
- "updated": "2026-12-05T07:00:55-05:00"
+ "updated": "2026-12-06T07:00:54-05:00"
 }
