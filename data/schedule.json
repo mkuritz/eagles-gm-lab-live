@@ -235,7 +235,7 @@
    "completed": false,
    "date": "2026-12-06T21:05Z",
    "name": "PHI @ ARI",
-   "status": "Scheduled",
+   "status": "In Progress",
    "teams": [
     {
      "abbr": "ARI",
@@ -358,5 +358,5 @@
    "week": 18
   }
  ],
- "updated": "2026-11-26T22:01:09-05:00"
+ "updated": "2026-12-06T16:05:56-05:00"
 }

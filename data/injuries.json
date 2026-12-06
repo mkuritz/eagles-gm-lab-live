@@ -3,6 +3,26 @@
   "live": true,
   "players": [
    {
+    "espnId": "4240585",
+    "gameStatus": "Out",
+    "gsisId": null,
+    "injury": null,
+    "name": "A.J. Epenesa",
+    "pos": "DE",
+    "practice": "",
+    "statusDate": "2026-12-06T19:36Z"
+   },
+   {
+    "espnId": "4696203",
+    "gameStatus": "Out",
+    "gsisId": null,
+    "injury": null,
+    "name": "Ajani Cornelius",
+    "pos": "OT",
+    "practice": "",
+    "statusDate": "2026-12-06T19:36Z"
+   },
+   {
     "espnId": "4250510",
     "gameStatus": "IR",
     "gsisId": null,
@@ -13,6 +33,16 @@
     "statusDate": "2026-09-01T03:46Z"
    },
    {
+    "espnId": "4879250",
+    "gameStatus": "Out",
+    "gsisId": null,
+    "injury": null,
+    "name": "Cole Payton",
+    "pos": "QB",
+    "practice": "",
+    "statusDate": "2026-12-06T19:47Z"
+   },
+   {
     "espnId": "3121023",
     "gameStatus": "Out",
     "gsisId": "00-0034351",
@@ -20,17 +50,7 @@
     "name": "Dallas Goedert",
     "pos": "TE",
     "practice": "Did Not Participate In Practice",
-    "statusDate": "2026-12-04T21:37Z"
-   },
-   {
-    "espnId": "4241478",
-    "gameStatus": "Questionable",
-    "gsisId": "00-0036912",
-    "injury": "Glute",
-    "name": "DeVonta Smith",
-    "pos": "WR",
-    "practice": "Limited Participation in Practice",
-    "statusDate": "2026-12-06T12:44Z"
+    "statusDate": "2026-12-06T19:36Z"
    },
    {
     "espnId": "4428850",
@@ -70,7 +90,7 @@
     "name": "Jonathan Jones",
     "pos": "CB",
     "practice": "Did Not Participate In Practice",
-    "statusDate": "2026-12-05T02:22Z"
+    "statusDate": "2026-12-06T19:36Z"
    },
    {
     "espnId": "3139368",
@@ -80,7 +100,7 @@
     "name": "Marcus Epps",
     "pos": "S",
     "practice": "Did Not Participate In Practice",
-    "statusDate": "2026-12-05T01:09Z"
+    "statusDate": "2026-12-06T19:36Z"
    },
    {
     "espnId": "4429013",
@@ -135,5 +155,5 @@
   ],
   "week": 13
  },
- "updated": "2026-12-06T10:00:57-05:00"
+ "updated": "2026-12-06T16:05:56-05:00"
 }

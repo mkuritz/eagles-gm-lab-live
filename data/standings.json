@@ -157,13 +157,25 @@
    "w": 3
   },
   {
+   "abbr": "TEN",
+   "conf": "AFC",
+   "l": 10,
+   "name": "Tennessee Titans",
+   "pa": 347,
+   "pf": 244,
+   "seed": "14",
+   "streak": "W1",
+   "t": 0,
+   "w": 2
+  },
+  {
    "abbr": "MIA",
    "conf": "AFC",
    "l": 10,
    "name": "Miami Dolphins",
    "pa": 273,
    "pf": 169,
-   "seed": "14",
+   "seed": "15",
    "streak": "L5",
    "t": 0,
    "w": 1
@@ -171,24 +183,12 @@
   {
    "abbr": "LAC",
    "conf": "AFC",
-   "l": 10,
+   "l": 11,
    "name": "Los Angeles Chargers",
-   "pa": 301,
-   "pf": 178,
-   "seed": "15",
-   "streak": "L2",
-   "t": 0,
-   "w": 1
-  },
-  {
-   "abbr": "TEN",
-   "conf": "AFC",
-   "l": 10,
-   "name": "Tennessee Titans",
-   "pa": 327,
-   "pf": 217,
+   "pa": 321,
+   "pf": 190,
    "seed": "16",
-   "streak": "L5",
+   "streak": "L3",
    "t": 0,
    "w": 1
   },
@@ -303,12 +303,12 @@
   {
    "abbr": "WSH",
    "conf": "NFC",
-   "l": 5,
+   "l": 6,
    "name": "Washington Commanders",
-   "pa": 260,
-   "pf": 245,
+   "pa": 287,
+   "pf": 265,
    "seed": "10",
-   "streak": "W3",
+   "streak": "L1",
    "t": 1,
    "w": 5
   },
@@ -341,12 +341,12 @@
    "conf": "NFC",
    "l": 8,
    "name": "Tampa Bay Buccaneers",
-   "pa": 247,
-   "pf": 243,
+   "pa": 259,
+   "pf": 263,
    "seed": "13",
-   "streak": "L3",
+   "streak": "W1",
    "t": 0,
-   "w": 3
+   "w": 4
   },
   {
    "abbr": "ATL",
@@ -385,5 +385,5 @@
    "w": 3
   }
  ],
- "updated": "2026-12-04T07:00:48-05:00"
+ "updated": "2026-12-06T16:05:55-05:00"
 }
