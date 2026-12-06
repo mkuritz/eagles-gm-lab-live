@@ -1,12 +1,12 @@
 {
- "lastRun": "2026-12-06T10:01:01-05:00",
+ "lastRun": "2026-12-06T13:05:59-05:00",
  "sources": {
   "contracts.json": {
    "error": null,
    "label": "Public contract data",
    "lastAttempt": "2026-11-08T07:06:18-05:00",
    "lastChange": "2026-12-05T07:00:59-05:00",
-   "lastSuccess": "2026-12-06T10:01:01-05:00",
+   "lastSuccess": "2026-12-06T13:05:59-05:00",
    "ok": true
   },
   "depth.json": {
@@ -14,28 +14,28 @@
    "label": "Public depth charts",
    "lastAttempt": "2026-11-08T07:04:18-05:00",
    "lastChange": "2026-12-06T07:00:57-05:00",
-   "lastSuccess": "2026-12-06T10:01:00-05:00",
+   "lastSuccess": "2026-12-06T13:05:58-05:00",
    "ok": true
   },
   "injuries.json": {
    "error": null,
    "label": "Same-day injury statuses (+ official report notes)",
    "lastChange": "2026-12-06T10:00:57-05:00",
-   "lastSuccess": "2026-12-06T10:00:57-05:00",
+   "lastSuccess": "2026-12-06T13:05:55-05:00",
    "ok": true
   },
   "roster.json": {
    "error": null,
    "label": "League team roster",
    "lastChange": "2026-12-06T10:00:56-05:00",
-   "lastSuccess": "2026-12-06T10:00:56-05:00",
+   "lastSuccess": "2026-12-06T13:05:54-05:00",
    "ok": true
   },
   "schedule.json": {
    "error": null,
    "label": "League team schedule",
    "lastChange": "2026-11-26T22:01:09-05:00",
-   "lastSuccess": "2026-12-06T10:00:57-05:00",
+   "lastSuccess": "2026-12-06T13:05:55-05:00",
    "ok": true
   },
   "sleeper_depth.json": {
@@ -49,7 +49,7 @@
    "error": null,
    "label": "League standings",
    "lastChange": "2026-12-04T07:00:48-05:00",
-   "lastSuccess": "2026-12-06T10:00:57-05:00",
+   "lastSuccess": "2026-12-06T13:05:54-05:00",
    "ok": true
   }
  },
