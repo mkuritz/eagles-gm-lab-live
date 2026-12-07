@@ -83,6 +83,16 @@
     "statusDate": "2026-12-07T16:44Z"
    },
    {
+    "espnId": "4245185",
+    "gameStatus": "Questionable",
+    "gsisId": null,
+    "injury": null,
+    "name": "Riq Woolen",
+    "pos": "CB",
+    "practice": "",
+    "statusDate": "2026-12-07T20:39Z"
+   },
+   {
     "espnId": "4429013",
     "gameStatus": "IR",
     "gsisId": "00-0038555",
@@ -135,5 +145,5 @@
   ],
   "week": 13
  },
- "updated": "2026-12-07T13:05:54-05:00"
+ "updated": "2026-12-07T17:05:54-05:00"
 }
