@@ -232,22 +232,22 @@
    "week": 12
   },
   {
-   "completed": false,
+   "completed": true,
    "date": "2026-12-06T21:05Z",
    "name": "PHI @ ARI",
-   "status": "In Progress",
+   "status": "Final",
    "teams": [
     {
      "abbr": "ARI",
      "homeAway": "home",
-     "score": null,
-     "winner": null
+     "score": "39",
+     "winner": true
     },
     {
      "abbr": "PHI",
      "homeAway": "away",
-     "score": null,
-     "winner": null
+     "score": "38",
+     "winner": false
     }
    ],
    "week": 13
@@ -358,5 +358,5 @@
    "week": 18
   }
  ],
- "updated": "2026-12-06T16:05:56-05:00"
+ "updated": "2026-12-06T22:01:00-05:00"
 }
