@@ -73,6 +73,16 @@
     "statusDate": "2026-12-05T00:32Z"
    },
    {
+    "espnId": "4432777",
+    "gameStatus": "Questionable",
+    "gsisId": null,
+    "injury": null,
+    "name": "Jeremiah Trotter Jr.",
+    "pos": "LB",
+    "practice": "",
+    "statusDate": "2026-12-06T22:02Z"
+   },
+   {
     "espnId": "4686104",
     "gameStatus": "IR",
     "gsisId": null,
@@ -155,5 +165,5 @@
   ],
   "week": 13
  },
- "updated": "2026-12-06T18:06:07-05:00"
+ "updated": "2026-12-06T19:06:00-05:00"
 }
