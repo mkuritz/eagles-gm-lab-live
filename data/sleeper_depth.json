@@ -11,15 +11,6 @@
   },
   {
    "depthOrder": null,
-   "depthPos": "DB",
-   "espnId": null,
-   "injury": null,
-   "name": "Christian Braswell",
-   "pos": "DB",
-   "status": "Active"
-  },
-  {
-   "depthOrder": null,
    "depthPos": "DL",
    "espnId": null,
    "injury": "Out",
@@ -142,15 +133,6 @@
    "injury": null,
    "name": "Jalyx Hunt",
    "pos": "DL",
-   "status": "Active"
-  },
-  {
-   "depthOrder": 3,
-   "depthPos": "LOLB",
-   "espnId": null,
-   "injury": null,
-   "name": "Mason Reiger",
-   "pos": "DE",
    "status": "Active"
   },
   {
@@ -361,15 +343,6 @@
    "status": "Active"
   },
   {
-   "depthOrder": 3,
-   "depthPos": "RB",
-   "espnId": 4239934,
-   "injury": null,
-   "name": "A.J. Dillon",
-   "pos": "RB",
-   "status": "Active"
-  },
-  {
    "depthOrder": 4,
    "depthPos": "RB",
    "espnId": null,
@@ -382,7 +355,7 @@
    "depthOrder": 1,
    "depthPos": "RCB",
    "espnId": null,
-   "injury": null,
+   "injury": "Questionable",
    "name": "Riq Woolen",
    "pos": "DB",
    "status": "Active"
@@ -460,7 +433,7 @@
    "status": "Active"
   },
   {
-   "depthOrder": 3,
+   "depthOrder": 2,
    "depthPos": "RWR",
    "espnId": null,
    "injury": null,
@@ -496,7 +469,7 @@
    "status": "Active"
   },
   {
-   "depthOrder": 2,
+   "depthOrder": 3,
    "depthPos": "SWR",
    "espnId": null,
    "injury": null,
@@ -516,9 +489,9 @@
   {
    "depthOrder": 1,
    "depthPos": "TE",
-   "espnId": null,
-   "injury": null,
-   "name": "Eli Stowers",
+   "espnId": 3121023,
+   "injury": "Out",
+   "name": "Dallas Goedert",
    "pos": "TE",
    "status": "Active"
   },
@@ -534,9 +507,9 @@
   {
    "depthOrder": 3,
    "depthPos": "TE",
-   "espnId": 3052096,
+   "espnId": null,
    "injury": null,
-   "name": "Johnny Mundt",
+   "name": "Eli Stowers",
    "pos": "TE",
    "status": "Active"
   },
@@ -552,9 +525,9 @@
   {
    "depthOrder": 5,
    "depthPos": "TE",
-   "espnId": 3121023,
-   "injury": "Out",
-   "name": "Dallas Goedert",
+   "espnId": 3052096,
+   "injury": null,
+   "name": "Johnny Mundt",
    "pos": "TE",
    "status": "Active"
   },
@@ -575,6 +548,15 @@
    "name": null,
    "pos": "DEF",
    "status": null
+  },
+  {
+   "depthOrder": null,
+   "depthPos": null,
+   "espnId": 4239934,
+   "injury": null,
+   "name": "A.J. Dillon",
+   "pos": "RB",
+   "status": "Active"
   },
   {
    "depthOrder": null,
@@ -734,6 +716,15 @@
    "depthPos": null,
    "espnId": null,
    "injury": null,
+   "name": "Mason Reiger",
+   "pos": "DE",
+   "status": "Active"
+  },
+  {
+   "depthOrder": null,
+   "depthPos": null,
+   "espnId": null,
+   "injury": null,
    "name": "Quentin Skinner",
    "pos": "WR",
    "status": "Active"
@@ -748,5 +739,5 @@
    "status": "Active"
   }
  ],
- "updated": "2026-12-07T07:01:02-05:00"
+ "updated": "2026-12-08T07:01:06-05:00"
 }

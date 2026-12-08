@@ -193,6 +193,18 @@
    "w": 3
   },
   {
+   "abbr": "ARI",
+   "conf": "NFC",
+   "l": 9,
+   "name": "Arizona Cardinals",
+   "pa": 388,
+   "pf": 247,
+   "seed": "14",
+   "streak": "W1",
+   "t": 0,
+   "w": 4
+  },
+  {
    "abbr": "SF",
    "conf": "NFC",
    "l": 1,
@@ -253,25 +265,13 @@
    "w": 7
   },
   {
-   "abbr": "LAR",
-   "conf": "NFC",
-   "l": 5,
-   "name": "Los Angeles Rams",
-   "pa": 217,
-   "pf": 284,
-   "seed": "7",
-   "streak": "L1",
-   "t": 0,
-   "w": 7
-  },
-  {
    "abbr": "GB",
    "conf": "NFC",
    "l": 5,
    "name": "Green Bay Packers",
    "pa": 267,
    "pf": 272,
-   "seed": "8",
+   "seed": "7",
    "streak": "W1",
    "t": 0,
    "w": 7
@@ -281,12 +281,24 @@
    "conf": "NFC",
    "l": 5,
    "name": "Seattle Seahawks",
-   "pa": 195,
-   "pf": 240,
+   "pa": 205,
+   "pf": 276,
+   "seed": "8",
+   "streak": "W1",
+   "t": 0,
+   "w": 7
+  },
+  {
+   "abbr": "LAR",
+   "conf": "NFC",
+   "l": 5,
+   "name": "Los Angeles Rams",
+   "pa": 217,
+   "pf": 284,
    "seed": "9",
    "streak": "L1",
    "t": 0,
-   "w": 6
+   "w": 7
   },
   {
    "abbr": "CAR",
@@ -315,12 +327,12 @@
   {
    "abbr": "DAL",
    "conf": "NFC",
-   "l": 7,
+   "l": 8,
    "name": "Dallas Cowboys",
-   "pa": 351,
-   "pf": 375,
+   "pa": 387,
+   "pf": 385,
    "seed": "11",
-   "streak": "L1",
+   "streak": "L2",
    "t": 0,
    "w": 5
   },
@@ -349,18 +361,6 @@
    "w": 4
   },
   {
-   "abbr": "ARI",
-   "conf": "NFC",
-   "l": 9,
-   "name": "Arizona Cardinals",
-   "pa": 388,
-   "pf": 247,
-   "seed": "14",
-   "streak": "W1",
-   "t": 0,
-   "w": 4
-  },
-  {
    "abbr": "ATL",
    "conf": "NFC",
    "l": 9,
@@ -385,5 +385,5 @@
    "w": 3
   }
  ],
- "updated": "2026-12-07T07:00:58-05:00"
+ "updated": "2026-12-08T07:01:02-05:00"
 }

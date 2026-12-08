@@ -689,6 +689,20 @@
   {
    "apy": 1.033,
    "apy_cap_pct": 0.003,
+   "gsis_id": "00-0040905",
+   "guaranteed": 0.0,
+   "is_active": true,
+   "otc_id": 13388,
+   "player": "Cole Wisniewski",
+   "position": "S",
+   "team": "Eagles",
+   "value": 3.1,
+   "year_signed": 2026,
+   "years": 3
+  },
+  {
+   "apy": 1.033,
+   "apy_cap_pct": 0.003,
    "gsis_id": "00-0040929",
    "guaranteed": 0.08,
    "is_active": true,
@@ -773,12 +787,40 @@
   {
    "apy": 0.33,
    "apy_cap_pct": 0.001,
+   "gsis_id": "00-0036265",
+   "guaranteed": 0.0,
+   "is_active": true,
+   "otc_id": 8802,
+   "player": "A.J. Dillon",
+   "position": "RB",
+   "team": "Eagles",
+   "value": 0.33,
+   "year_signed": 2026,
+   "years": 1
+  },
+  {
+   "apy": 0.33,
+   "apy_cap_pct": 0.001,
    "gsis_id": "00-0037612",
    "guaranteed": 0.0,
    "is_active": true,
    "otc_id": 10052,
    "player": "Evan Neal",
    "position": "RT",
+   "team": "Eagles",
+   "value": 0.33,
+   "year_signed": 2026,
+   "years": 1
+  },
+  {
+   "apy": 0.33,
+   "apy_cap_pct": 0.001,
+   "gsis_id": "00-0038590",
+   "guaranteed": 0.0,
+   "is_active": true,
+   "otc_id": 10974,
+   "player": "Justin Shorter",
+   "position": "WR",
    "team": "Eagles",
    "value": 0.33,
    "year_signed": 2026,
@@ -795,20 +837,6 @@
    "position": "IDL",
    "team": "Eagles",
    "value": 0.33,
-   "year_signed": 2026,
-   "years": 1
-  },
-  {
-   "apy": 0.318,
-   "apy_cap_pct": 0.001,
-   "gsis_id": "00-0040905",
-   "guaranteed": 0.0,
-   "is_active": true,
-   "otc_id": 13388,
-   "player": "Cole Wisniewski",
-   "position": "S",
-   "team": "Eagles",
-   "value": 0.318,
    "year_signed": 2026,
    "years": 1
   },
@@ -871,6 +899,20 @@
   {
    "apy": 0.247,
    "apy_cap_pct": 0.001,
+   "gsis_id": "00-0040396",
+   "guaranteed": 0.0,
+   "is_active": true,
+   "otc_id": 12661,
+   "player": "Dean Clark",
+   "position": "S",
+   "team": "Eagles",
+   "value": 0.247,
+   "year_signed": 2026,
+   "years": 1
+  },
+  {
+   "apy": 0.247,
+   "apy_cap_pct": 0.001,
    "gsis_id": "00-0038092",
    "guaranteed": 0.0,
    "is_active": true,
@@ -885,12 +927,26 @@
   {
    "apy": 0.247,
    "apy_cap_pct": 0.001,
-   "gsis_id": "00-0039489",
+   "gsis_id": "00-0040422",
    "guaranteed": 0.0,
    "is_active": true,
-   "otc_id": 12006,
-   "player": "Hayden Rucci",
-   "position": "TE",
+   "otc_id": 12787,
+   "player": "Jake Majors",
+   "position": "C",
+   "team": "Eagles",
+   "value": 0.247,
+   "year_signed": 2026,
+   "years": 1
+  },
+  {
+   "apy": 0.247,
+   "apy_cap_pct": 0.001,
+   "gsis_id": "00-0040586",
+   "guaranteed": 0.0,
+   "is_active": true,
+   "otc_id": 12509,
+   "player": "Jaydon Blue",
+   "position": "RB",
    "team": "Eagles",
    "value": 0.247,
    "year_signed": 2026,
@@ -967,5 +1023,5 @@
    "years": 1
   }
  ],
- "updated": "2026-12-05T07:00:59-05:00"
+ "updated": "2026-12-08T07:01:05-05:00"
 }
