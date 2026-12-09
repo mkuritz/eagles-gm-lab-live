@@ -13,6 +13,16 @@
     "statusDate": "2026-09-01T03:46Z"
    },
    {
+    "espnId": "4567123",
+    "gameStatus": "Questionable",
+    "gsisId": null,
+    "injury": null,
+    "name": "Byron Young",
+    "pos": "DT",
+    "practice": "",
+    "statusDate": "2026-12-09T21:53Z"
+   },
+   {
     "espnId": "3121023",
     "gameStatus": "Questionable",
     "gsisId": "00-0034351",
@@ -20,7 +30,17 @@
     "name": "Dallas Goedert",
     "pos": "TE",
     "practice": "Did Not Participate In Practice",
-    "statusDate": "2026-12-08T12:17Z"
+    "statusDate": "2026-12-09T21:27Z"
+   },
+   {
+    "espnId": "4241478",
+    "gameStatus": "Questionable",
+    "gsisId": "00-0036912",
+    "injury": "Glute",
+    "name": "DeVonta Smith",
+    "pos": "WR",
+    "practice": "Limited Participation in Practice",
+    "statusDate": "2026-12-09T21:35Z"
    },
    {
     "espnId": "4428850",
@@ -33,6 +53,26 @@
     "statusDate": "2026-11-21T21:09Z"
    },
    {
+    "espnId": "4567802",
+    "gameStatus": "Questionable",
+    "gsisId": "00-0040587",
+    "injury": "Heel",
+    "name": "Drew Kendall",
+    "pos": "C",
+    "practice": "Full Participation in Practice",
+    "statusDate": "2026-12-09T21:52Z"
+   },
+   {
+    "espnId": "4372414",
+    "gameStatus": "Questionable",
+    "gsisId": null,
+    "injury": null,
+    "name": "Elijah Moore",
+    "pos": "WR",
+    "practice": "",
+    "statusDate": "2026-12-09T21:50Z"
+   },
+   {
     "espnId": "4040715",
     "gameStatus": "IR",
     "gsisId": null,
@@ -43,6 +83,16 @@
     "statusDate": "2026-12-07T22:11Z"
    },
    {
+    "espnId": "4571162",
+    "gameStatus": "Questionable",
+    "gsisId": "00-0039740",
+    "injury": "Shoulder",
+    "name": "Jalyx Hunt",
+    "pos": "LB",
+    "practice": "Full Participation in Practice",
+    "statusDate": "2026-12-09T21:52Z"
+   },
+   {
     "espnId": "4432777",
     "gameStatus": "Questionable",
     "gsisId": null,
@@ -51,6 +101,16 @@
     "pos": "LB",
     "practice": "",
     "statusDate": "2026-12-06T22:02Z"
+   },
+   {
+    "espnId": "4685287",
+    "gameStatus": "Questionable",
+    "gsisId": null,
+    "injury": null,
+    "name": "Jihaad Campbell",
+    "pos": "LB",
+    "practice": "",
+    "statusDate": "2026-12-09T21:51Z"
    },
    {
     "espnId": "4686104",
@@ -73,6 +133,36 @@
     "statusDate": "2026-12-08T12:17Z"
    },
    {
+    "espnId": "4334215",
+    "gameStatus": "Questionable",
+    "gsisId": null,
+    "injury": null,
+    "name": "Jordan Mailata",
+    "pos": "OT",
+    "practice": "",
+    "statusDate": "2026-12-09T21:52Z"
+   },
+   {
+    "espnId": "4428992",
+    "gameStatus": "Questionable",
+    "gsisId": null,
+    "injury": null,
+    "name": "Kelee Ringo",
+    "pos": "CB",
+    "practice": "",
+    "statusDate": "2026-12-09T21:50Z"
+   },
+   {
+    "espnId": "4218312",
+    "gameStatus": "Questionable",
+    "gsisId": null,
+    "injury": null,
+    "name": "Kenny Moore II",
+    "pos": "CB",
+    "practice": "",
+    "statusDate": "2026-12-09T21:53Z"
+   },
+   {
     "espnId": "3139368",
     "gameStatus": "Questionable",
     "gsisId": "00-0034993",
@@ -81,6 +171,16 @@
     "pos": "S",
     "practice": "Did Not Participate In Practice",
     "statusDate": "2026-12-08T12:17Z"
+   },
+   {
+    "espnId": "4686273",
+    "gameStatus": "Questionable",
+    "gsisId": null,
+    "injury": null,
+    "name": "Quinyon Mitchell",
+    "pos": "CB",
+    "practice": "",
+    "statusDate": "2026-12-09T21:53Z"
    },
    {
     "espnId": "4245185",
@@ -135,5 +235,5 @@
   ],
   "week": 13
  },
- "updated": "2026-12-09T17:05:57-05:00"
+ "updated": "2026-12-09T18:05:45-05:00"
 }
