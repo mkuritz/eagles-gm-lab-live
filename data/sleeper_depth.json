@@ -76,7 +76,7 @@
    "depthOrder": 3,
    "depthPos": "LCB",
    "espnId": 2971027,
-   "injury": "Out",
+   "injury": "Questionable",
    "name": "Jonathan Jones",
    "pos": "DB",
    "status": "Active"
@@ -190,19 +190,10 @@
    "status": "Active"
   },
   {
-   "depthOrder": 2,
-   "depthPos": "NT",
-   "espnId": null,
-   "injury": null,
-   "name": "Gabe Hall",
-   "pos": "DT",
-   "status": "Active"
-  },
-  {
    "depthOrder": null,
    "depthPos": "OL",
    "espnId": null,
-   "injury": "Out",
+   "injury": null,
    "name": "Ajani Cornelius",
    "pos": "OL",
    "status": "Active"
@@ -319,7 +310,7 @@
    "depthOrder": 4,
    "depthPos": "QB",
    "espnId": null,
-   "injury": "Out",
+   "injury": null,
    "name": "Cole Payton",
    "pos": "QB",
    "status": "Active"
@@ -427,7 +418,7 @@
    "depthOrder": 3,
    "depthPos": "ROLB",
    "espnId": 4240585,
-   "injury": "Out",
+   "injury": null,
    "name": "A.J. Epenesa",
    "pos": "DE",
    "status": "Active"
@@ -454,7 +445,7 @@
    "depthOrder": 1,
    "depthPos": "SS",
    "espnId": 3139368,
-   "injury": "Out",
+   "injury": "Questionable",
    "name": "Marcus Epps",
    "pos": "DB",
    "status": "Active"
@@ -490,7 +481,7 @@
    "depthOrder": 1,
    "depthPos": "TE",
    "espnId": 3121023,
-   "injury": "Out",
+   "injury": "Questionable",
    "name": "Dallas Goedert",
    "pos": "TE",
    "status": "Active"
@@ -532,7 +523,7 @@
    "status": "Active"
   },
   {
-   "depthOrder": 9,
+   "depthOrder": 8,
    "depthPos": null,
    "espnId": null,
    "injury": "IR",
@@ -590,6 +581,15 @@
    "depthPos": null,
    "espnId": null,
    "injury": null,
+   "name": "Carson Steele",
+   "pos": "RB",
+   "status": "Active"
+  },
+  {
+   "depthOrder": null,
+   "depthPos": null,
+   "espnId": null,
+   "injury": null,
    "name": "Charles Walker",
    "pos": "DT",
    "status": "Active"
@@ -635,6 +635,15 @@
    "depthPos": null,
    "espnId": null,
    "injury": null,
+   "name": "Gabe Hall",
+   "pos": "DT",
+   "status": "Active"
+  },
+  {
+   "depthOrder": null,
+   "depthPos": null,
+   "espnId": null,
+   "injury": null,
    "name": "Hayden Rucci",
    "pos": "TE",
    "status": "Active"
@@ -655,15 +664,6 @@
    "injury": null,
    "name": "Jake Majors",
    "pos": "OL",
-   "status": "Active"
-  },
-  {
-   "depthOrder": null,
-   "depthPos": null,
-   "espnId": null,
-   "injury": null,
-   "name": "Jaydon Blue",
-   "pos": "RB",
    "status": "Active"
   },
   {
@@ -739,5 +739,5 @@
    "status": "Active"
   }
  ],
- "updated": "2026-12-08T07:01:06-05:00"
+ "updated": "2026-12-09T07:00:54-05:00"
 }

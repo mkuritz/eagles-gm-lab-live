@@ -123,8 +123,8 @@
    "exp": 9,
    "group": "offense",
    "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3121023.png",
-   "injury": "Out",
-   "injuryDate": "2026-12-07T16:44Z",
+   "injury": "Questionable",
+   "injuryDate": "2026-12-08T12:17Z",
    "jersey": "88",
    "name": "Dallas Goedert",
    "pos": "TE",
@@ -422,8 +422,8 @@
    "exp": 8,
    "group": "defense",
    "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3139368.png",
-   "injury": "Out",
-   "injuryDate": "2026-12-07T16:44Z",
+   "injury": "Questionable",
+   "injuryDate": "2026-12-08T12:17Z",
    "jersey": "29",
    "name": "Marcus Epps",
    "pos": "S",
@@ -440,19 +440,6 @@
    "jersey": "52",
    "name": "Jonathan Greenard",
    "pos": "LB",
-   "status": "Active"
-  },
-  {
-   "age": 25,
-   "espnId": "4429731",
-   "exp": 1,
-   "group": "defense",
-   "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4429731.png",
-   "injury": null,
-   "injuryDate": null,
-   "jersey": "96",
-   "name": "Gabe Hall",
-   "pos": "DT",
    "status": "Active"
   },
   {
@@ -474,8 +461,8 @@
    "exp": 11,
    "group": "defense",
    "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/2971027.png",
-   "injury": "Out",
-   "injuryDate": "2026-12-07T16:44Z",
+   "injury": "Questionable",
+   "injuryDate": "2026-12-08T12:17Z",
    "jersey": "31",
    "name": "Jonathan Jones",
    "pos": "CB",
@@ -963,6 +950,19 @@
    "status": "Practice Squad"
   },
   {
+   "age": 24,
+   "espnId": "4714365",
+   "exp": 2,
+   "group": "practiceSquad",
+   "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4714365.png",
+   "injury": null,
+   "injuryDate": null,
+   "jersey": "34",
+   "name": "Carson Steele",
+   "pos": "RB",
+   "status": "Practice Squad"
+  },
+  {
    "age": 23,
    "espnId": "5344965",
    "exp": 0,
@@ -989,5 +989,5 @@
    "status": "Practice Squad"
   }
  ],
- "updated": "2026-12-08T07:01:02-05:00"
+ "updated": "2026-12-09T07:00:50-05:00"
 }
