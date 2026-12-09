@@ -103,16 +103,6 @@
     "statusDate": "2026-12-05T21:16Z"
    },
    {
-    "espnId": "4259590",
-    "gameStatus": "Questionable",
-    "gsisId": null,
-    "injury": null,
-    "name": "Tariq Castro-Fields",
-    "pos": "CB",
-    "practice": "",
-    "statusDate": "2026-08-29T22:16Z"
-   },
-   {
     "espnId": "4878896",
     "gameStatus": "Out",
     "gsisId": null,
@@ -145,5 +135,5 @@
   ],
   "week": 13
  },
- "updated": "2026-12-09T07:00:51-05:00"
+ "updated": "2026-12-09T17:05:57-05:00"
 }
