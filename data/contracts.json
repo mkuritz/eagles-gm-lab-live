@@ -771,20 +771,6 @@
    "years": 4
   },
   {
-   "apy": 0.968,
-   "apy_cap_pct": 0.003,
-   "gsis_id": "00-0039265",
-   "guaranteed": 0.0,
-   "is_active": true,
-   "otc_id": 11995,
-   "player": "Gabe Hall",
-   "position": "IDL",
-   "team": "Eagles",
-   "value": 1.935,
-   "year_signed": 2026,
-   "years": 2
-  },
-  {
    "apy": 0.33,
    "apy_cap_pct": 0.001,
    "gsis_id": "00-0036265",
@@ -855,7 +841,7 @@
    "years": 1
   },
   {
-   "apy": 0.283,
+   "apy": 0.318,
    "apy_cap_pct": 0.001,
    "gsis_id": "00-0041162",
    "guaranteed": 0.0,
@@ -864,7 +850,7 @@
    "player": "Mason Reiger",
    "position": "ED",
    "team": "Eagles",
-   "value": 0.283,
+   "value": 0.318,
    "year_signed": 2026,
    "years": 1
   },
@@ -877,20 +863,6 @@
    "otc_id": 11092,
    "player": "Anfernee Orji",
    "position": "LB",
-   "team": "Eagles",
-   "value": 0.247,
-   "year_signed": 2026,
-   "years": 1
-  },
-  {
-   "apy": 0.247,
-   "apy_cap_pct": 0.001,
-   "gsis_id": "00-0038616",
-   "guaranteed": 0.0,
-   "is_active": true,
-   "otc_id": 11026,
-   "player": "Christian Braswell",
-   "position": "CB",
    "team": "Eagles",
    "value": 0.247,
    "year_signed": 2026,
@@ -927,12 +899,12 @@
   {
    "apy": 0.247,
    "apy_cap_pct": 0.001,
-   "gsis_id": "00-0040422",
+   "gsis_id": "00-0039489",
    "guaranteed": 0.0,
    "is_active": true,
-   "otc_id": 12787,
-   "player": "Jake Majors",
-   "position": "C",
+   "otc_id": 12006,
+   "player": "Hayden Rucci",
+   "position": "TE",
    "team": "Eagles",
    "value": 0.247,
    "year_signed": 2026,
@@ -941,12 +913,12 @@
   {
    "apy": 0.247,
    "apy_cap_pct": 0.001,
-   "gsis_id": "00-0040586",
+   "gsis_id": "00-0040422",
    "guaranteed": 0.0,
    "is_active": true,
-   "otc_id": 12509,
-   "player": "Jaydon Blue",
-   "position": "RB",
+   "otc_id": 12787,
+   "player": "Jake Majors",
+   "position": "C",
    "team": "Eagles",
    "value": 0.247,
    "year_signed": 2026,
@@ -1023,5 +995,5 @@
    "years": 1
   }
  ],
- "updated": "2026-12-08T07:01:05-05:00"
+ "updated": "2026-12-10T07:01:17-05:00"
 }

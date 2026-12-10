@@ -58,7 +58,7 @@
    "depthOrder": 1,
    "depthPos": "LCB",
    "espnId": null,
-   "injury": null,
+   "injury": "Questionable",
    "name": "Quinyon Mitchell",
    "pos": "CB",
    "status": "Active"
@@ -67,7 +67,7 @@
    "depthOrder": 2,
    "depthPos": "LCB",
    "espnId": 4218312,
-   "injury": null,
+   "injury": "Questionable",
    "name": "Kenny Moore II",
    "pos": "CB",
    "status": "Active"
@@ -130,7 +130,7 @@
    "depthOrder": 2,
    "depthPos": "LOLB",
    "espnId": null,
-   "injury": null,
+   "injury": "Questionable",
    "name": "Jalyx Hunt",
    "pos": "DL",
    "status": "Active"
@@ -148,7 +148,7 @@
    "depthOrder": 1,
    "depthPos": "LWR",
    "espnId": null,
-   "injury": null,
+   "injury": "Questionable",
    "name": "DeVonta Smith",
    "pos": "WR",
    "status": "Active"
@@ -157,7 +157,7 @@
    "depthOrder": 4,
    "depthPos": "LWR",
    "espnId": null,
-   "injury": null,
+   "injury": "Questionable",
    "name": "Elijah Moore",
    "pos": "WR",
    "status": "Active"
@@ -202,7 +202,7 @@
    "depthOrder": null,
    "depthPos": "OL",
    "espnId": null,
-   "injury": null,
+   "injury": "Questionable",
    "name": "Drew Kendall",
    "pos": "C",
    "status": "Active"
@@ -220,7 +220,7 @@
    "depthOrder": null,
    "depthPos": "OL",
    "espnId": 4334215,
-   "injury": null,
+   "injury": "Questionable",
    "name": "Jordan Mailata",
    "pos": "T",
    "status": "Active"
@@ -355,7 +355,7 @@
    "depthOrder": 2,
    "depthPos": "RCB",
    "espnId": null,
-   "injury": null,
+   "injury": "Questionable",
    "name": "Kelee Ringo",
    "pos": "DB",
    "status": "Active"
@@ -373,7 +373,7 @@
    "depthOrder": 2,
    "depthPos": "RDE",
    "espnId": null,
-   "injury": null,
+   "injury": "Questionable",
    "name": "Byron Young",
    "pos": "DL",
    "status": "Active"
@@ -382,7 +382,7 @@
    "depthOrder": 1,
    "depthPos": "RILB",
    "espnId": null,
-   "injury": null,
+   "injury": "Questionable",
    "name": "Jihaad Campbell",
    "pos": "LB",
    "status": "Active"
@@ -424,7 +424,7 @@
    "status": "Active"
   },
   {
-   "depthOrder": 2,
+   "depthOrder": 3,
    "depthPos": "RWR",
    "espnId": null,
    "injury": null,
@@ -460,7 +460,7 @@
    "status": "Active"
   },
   {
-   "depthOrder": 3,
+   "depthOrder": 2,
    "depthPos": "SWR",
    "espnId": null,
    "injury": null,
@@ -635,15 +635,6 @@
    "depthPos": null,
    "espnId": null,
    "injury": null,
-   "name": "Gabe Hall",
-   "pos": "DT",
-   "status": "Active"
-  },
-  {
-   "depthOrder": null,
-   "depthPos": null,
-   "espnId": null,
-   "injury": null,
    "name": "Hayden Rucci",
    "pos": "TE",
    "status": "Active"
@@ -673,15 +664,6 @@
    "injury": null,
    "name": "Joshua Weru",
    "pos": "DE",
-   "status": "Active"
-  },
-  {
-   "depthOrder": null,
-   "depthPos": null,
-   "espnId": null,
-   "injury": null,
-   "name": "Justin Shorter",
-   "pos": "WR",
    "status": "Active"
   },
   {
@@ -734,10 +716,28 @@
    "depthPos": null,
    "espnId": null,
    "injury": null,
+   "name": "Shaun Wade",
+   "pos": "CB",
+   "status": "Active"
+  },
+  {
+   "depthOrder": null,
+   "depthPos": null,
+   "espnId": null,
+   "injury": null,
+   "name": "Tariq Castro-Fields",
+   "pos": "DB",
+   "status": "Active"
+  },
+  {
+   "depthOrder": null,
+   "depthPos": null,
+   "espnId": null,
+   "injury": null,
    "name": "Zion Wilson",
    "pos": "DT",
    "status": "Active"
   }
  ],
- "updated": "2026-12-09T07:00:54-05:00"
+ "updated": "2026-12-10T07:01:17-05:00"
 }
