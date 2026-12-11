@@ -40,7 +40,7 @@
     "name": "DeVonta Smith",
     "pos": "WR",
     "practice": "Limited Participation in Practice",
-    "statusDate": "2026-12-09T21:35Z"
+    "statusDate": "2026-12-10T22:24Z"
    },
    {
     "espnId": "4428850",
@@ -63,16 +63,6 @@
     "statusDate": "2026-12-09T21:52Z"
    },
    {
-    "espnId": "4372414",
-    "gameStatus": "Questionable",
-    "gsisId": "00-0036980",
-    "injury": "Illness",
-    "name": "Elijah Moore",
-    "pos": "WR",
-    "practice": "Did Not Participate In Practice",
-    "statusDate": "2026-12-09T21:50Z"
-   },
-   {
     "espnId": "4040715",
     "gameStatus": "IR",
     "gsisId": null,
@@ -81,16 +71,6 @@
     "pos": "QB",
     "practice": "",
     "statusDate": "2026-12-07T22:11Z"
-   },
-   {
-    "espnId": "4571162",
-    "gameStatus": "Questionable",
-    "gsisId": "00-0039740",
-    "injury": "Shoulder",
-    "name": "Jalyx Hunt",
-    "pos": "LB",
-    "practice": "Limited Participation in Practice",
-    "statusDate": "2026-12-09T21:52Z"
    },
    {
     "espnId": "4432777",
@@ -133,16 +113,6 @@
     "statusDate": "2026-12-08T12:17Z"
    },
    {
-    "espnId": "4334215",
-    "gameStatus": "Questionable",
-    "gsisId": "00-0034429",
-    "injury": "Ankle",
-    "name": "Jordan Mailata",
-    "pos": "OT",
-    "practice": "Limited Participation in Practice",
-    "statusDate": "2026-12-09T21:52Z"
-   },
-   {
     "espnId": "4428992",
     "gameStatus": "Questionable",
     "gsisId": "00-0039140",
@@ -161,6 +131,16 @@
     "pos": "CB",
     "practice": "Limited Participation in Practice",
     "statusDate": "2026-12-09T21:53Z"
+   },
+   {
+    "espnId": "4035624",
+    "gameStatus": "Questionable",
+    "gsisId": null,
+    "injury": null,
+    "name": "Landon Dickerson",
+    "pos": "G",
+    "practice": "",
+    "statusDate": "2026-12-10T22:20Z"
    },
    {
     "espnId": "3139368",
@@ -235,5 +215,5 @@
   ],
   "week": 14
  },
- "updated": "2026-12-10T16:06:03-05:00"
+ "updated": "2026-12-10T19:05:52-05:00"
 }
