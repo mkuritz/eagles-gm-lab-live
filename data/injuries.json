@@ -135,11 +135,11 @@
    {
     "espnId": "4035624",
     "gameStatus": "Questionable",
-    "gsisId": null,
-    "injury": null,
+    "gsisId": "00-0037002",
+    "injury": "Knee",
     "name": "Landon Dickerson",
     "pos": "G",
-    "practice": "",
+    "practice": "Limited Participation in Practice",
     "statusDate": "2026-12-10T22:20Z"
    },
    {
@@ -150,7 +150,7 @@
     "name": "Marcus Epps",
     "pos": "S",
     "practice": "Limited Participation in Practice",
-    "statusDate": "2026-12-08T12:17Z"
+    "statusDate": "2026-12-11T01:16Z"
    },
    {
     "espnId": "4686273",
@@ -215,5 +215,5 @@
   ],
   "week": 14
  },
- "updated": "2026-12-10T19:05:52-05:00"
+ "updated": "2026-12-11T07:00:56-05:00"
 }

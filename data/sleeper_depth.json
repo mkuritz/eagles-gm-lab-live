@@ -130,7 +130,7 @@
    "depthOrder": 2,
    "depthPos": "LOLB",
    "espnId": null,
-   "injury": "Questionable",
+   "injury": null,
    "name": "Jalyx Hunt",
    "pos": "DL",
    "status": "Active"
@@ -157,7 +157,7 @@
    "depthOrder": 4,
    "depthPos": "LWR",
    "espnId": null,
-   "injury": "Questionable",
+   "injury": null,
    "name": "Elijah Moore",
    "pos": "WR",
    "status": "Active"
@@ -220,7 +220,7 @@
    "depthOrder": null,
    "depthPos": "OL",
    "espnId": 4334215,
-   "injury": "Questionable",
+   "injury": null,
    "name": "Jordan Mailata",
    "pos": "T",
    "status": "Active"
@@ -229,7 +229,7 @@
    "depthOrder": null,
    "depthPos": "OL",
    "espnId": null,
-   "injury": null,
+   "injury": "Questionable",
    "name": "Landon Dickerson",
    "pos": "OL",
    "status": "Active"
@@ -394,6 +394,15 @@
    "injury": "Questionable",
    "name": "Jeremiah Trotter Jr.",
    "pos": "LB",
+   "status": "Active"
+  },
+  {
+   "depthOrder": 3,
+   "depthPos": "RILB",
+   "espnId": null,
+   "injury": null,
+   "name": "Mason Reiger",
+   "pos": "DE",
    "status": "Active"
   },
   {
@@ -635,6 +644,15 @@
    "depthPos": null,
    "espnId": null,
    "injury": null,
+   "name": "Gabe Hall",
+   "pos": "DT",
+   "status": "Active"
+  },
+  {
+   "depthOrder": null,
+   "depthPos": null,
+   "espnId": null,
+   "injury": null,
    "name": "Hayden Rucci",
    "pos": "TE",
    "status": "Active"
@@ -698,15 +716,6 @@
    "depthPos": null,
    "espnId": null,
    "injury": null,
-   "name": "Mason Reiger",
-   "pos": "DE",
-   "status": "Active"
-  },
-  {
-   "depthOrder": null,
-   "depthPos": null,
-   "espnId": null,
-   "injury": null,
    "name": "Quentin Skinner",
    "pos": "WR",
    "status": "Active"
@@ -739,5 +748,5 @@
    "status": "Active"
   }
  ],
- "updated": "2026-12-10T07:01:17-05:00"
+ "updated": "2026-12-11T07:00:59-05:00"
 }

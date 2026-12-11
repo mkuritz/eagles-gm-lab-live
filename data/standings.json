@@ -109,26 +109,26 @@
    "w": 8
   },
   {
-   "abbr": "NE",
-   "conf": "AFC",
-   "l": 5,
-   "name": "New England Patriots",
-   "pa": 276,
-   "pf": 282,
-   "seed": "7",
-   "streak": "W2",
-   "t": 0,
-   "w": 7
-  },
-  {
    "abbr": "CLE",
    "conf": "AFC",
    "l": 5,
    "name": "Cleveland Browns",
    "pa": 246,
    "pf": 228,
-   "seed": "8",
+   "seed": "7",
    "streak": "W1",
+   "t": 0,
+   "w": 7
+  },
+  {
+   "abbr": "NE",
+   "conf": "AFC",
+   "l": 6,
+   "name": "New England Patriots",
+   "pa": 286,
+   "pf": 291,
+   "seed": "8",
+   "streak": "L1",
    "t": 0,
    "w": 7
   },
@@ -229,26 +229,26 @@
    "w": 10
   },
   {
+   "abbr": "MIN",
+   "conf": "NFC",
+   "l": 3,
+   "name": "Minnesota Vikings",
+   "pa": 201,
+   "pf": 254,
+   "seed": "5",
+   "streak": "W3",
+   "t": 0,
+   "w": 10
+  },
+  {
    "abbr": "DET",
    "conf": "NFC",
    "l": 3,
    "name": "Detroit Lions",
    "pa": 271,
    "pf": 343,
-   "seed": "5",
-   "streak": "W1",
-   "t": 0,
-   "w": 9
-  },
-  {
-   "abbr": "MIN",
-   "conf": "NFC",
-   "l": 3,
-   "name": "Minnesota Vikings",
-   "pa": 192,
-   "pf": 244,
    "seed": "6",
-   "streak": "W2",
+   "streak": "W1",
    "t": 0,
    "w": 9
   },
@@ -385,5 +385,5 @@
    "w": 3
   }
  ],
- "updated": "2026-12-08T07:01:02-05:00"
+ "updated": "2026-12-11T07:00:55-05:00"
 }
