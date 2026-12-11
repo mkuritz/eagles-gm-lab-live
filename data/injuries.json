@@ -24,23 +24,13 @@
    },
    {
     "espnId": "3121023",
-    "gameStatus": "Doubtful",
+    "gameStatus": "Out",
     "gsisId": "00-0034351",
     "injury": "Shoulder",
     "name": "Dallas Goedert",
     "pos": "TE",
     "practice": "Did Not Participate In Practice",
-    "statusDate": "2026-12-11T17:34Z"
-   },
-   {
-    "espnId": "4241478",
-    "gameStatus": "Questionable",
-    "gsisId": "00-0036912",
-    "injury": "Glute",
-    "name": "DeVonta Smith",
-    "pos": "WR",
-    "practice": "Limited Participation in Practice",
-    "statusDate": "2026-12-10T22:24Z"
+    "statusDate": "2026-12-11T20:56Z"
    },
    {
     "espnId": "4428850",
@@ -215,5 +205,5 @@
   ],
   "week": 14
  },
- "updated": "2026-12-11T16:05:57-05:00"
+ "updated": "2026-12-11T17:06:01-05:00"
 }
