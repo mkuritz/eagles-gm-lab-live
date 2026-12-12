@@ -49,8 +49,8 @@
     "injury": "Concussion",
     "name": "Jeremiah Trotter Jr.",
     "pos": "LB",
-    "practice": "Did Not Participate In Practice",
-    "statusDate": "2026-12-11T22:13Z"
+    "practice": "Limited Participation in Practice",
+    "statusDate": "2026-12-12T00:05Z"
    },
    {
     "espnId": "4686104",
@@ -70,7 +70,7 @@
     "name": "Jonathan Jones",
     "pos": "CB",
     "practice": "Did Not Participate In Practice",
-    "statusDate": "2026-12-11T22:12Z"
+    "statusDate": "2026-12-12T02:19Z"
    },
    {
     "espnId": "4428992",
@@ -80,7 +80,7 @@
     "name": "Kelee Ringo",
     "pos": "CB",
     "practice": "Did Not Participate In Practice",
-    "statusDate": "2026-12-11T22:12Z"
+    "statusDate": "2026-12-12T02:21Z"
    },
    {
     "espnId": "4218312",
@@ -100,7 +100,7 @@
     "name": "Riq Woolen",
     "pos": "CB",
     "practice": "Did Not Participate In Practice",
-    "statusDate": "2026-12-11T22:13Z"
+    "statusDate": "2026-12-11T23:57Z"
    },
    {
     "espnId": "4429013",
@@ -145,5 +145,5 @@
   ],
   "week": 14
  },
- "updated": "2026-12-11T19:05:59-05:00"
+ "updated": "2026-12-12T07:01:01-05:00"
 }

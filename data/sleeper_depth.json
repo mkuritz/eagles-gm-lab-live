@@ -58,7 +58,7 @@
    "depthOrder": 1,
    "depthPos": "LCB",
    "espnId": null,
-   "injury": "Questionable",
+   "injury": null,
    "name": "Quinyon Mitchell",
    "pos": "CB",
    "status": "Active"
@@ -76,7 +76,7 @@
    "depthOrder": 3,
    "depthPos": "LCB",
    "espnId": 2971027,
-   "injury": "Questionable",
+   "injury": "Out",
    "name": "Jonathan Jones",
    "pos": "DB",
    "status": "Active"
@@ -148,7 +148,7 @@
    "depthOrder": 1,
    "depthPos": "LWR",
    "espnId": null,
-   "injury": "Questionable",
+   "injury": null,
    "name": "DeVonta Smith",
    "pos": "WR",
    "status": "Active"
@@ -202,7 +202,7 @@
    "depthOrder": null,
    "depthPos": "OL",
    "espnId": null,
-   "injury": "Questionable",
+   "injury": null,
    "name": "Drew Kendall",
    "pos": "C",
    "status": "Active"
@@ -229,7 +229,7 @@
    "depthOrder": null,
    "depthPos": "OL",
    "espnId": null,
-   "injury": "Questionable",
+   "injury": null,
    "name": "Landon Dickerson",
    "pos": "OL",
    "status": "Active"
@@ -346,7 +346,7 @@
    "depthOrder": 1,
    "depthPos": "RCB",
    "espnId": null,
-   "injury": "Questionable",
+   "injury": "Out",
    "name": "Riq Woolen",
    "pos": "DB",
    "status": "Active"
@@ -355,7 +355,7 @@
    "depthOrder": 2,
    "depthPos": "RCB",
    "espnId": null,
-   "injury": "Questionable",
+   "injury": "Out",
    "name": "Kelee Ringo",
    "pos": "DB",
    "status": "Active"
@@ -373,7 +373,7 @@
    "depthOrder": 2,
    "depthPos": "RDE",
    "espnId": null,
-   "injury": "Questionable",
+   "injury": null,
    "name": "Byron Young",
    "pos": "DL",
    "status": "Active"
@@ -382,7 +382,7 @@
    "depthOrder": 1,
    "depthPos": "RILB",
    "espnId": null,
-   "injury": "Questionable",
+   "injury": null,
    "name": "Jihaad Campbell",
    "pos": "LB",
    "status": "Active"
@@ -391,7 +391,7 @@
    "depthOrder": 2,
    "depthPos": "RILB",
    "espnId": null,
-   "injury": "Questionable",
+   "injury": "Out",
    "name": "Jeremiah Trotter Jr.",
    "pos": "LB",
    "status": "Active"
@@ -454,7 +454,7 @@
    "depthOrder": 1,
    "depthPos": "SS",
    "espnId": 3139368,
-   "injury": "Questionable",
+   "injury": null,
    "name": "Marcus Epps",
    "pos": "DB",
    "status": "Active"
@@ -489,15 +489,6 @@
   {
    "depthOrder": 1,
    "depthPos": "TE",
-   "espnId": 3121023,
-   "injury": "Questionable",
-   "name": "Dallas Goedert",
-   "pos": "TE",
-   "status": "Active"
-  },
-  {
-   "depthOrder": 2,
-   "depthPos": "TE",
    "espnId": 15835,
    "injury": null,
    "name": "Zach Ertz",
@@ -505,7 +496,7 @@
    "status": "Active"
   },
   {
-   "depthOrder": 3,
+   "depthOrder": 2,
    "depthPos": "TE",
    "espnId": null,
    "injury": null,
@@ -514,7 +505,7 @@
    "status": "Active"
   },
   {
-   "depthOrder": 4,
+   "depthOrder": 3,
    "depthPos": "TE",
    "espnId": null,
    "injury": null,
@@ -523,11 +514,20 @@
    "status": "Active"
   },
   {
-   "depthOrder": 5,
+   "depthOrder": 4,
    "depthPos": "TE",
    "espnId": 3052096,
    "injury": null,
    "name": "Johnny Mundt",
+   "pos": "TE",
+   "status": "Active"
+  },
+  {
+   "depthOrder": 5,
+   "depthPos": "TE",
+   "espnId": 3121023,
+   "injury": "Out",
+   "name": "Dallas Goedert",
    "pos": "TE",
    "status": "Active"
   },
@@ -748,5 +748,5 @@
    "status": "Active"
   }
  ],
- "updated": "2026-12-11T07:00:59-05:00"
+ "updated": "2026-12-12T07:01:04-05:00"
 }
