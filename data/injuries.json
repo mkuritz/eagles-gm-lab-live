@@ -13,16 +13,6 @@
     "statusDate": "2026-09-01T03:46Z"
    },
    {
-    "espnId": "4567123",
-    "gameStatus": "Questionable",
-    "gsisId": "00-0038978",
-    "injury": "Knee",
-    "name": "Byron Young",
-    "pos": "DT",
-    "practice": "Limited Participation in Practice",
-    "statusDate": "2026-12-10T01:15Z"
-   },
-   {
     "espnId": "3121023",
     "gameStatus": "Out",
     "gsisId": "00-0034351",
@@ -43,16 +33,6 @@
     "statusDate": "2026-11-21T21:09Z"
    },
    {
-    "espnId": "4567802",
-    "gameStatus": "Questionable",
-    "gsisId": "00-0040587",
-    "injury": "Heel",
-    "name": "Drew Kendall",
-    "pos": "C",
-    "practice": "Limited Participation in Practice",
-    "statusDate": "2026-12-09T21:52Z"
-   },
-   {
     "espnId": "4040715",
     "gameStatus": "IR",
     "gsisId": null,
@@ -64,23 +44,13 @@
    },
    {
     "espnId": "4432777",
-    "gameStatus": "Questionable",
+    "gameStatus": "Out",
     "gsisId": "00-0039826",
     "injury": "Concussion",
     "name": "Jeremiah Trotter Jr.",
     "pos": "LB",
     "practice": "Did Not Participate In Practice",
-    "statusDate": "2026-12-10T00:50Z"
-   },
-   {
-    "espnId": "4685287",
-    "gameStatus": "Questionable",
-    "gsisId": "00-0040708",
-    "injury": "Knee",
-    "name": "Jihaad Campbell",
-    "pos": "LB",
-    "practice": "Limited Participation in Practice",
-    "statusDate": "2026-12-10T01:03Z"
+    "statusDate": "2026-12-11T22:13Z"
    },
    {
     "espnId": "4686104",
@@ -94,23 +64,23 @@
    },
    {
     "espnId": "2971027",
-    "gameStatus": "Questionable",
+    "gameStatus": "Out",
     "gsisId": "00-0032580",
     "injury": "Ankle",
     "name": "Jonathan Jones",
     "pos": "CB",
     "practice": "Did Not Participate In Practice",
-    "statusDate": "2026-12-08T12:17Z"
+    "statusDate": "2026-12-11T22:12Z"
    },
    {
     "espnId": "4428992",
-    "gameStatus": "Questionable",
+    "gameStatus": "Out",
     "gsisId": "00-0039140",
     "injury": "Hamstring",
     "name": "Kelee Ringo",
     "pos": "CB",
     "practice": "Did Not Participate In Practice",
-    "statusDate": "2026-12-09T21:50Z"
+    "statusDate": "2026-12-11T22:12Z"
    },
    {
     "espnId": "4218312",
@@ -123,44 +93,14 @@
     "statusDate": "2026-12-09T21:53Z"
    },
    {
-    "espnId": "4035624",
-    "gameStatus": "Questionable",
-    "gsisId": "00-0037002",
-    "injury": "Knee",
-    "name": "Landon Dickerson",
-    "pos": "G",
-    "practice": "Limited Participation in Practice",
-    "statusDate": "2026-12-10T22:20Z"
-   },
-   {
-    "espnId": "3139368",
-    "gameStatus": "Questionable",
-    "gsisId": "00-0034993",
-    "injury": "Foot",
-    "name": "Marcus Epps",
-    "pos": "S",
-    "practice": "Limited Participation in Practice",
-    "statusDate": "2026-12-11T01:16Z"
-   },
-   {
-    "espnId": "4686273",
-    "gameStatus": "Questionable",
-    "gsisId": "00-0039888",
-    "injury": "Quadricep",
-    "name": "Quinyon Mitchell",
-    "pos": "CB",
-    "practice": "Limited Participation in Practice",
-    "statusDate": "2026-12-10T01:10Z"
-   },
-   {
     "espnId": "4245185",
-    "gameStatus": "Questionable",
+    "gameStatus": "Out",
     "gsisId": "00-0037079",
     "injury": "Quadricep",
     "name": "Riq Woolen",
     "pos": "CB",
     "practice": "Did Not Participate In Practice",
-    "statusDate": "2026-12-10T00:55Z"
+    "statusDate": "2026-12-11T22:13Z"
    },
    {
     "espnId": "4429013",
@@ -170,7 +110,7 @@
     "name": "Tank Bigsby",
     "pos": "RB",
     "practice": "Full Participation in Practice",
-    "statusDate": "2026-12-09T22:01Z"
+    "statusDate": "2026-12-11T22:30Z"
    },
    {
     "espnId": "4878896",
@@ -205,5 +145,5 @@
   ],
   "week": 14
  },
- "updated": "2026-12-11T17:06:01-05:00"
+ "updated": "2026-12-11T19:05:59-05:00"
 }
