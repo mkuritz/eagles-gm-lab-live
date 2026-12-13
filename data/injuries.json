@@ -53,16 +53,6 @@
     "statusDate": "2026-12-07T22:11Z"
    },
    {
-    "espnId": "4571162",
-    "gameStatus": "Questionable",
-    "gsisId": "00-0039740",
-    "injury": "Shoulder",
-    "name": "Jalyx Hunt",
-    "pos": "LB",
-    "practice": "Full Participation in Practice",
-    "statusDate": "2026-12-13T18:32Z"
-   },
-   {
     "espnId": "4432777",
     "gameStatus": "Out",
     "gsisId": "00-0039826",
@@ -145,5 +135,5 @@
   ],
   "week": 14
  },
- "updated": "2026-12-13T14:05:56-05:00"
+ "updated": "2026-12-13T15:05:59-05:00"
 }
