@@ -27,6 +27,19 @@
    "status": "Active"
   },
   {
+   "age": 24,
+   "espnId": "4429013",
+   "exp": 4,
+   "group": "offense",
+   "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4429013.png",
+   "injury": "Questionable",
+   "injuryDate": "2026-12-12T21:11Z",
+   "jersey": "8",
+   "name": "Tank Bigsby",
+   "pos": "RB",
+   "status": "Active"
+  },
+  {
    "age": 28,
    "espnId": "4241374",
    "exp": 5,
@@ -404,19 +417,6 @@
    "status": "Active"
   },
   {
-   "age": 28,
-   "espnId": "4240585",
-   "exp": 7,
-   "group": "defense",
-   "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4240585.png",
-   "injury": null,
-   "injuryDate": null,
-   "jersey": "57",
-   "name": "A.J. Epenesa",
-   "pos": "DE",
-   "status": "Active"
-  },
-  {
    "age": 30,
    "espnId": "3139368",
    "exp": 8,
@@ -440,6 +440,19 @@
    "jersey": "52",
    "name": "Jonathan Greenard",
    "pos": "LB",
+   "status": "Active"
+  },
+  {
+   "age": 25,
+   "espnId": "4429731",
+   "exp": 1,
+   "group": "defense",
+   "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4429731.png",
+   "injury": null,
+   "injuryDate": null,
+   "jersey": "96",
+   "name": "Gabe Hall",
+   "pos": "DT",
    "status": "Active"
   },
   {
@@ -612,6 +625,19 @@
    "status": "Active"
   },
   {
+   "age": 28,
+   "espnId": "4241995",
+   "exp": 4,
+   "group": "defense",
+   "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4241995.png",
+   "injury": null,
+   "injuryDate": null,
+   "jersey": "30",
+   "name": "Shaun Wade",
+   "pos": "CB",
+   "status": "Active"
+  },
+  {
    "age": 24,
    "espnId": "4693345",
    "exp": 0,
@@ -700,19 +726,6 @@
    "jersey": "53",
    "name": "Zack Baun",
    "pos": "LB",
-   "status": "Day-To-Day"
-  },
-  {
-   "age": 24,
-   "espnId": "4429013",
-   "exp": 4,
-   "group": "injuredReserveOrOut",
-   "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4429013.png",
-   "injury": "Injured Reserve",
-   "injuryDate": "2026-12-11T22:30Z",
-   "jersey": "8",
-   "name": "Tank Bigsby",
-   "pos": "RB",
    "status": "Day-To-Day"
   },
   {
@@ -859,19 +872,6 @@
    "status": "Practice Squad"
   },
   {
-   "age": 25,
-   "espnId": "4429731",
-   "exp": 1,
-   "group": "practiceSquad",
-   "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4429731.png",
-   "injury": null,
-   "injuryDate": null,
-   "jersey": "96",
-   "name": "Gabe Hall",
-   "pos": "DT",
-   "status": "Practice Squad"
-  },
-  {
    "age": 24,
    "espnId": "5165139",
    "exp": 0,
@@ -976,19 +976,6 @@
    "status": "Practice Squad"
   },
   {
-   "age": 28,
-   "espnId": "4241995",
-   "exp": 4,
-   "group": "practiceSquad",
-   "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4241995.png",
-   "injury": null,
-   "injuryDate": null,
-   "jersey": "30",
-   "name": "Shaun Wade",
-   "pos": "CB",
-   "status": "Practice Squad"
-  },
-  {
    "age": 23,
    "espnId": "5344965",
    "exp": 0,
@@ -1015,5 +1002,5 @@
    "status": "Practice Squad"
   }
  ],
- "updated": "2026-12-12T07:01:00-05:00"
+ "updated": "2026-12-13T07:00:52-05:00"
 }

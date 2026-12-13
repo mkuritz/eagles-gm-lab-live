@@ -190,6 +190,15 @@
    "status": "Active"
   },
   {
+   "depthOrder": 2,
+   "depthPos": "NT",
+   "espnId": null,
+   "injury": null,
+   "name": "Gabe Hall",
+   "pos": "DT",
+   "status": "Active"
+  },
+  {
    "depthOrder": null,
    "depthPos": "OL",
    "espnId": null,
@@ -337,10 +346,10 @@
    "depthOrder": 4,
    "depthPos": "RB",
    "espnId": null,
-   "injury": "IR",
+   "injury": "Questionable",
    "name": "Tank Bigsby",
    "pos": "RB",
-   "status": "Inactive"
+   "status": "Active"
   },
   {
    "depthOrder": 1,
@@ -358,6 +367,15 @@
    "injury": "Out",
    "name": "Kelee Ringo",
    "pos": "DB",
+   "status": "Active"
+  },
+  {
+   "depthOrder": 3,
+   "depthPos": "RCB",
+   "espnId": null,
+   "injury": null,
+   "name": "Shaun Wade",
+   "pos": "CB",
    "status": "Active"
   },
   {
@@ -421,15 +439,6 @@
    "injury": null,
    "name": "Arnold Ebiketie",
    "pos": "DL",
-   "status": "Active"
-  },
-  {
-   "depthOrder": 3,
-   "depthPos": "ROLB",
-   "espnId": 4240585,
-   "injury": null,
-   "name": "A.J. Epenesa",
-   "pos": "DE",
    "status": "Active"
   },
   {
@@ -561,6 +570,15 @@
   {
    "depthOrder": null,
    "depthPos": null,
+   "espnId": 4240585,
+   "injury": null,
+   "name": "A.J. Epenesa",
+   "pos": "DE",
+   "status": "Active"
+  },
+  {
+   "depthOrder": null,
+   "depthPos": null,
    "espnId": null,
    "injury": null,
    "name": "Anfernee Orji",
@@ -644,15 +662,6 @@
    "depthPos": null,
    "espnId": null,
    "injury": null,
-   "name": "Gabe Hall",
-   "pos": "DT",
-   "status": "Active"
-  },
-  {
-   "depthOrder": null,
-   "depthPos": null,
-   "espnId": null,
-   "injury": null,
    "name": "Hayden Rucci",
    "pos": "TE",
    "status": "Active"
@@ -725,15 +734,6 @@
    "depthPos": null,
    "espnId": null,
    "injury": null,
-   "name": "Shaun Wade",
-   "pos": "CB",
-   "status": "Active"
-  },
-  {
-   "depthOrder": null,
-   "depthPos": null,
-   "espnId": null,
-   "injury": null,
    "name": "Tariq Castro-Fields",
    "pos": "DB",
    "status": "Active"
@@ -748,5 +748,5 @@
    "status": "Active"
   }
  ],
- "updated": "2026-12-12T07:01:04-05:00"
+ "updated": "2026-12-13T07:00:55-05:00"
 }
