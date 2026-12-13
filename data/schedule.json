@@ -256,7 +256,7 @@
    "completed": false,
    "date": "2026-12-13T18:00Z",
    "name": "IND @ PHI",
-   "status": "Scheduled",
+   "status": "In Progress",
    "teams": [
     {
      "abbr": "PHI",
@@ -358,5 +358,5 @@
    "week": 18
   }
  ],
- "updated": "2026-12-06T22:01:00-05:00"
+ "updated": "2026-12-13T13:05:49-05:00"
 }
