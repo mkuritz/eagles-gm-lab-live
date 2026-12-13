@@ -3,6 +3,16 @@
   "live": true,
   "players": [
    {
+    "espnId": "4696203",
+    "gameStatus": "Out",
+    "gsisId": null,
+    "injury": null,
+    "name": "Ajani Cornelius",
+    "pos": "OT",
+    "practice": "",
+    "statusDate": "2026-12-13T16:32Z"
+   },
+   {
     "espnId": "4250510",
     "gameStatus": "IR",
     "gsisId": null,
@@ -20,7 +30,7 @@
     "name": "Dallas Goedert",
     "pos": "TE",
     "practice": "Did Not Participate In Practice",
-    "statusDate": "2026-12-11T20:56Z"
+    "statusDate": "2026-12-13T16:32Z"
    },
    {
     "espnId": "4428850",
@@ -50,7 +60,7 @@
     "name": "Jeremiah Trotter Jr.",
     "pos": "LB",
     "practice": "Limited Participation in Practice",
-    "statusDate": "2026-12-12T00:05Z"
+    "statusDate": "2026-12-13T16:32Z"
    },
    {
     "espnId": "4686104",
@@ -70,7 +80,7 @@
     "name": "Jonathan Jones",
     "pos": "CB",
     "practice": "Did Not Participate In Practice",
-    "statusDate": "2026-12-12T02:19Z"
+    "statusDate": "2026-12-13T16:32Z"
    },
    {
     "espnId": "4428992",
@@ -80,17 +90,7 @@
     "name": "Kelee Ringo",
     "pos": "CB",
     "practice": "Did Not Participate In Practice",
-    "statusDate": "2026-12-12T02:21Z"
-   },
-   {
-    "espnId": "4218312",
-    "gameStatus": "Questionable",
-    "gsisId": "00-0033393",
-    "injury": "Foot",
-    "name": "Kenny Moore II",
-    "pos": "CB",
-    "practice": "Limited Participation in Practice",
-    "statusDate": "2026-12-09T21:53Z"
+    "statusDate": "2026-12-13T16:32Z"
    },
    {
     "espnId": "4245185",
@@ -100,17 +100,7 @@
     "name": "Riq Woolen",
     "pos": "CB",
     "practice": "Did Not Participate In Practice",
-    "statusDate": "2026-12-11T23:57Z"
-   },
-   {
-    "espnId": "4429013",
-    "gameStatus": "Questionable",
-    "gsisId": "00-0038555",
-    "injury": "Abdomen",
-    "name": "Tank Bigsby",
-    "pos": "RB",
-    "practice": "Full Participation in Practice",
-    "statusDate": "2026-12-12T21:11Z"
+    "statusDate": "2026-12-13T16:32Z"
    },
    {
     "espnId": "4878896",
@@ -145,5 +135,5 @@
   ],
   "week": 14
  },
- "updated": "2026-12-13T07:00:52-05:00"
+ "updated": "2026-12-13T12:05:49-05:00"
 }
