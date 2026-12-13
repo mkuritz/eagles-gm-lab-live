@@ -3,12 +3,12 @@
   {
    "abbr": "TEN",
    "conf": "AFC",
-   "l": 10,
+   "l": 11,
    "name": "Tennessee Titans",
-   "pa": 347,
-   "pf": 244,
+   "pa": 378,
+   "pf": 268,
    "seed": "14",
-   "streak": "W1",
+   "streak": "L1",
    "t": 0,
    "w": 2
   },
@@ -113,12 +113,12 @@
    "conf": "AFC",
    "l": 5,
    "name": "Cleveland Browns",
-   "pa": 246,
-   "pf": 228,
+   "pa": 259,
+   "pf": 255,
    "seed": "7",
-   "streak": "W1",
+   "streak": "W2",
    "t": 0,
-   "w": 7
+   "w": 8
   },
   {
    "abbr": "NE",
@@ -186,11 +186,11 @@
    "l": 9,
    "name": "Indianapolis Colts",
    "pa": 331,
-   "pf": 241,
+   "pf": 268,
    "seed": "13",
-   "streak": "L2",
+   "streak": "W1",
    "t": 0,
-   "w": 3
+   "w": 4
   },
   {
    "abbr": "ARI",
@@ -199,7 +199,7 @@
    "name": "Arizona Cardinals",
    "pa": 388,
    "pf": 247,
-   "seed": "14",
+   "seed": "13",
    "streak": "W1",
    "t": 0,
    "w": 4
@@ -229,28 +229,28 @@
    "w": 10
   },
   {
+   "abbr": "DET",
+   "conf": "NFC",
+   "l": 3,
+   "name": "Detroit Lions",
+   "pa": 295,
+   "pf": 374,
+   "seed": "5",
+   "streak": "W2",
+   "t": 0,
+   "w": 10
+  },
+  {
    "abbr": "MIN",
    "conf": "NFC",
    "l": 3,
    "name": "Minnesota Vikings",
    "pa": 201,
    "pf": 254,
-   "seed": "5",
+   "seed": "6",
    "streak": "W3",
    "t": 0,
    "w": 10
-  },
-  {
-   "abbr": "DET",
-   "conf": "NFC",
-   "l": 3,
-   "name": "Detroit Lions",
-   "pa": 271,
-   "pf": 343,
-   "seed": "6",
-   "streak": "W1",
-   "t": 0,
-   "w": 9
   },
   {
    "abbr": "NYG",
@@ -351,26 +351,14 @@
   {
    "abbr": "PHI",
    "conf": "NFC",
-   "l": 8,
+   "l": 9,
    "name": "Philadelphia Eagles",
-   "pa": 314,
+   "pa": 341,
    "pf": 244,
-   "seed": "13",
-   "streak": "L1",
+   "seed": "14",
+   "streak": "L2",
    "t": 0,
    "w": 4
-  },
-  {
-   "abbr": "ATL",
-   "conf": "NFC",
-   "l": 9,
-   "name": "Atlanta Falcons",
-   "pa": 306,
-   "pf": 227,
-   "seed": "15",
-   "streak": "L5",
-   "t": 0,
-   "w": 3
   },
   {
    "abbr": "NO",
@@ -379,11 +367,23 @@
    "name": "New Orleans Saints",
    "pa": 309,
    "pf": 244,
-   "seed": "16",
+   "seed": "15",
    "streak": "L4",
+   "t": 0,
+   "w": 3
+  },
+  {
+   "abbr": "ATL",
+   "conf": "NFC",
+   "l": 10,
+   "name": "Atlanta Falcons",
+   "pa": 333,
+   "pf": 240,
+   "seed": "16",
+   "streak": "L6",
    "t": 0,
    "w": 3
   }
  ],
- "updated": "2026-12-11T07:00:55-05:00"
+ "updated": "2026-12-13T16:06:00-05:00"
 }

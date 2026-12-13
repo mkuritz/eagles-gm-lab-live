@@ -43,6 +43,16 @@
     "statusDate": "2026-11-21T21:09Z"
    },
    {
+    "espnId": "4685759",
+    "gameStatus": "Questionable",
+    "gsisId": "00-0038386",
+    "injury": "Knee",
+    "name": "Jalen Carter",
+    "pos": "DT",
+    "practice": "Limited Participation in Practice",
+    "statusDate": "2026-12-13T19:54Z"
+   },
+   {
     "espnId": "4040715",
     "gameStatus": "IR",
     "gsisId": null,
@@ -51,6 +61,16 @@
     "pos": "QB",
     "practice": "",
     "statusDate": "2026-12-07T22:11Z"
+   },
+   {
+    "espnId": "4571162",
+    "gameStatus": "Questionable",
+    "gsisId": "00-0039740",
+    "injury": "Shoulder",
+    "name": "Jalyx Hunt",
+    "pos": "LB",
+    "practice": "Full Participation in Practice",
+    "statusDate": "2026-12-13T18:32Z"
    },
    {
     "espnId": "4432777",
@@ -91,6 +111,16 @@
     "pos": "CB",
     "practice": "Did Not Participate In Practice",
     "statusDate": "2026-12-13T16:32Z"
+   },
+   {
+    "espnId": "4240456",
+    "gameStatus": "Questionable",
+    "gsisId": "00-0036501",
+    "injury": "Abdomen",
+    "name": "Michael Carter II",
+    "pos": "CB",
+    "practice": "Full Participation in Practice",
+    "statusDate": "2026-12-13T19:30Z"
    },
    {
     "espnId": "4245185",
@@ -135,5 +165,5 @@
   ],
   "week": 14
  },
- "updated": "2026-12-13T15:05:59-05:00"
+ "updated": "2026-12-13T16:06:01-05:00"
 }

@@ -253,22 +253,22 @@
    "week": 13
   },
   {
-   "completed": false,
+   "completed": true,
    "date": "2026-12-13T18:00Z",
    "name": "IND @ PHI",
-   "status": "In Progress",
+   "status": "Final",
    "teams": [
     {
      "abbr": "PHI",
      "homeAway": "home",
-     "score": null,
-     "winner": null
+     "score": "0",
+     "winner": false
     },
     {
      "abbr": "IND",
      "homeAway": "away",
-     "score": null,
-     "winner": null
+     "score": "27",
+     "winner": true
     }
    ],
    "week": 14
@@ -358,5 +358,5 @@
    "week": 18
   }
  ],
- "updated": "2026-12-13T13:05:49-05:00"
+ "updated": "2026-12-13T16:06:01-05:00"
 }
