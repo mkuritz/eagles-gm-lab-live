@@ -67,7 +67,7 @@
    "depthOrder": 2,
    "depthPos": "LCB",
    "espnId": 4218312,
-   "injury": "Questionable",
+   "injury": null,
    "name": "Kenny Moore II",
    "pos": "CB",
    "status": "Active"
@@ -130,7 +130,7 @@
    "depthOrder": 2,
    "depthPos": "LOLB",
    "espnId": null,
-   "injury": null,
+   "injury": "Questionable",
    "name": "Jalyx Hunt",
    "pos": "DL",
    "status": "Active"
@@ -202,7 +202,7 @@
    "depthOrder": null,
    "depthPos": "OL",
    "espnId": null,
-   "injury": null,
+   "injury": "Out",
    "name": "Ajani Cornelius",
    "pos": "OL",
    "status": "Active"
@@ -346,7 +346,7 @@
    "depthOrder": 4,
    "depthPos": "RB",
    "espnId": null,
-   "injury": "Questionable",
+   "injury": null,
    "name": "Tank Bigsby",
    "pos": "RB",
    "status": "Active"
@@ -382,7 +382,7 @@
    "depthOrder": 1,
    "depthPos": "RDE",
    "espnId": null,
-   "injury": null,
+   "injury": "Questionable",
    "name": "Jalen Carter",
    "pos": "DL",
    "status": "Active"
@@ -472,7 +472,7 @@
    "depthOrder": 2,
    "depthPos": "SS",
    "espnId": null,
-   "injury": null,
+   "injury": "Questionable",
    "name": "Michael Carter II",
    "pos": "CB",
    "status": "Active"
@@ -565,15 +565,6 @@
    "injury": null,
    "name": "A.J. Dillon",
    "pos": "RB",
-   "status": "Active"
-  },
-  {
-   "depthOrder": null,
-   "depthPos": null,
-   "espnId": 4240585,
-   "injury": null,
-   "name": "A.J. Epenesa",
-   "pos": "DE",
    "status": "Active"
   },
   {
@@ -748,5 +739,5 @@
    "status": "Active"
   }
  ],
- "updated": "2026-12-13T07:00:55-05:00"
+ "updated": "2026-12-14T07:00:58-05:00"
 }

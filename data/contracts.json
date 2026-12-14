@@ -771,6 +771,20 @@
    "years": 4
   },
   {
+   "apy": 0.968,
+   "apy_cap_pct": 0.003,
+   "gsis_id": "00-0041162",
+   "guaranteed": 0.0,
+   "is_active": true,
+   "otc_id": 13431,
+   "player": "Mason Reiger",
+   "position": "ED",
+   "team": "Eagles",
+   "value": 1.935,
+   "year_signed": 2026,
+   "years": 2
+  },
+  {
    "apy": 0.33,
    "apy_cap_pct": 0.001,
    "gsis_id": "00-0036265",
@@ -801,12 +815,12 @@
   {
    "apy": 0.33,
    "apy_cap_pct": 0.001,
-   "gsis_id": "00-0038590",
+   "gsis_id": "00-0036371",
    "guaranteed": 0.0,
    "is_active": true,
-   "otc_id": 10974,
-   "player": "Justin Shorter",
-   "position": "WR",
+   "otc_id": 8854,
+   "player": "Leki Fotu",
+   "position": "IDL",
    "team": "Eagles",
    "value": 0.33,
    "year_signed": 2026,
@@ -815,12 +829,12 @@
   {
    "apy": 0.33,
    "apy_cap_pct": 0.001,
-   "gsis_id": "00-0036371",
+   "gsis_id": "00-0036559",
    "guaranteed": 0.0,
    "is_active": true,
-   "otc_id": 8854,
-   "player": "Leki Fotu",
-   "position": "IDL",
+   "otc_id": 9624,
+   "player": "Shaun Wade",
+   "position": "CB",
    "team": "Eagles",
    "value": 0.33,
    "year_signed": 2026,
@@ -841,20 +855,6 @@
    "years": 1
   },
   {
-   "apy": 0.318,
-   "apy_cap_pct": 0.001,
-   "gsis_id": "00-0041162",
-   "guaranteed": 0.0,
-   "is_active": true,
-   "otc_id": 13431,
-   "player": "Mason Reiger",
-   "position": "ED",
-   "team": "Eagles",
-   "value": 0.318,
-   "year_signed": 2026,
-   "years": 1
-  },
-  {
    "apy": 0.247,
    "apy_cap_pct": 0.001,
    "gsis_id": "00-0038908",
@@ -863,6 +863,20 @@
    "otc_id": 11092,
    "player": "Anfernee Orji",
    "position": "LB",
+   "team": "Eagles",
+   "value": 0.247,
+   "year_signed": 2026,
+   "years": 1
+  },
+  {
+   "apy": 0.247,
+   "apy_cap_pct": 0.001,
+   "gsis_id": "00-0039325",
+   "guaranteed": 0.0,
+   "is_active": true,
+   "otc_id": 11920,
+   "player": "Carson Steele",
+   "position": "RB",
    "team": "Eagles",
    "value": 0.247,
    "year_signed": 2026,
@@ -891,6 +905,20 @@
    "otc_id": 10170,
    "player": "Erik Ezukanma",
    "position": "WR",
+   "team": "Eagles",
+   "value": 0.247,
+   "year_signed": 2026,
+   "years": 1
+  },
+  {
+   "apy": 0.247,
+   "apy_cap_pct": 0.001,
+   "gsis_id": "00-0039265",
+   "guaranteed": 0.0,
+   "is_active": true,
+   "otc_id": 11995,
+   "player": "Gabe Hall",
+   "position": "IDL",
    "team": "Eagles",
    "value": 0.247,
    "year_signed": 2026,
@@ -969,6 +997,20 @@
   {
    "apy": 0.247,
    "apy_cap_pct": 0.001,
+   "gsis_id": "00-0037833",
+   "guaranteed": 0.0,
+   "is_active": true,
+   "otc_id": 10266,
+   "player": "Tariq Castro-Fields",
+   "position": "CB",
+   "team": "Eagles",
+   "value": 0.247,
+   "year_signed": 2026,
+   "years": 1
+  },
+  {
+   "apy": 0.247,
+   "apy_cap_pct": 0.001,
    "gsis_id": "00-0041580",
    "guaranteed": 0.0,
    "is_active": true,
@@ -995,5 +1037,5 @@
    "years": 1
   }
  ],
- "updated": "2026-12-10T07:01:17-05:00"
+ "updated": "2026-12-14T07:00:57-05:00"
 }

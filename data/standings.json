@@ -41,12 +41,12 @@
    "conf": "AFC",
    "l": 2,
    "name": "Buffalo Bills",
-   "pa": 244,
-   "pf": 350,
+   "pa": 281,
+   "pf": 390,
    "seed": "1",
-   "streak": "L1",
+   "streak": "W1",
    "t": 0,
-   "w": 10
+   "w": 11
   },
   {
    "abbr": "DEN",
@@ -289,18 +289,6 @@
    "w": 8
   },
   {
-   "abbr": "GB",
-   "conf": "NFC",
-   "l": 5,
-   "name": "Green Bay Packers",
-   "pa": 267,
-   "pf": 272,
-   "seed": "8",
-   "streak": "W1",
-   "t": 0,
-   "w": 7
-  },
-  {
    "abbr": "NYG",
    "conf": "NFC",
    "l": 5,
@@ -331,8 +319,20 @@
    "name": "Los Angeles Rams",
    "pa": 244,
    "pf": 296,
-   "seed": "9",
+   "seed": "8",
    "streak": "L2",
+   "t": 0,
+   "w": 7
+  },
+  {
+   "abbr": "GB",
+   "conf": "NFC",
+   "l": 6,
+   "name": "Green Bay Packers",
+   "pa": 307,
+   "pf": 309,
+   "seed": "9",
+   "streak": "L1",
    "t": 0,
    "w": 7
   },
@@ -385,5 +385,5 @@
    "w": 4
   }
  ],
- "updated": "2026-12-13T22:00:55-05:00"
+ "updated": "2026-12-14T07:00:53-05:00"
 }
