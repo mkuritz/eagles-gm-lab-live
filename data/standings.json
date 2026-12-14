@@ -1,28 +1,28 @@
 {
  "data": [
   {
+   "abbr": "LAC",
+   "conf": "AFC",
+   "l": 11,
+   "name": "Los Angeles Chargers",
+   "pa": 339,
+   "pf": 231,
+   "seed": "14",
+   "streak": "W1",
+   "t": 0,
+   "w": 2
+  },
+  {
    "abbr": "TEN",
    "conf": "AFC",
    "l": 11,
    "name": "Tennessee Titans",
    "pa": 378,
    "pf": 268,
-   "seed": "14",
+   "seed": "15",
    "streak": "L1",
    "t": 0,
    "w": 2
-  },
-  {
-   "abbr": "LAC",
-   "conf": "AFC",
-   "l": 11,
-   "name": "Los Angeles Chargers",
-   "pa": 321,
-   "pf": 190,
-   "seed": "15",
-   "streak": "L3",
-   "t": 0,
-   "w": 1
   },
   {
    "abbr": "MIA",
@@ -133,26 +133,26 @@
    "w": 7
   },
   {
-   "abbr": "LV",
-   "conf": "AFC",
-   "l": 7,
-   "name": "Las Vegas Raiders",
-   "pa": 340,
-   "pf": 291,
-   "seed": "9",
-   "streak": "W1",
-   "t": 0,
-   "w": 5
-  },
-  {
    "abbr": "HOU",
    "conf": "AFC",
    "l": 8,
    "name": "Houston Texans",
    "pa": 280,
    "pf": 314,
-   "seed": "10",
+   "seed": "9",
    "streak": "L2",
+   "t": 0,
+   "w": 5
+  },
+  {
+   "abbr": "LV",
+   "conf": "AFC",
+   "l": 8,
+   "name": "Las Vegas Raiders",
+   "pa": 381,
+   "pf": 309,
+   "seed": "10",
+   "streak": "L1",
    "t": 0,
    "w": 5
   },
@@ -193,6 +193,18 @@
    "w": 4
   },
   {
+   "abbr": "SF",
+   "conf": "NFC",
+   "l": 1,
+   "name": "San Francisco 49ers",
+   "pa": 258,
+   "pf": 396,
+   "seed": "1",
+   "streak": "W6",
+   "t": 0,
+   "w": 12
+  },
+  {
    "abbr": "ARI",
    "conf": "NFC",
    "l": 9,
@@ -227,18 +239,6 @@
    "streak": "L5",
    "t": 0,
    "w": 3
-  },
-  {
-   "abbr": "SF",
-   "conf": "NFC",
-   "l": 1,
-   "name": "San Francisco 49ers",
-   "pa": 246,
-   "pf": 369,
-   "seed": "1",
-   "streak": "W5",
-   "t": 0,
-   "w": 11
   },
   {
    "abbr": "CHI",
@@ -277,16 +277,16 @@
    "w": 10
   },
   {
-   "abbr": "NYG",
+   "abbr": "SEA",
    "conf": "NFC",
-   "l": 4,
-   "name": "New York Giants",
-   "pa": 277,
-   "pf": 283,
-   "seed": "3",
-   "streak": "L1",
-   "t": 1,
-   "w": 7
+   "l": 5,
+   "name": "Seattle Seahawks",
+   "pa": 215,
+   "pf": 314,
+   "seed": "7",
+   "streak": "W2",
+   "t": 0,
+   "w": 8
   },
   {
    "abbr": "GB",
@@ -295,33 +295,21 @@
    "name": "Green Bay Packers",
    "pa": 267,
    "pf": 272,
-   "seed": "7",
-   "streak": "W1",
-   "t": 0,
-   "w": 7
-  },
-  {
-   "abbr": "SEA",
-   "conf": "NFC",
-   "l": 5,
-   "name": "Seattle Seahawks",
-   "pa": 205,
-   "pf": 276,
    "seed": "8",
    "streak": "W1",
    "t": 0,
    "w": 7
   },
   {
-   "abbr": "LAR",
+   "abbr": "NYG",
    "conf": "NFC",
    "l": 5,
-   "name": "Los Angeles Rams",
-   "pa": 217,
-   "pf": 284,
-   "seed": "9",
-   "streak": "L1",
-   "t": 0,
+   "name": "New York Giants",
+   "pa": 315,
+   "pf": 293,
+   "seed": "3",
+   "streak": "L2",
+   "t": 1,
    "w": 7
   },
   {
@@ -333,6 +321,18 @@
    "pf": 361,
    "seed": "4",
    "streak": "W1",
+   "t": 0,
+   "w": 7
+  },
+  {
+   "abbr": "LAR",
+   "conf": "NFC",
+   "l": 6,
+   "name": "Los Angeles Rams",
+   "pa": 244,
+   "pf": 296,
+   "seed": "9",
+   "streak": "L2",
    "t": 0,
    "w": 7
   },
@@ -385,5 +385,5 @@
    "w": 4
   }
  ],
- "updated": "2026-12-13T19:06:00-05:00"
+ "updated": "2026-12-13T22:00:55-05:00"
 }
