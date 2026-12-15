@@ -190,15 +190,6 @@
    "status": "Active"
   },
   {
-   "depthOrder": 2,
-   "depthPos": "NT",
-   "espnId": null,
-   "injury": null,
-   "name": "Gabe Hall",
-   "pos": "DT",
-   "status": "Active"
-  },
-  {
    "depthOrder": null,
    "depthPos": "OL",
    "espnId": null,
@@ -367,15 +358,6 @@
    "injury": "Out",
    "name": "Kelee Ringo",
    "pos": "DB",
-   "status": "Active"
-  },
-  {
-   "depthOrder": 3,
-   "depthPos": "RCB",
-   "espnId": null,
-   "injury": null,
-   "name": "Shaun Wade",
-   "pos": "CB",
    "status": "Active"
   },
   {
@@ -653,6 +635,15 @@
    "depthPos": null,
    "espnId": null,
    "injury": null,
+   "name": "Gabe Hall",
+   "pos": "DT",
+   "status": "Active"
+  },
+  {
+   "depthOrder": null,
+   "depthPos": null,
+   "espnId": null,
+   "injury": null,
    "name": "Hayden Rucci",
    "pos": "TE",
    "status": "Active"
@@ -725,6 +716,15 @@
    "depthPos": null,
    "espnId": null,
    "injury": null,
+   "name": "Shaun Wade",
+   "pos": "CB",
+   "status": "Active"
+  },
+  {
+   "depthOrder": null,
+   "depthPos": null,
+   "espnId": null,
+   "injury": null,
    "name": "Tariq Castro-Fields",
    "pos": "DB",
    "status": "Active"
@@ -739,5 +739,5 @@
    "status": "Active"
   }
  ],
- "updated": "2026-12-14T07:00:58-05:00"
+ "updated": "2026-12-15T07:01:08-05:00"
 }

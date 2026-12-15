@@ -61,13 +61,25 @@
    "w": 10
   },
   {
+   "abbr": "JAX",
+   "conf": "AFC",
+   "l": 4,
+   "name": "Jacksonville Jaguars",
+   "pa": 223,
+   "pf": 360,
+   "seed": "3",
+   "streak": "W1",
+   "t": 0,
+   "w": 9
+  },
+  {
    "abbr": "CIN",
    "conf": "AFC",
    "l": 4,
    "name": "Cincinnati Bengals",
    "pa": 271,
    "pf": 357,
-   "seed": "3",
+   "seed": "4",
    "streak": "W1",
    "t": 0,
    "w": 9
@@ -85,38 +97,26 @@
    "w": 9
   },
   {
-   "abbr": "JAX",
-   "conf": "AFC",
-   "l": 4,
-   "name": "Jacksonville Jaguars",
-   "pa": 214,
-   "pf": 333,
-   "seed": "4",
-   "streak": "L1",
-   "t": 0,
-   "w": 8
-  },
-  {
-   "abbr": "PIT",
-   "conf": "AFC",
-   "l": 4,
-   "name": "Pittsburgh Steelers",
-   "pa": 216,
-   "pf": 254,
-   "seed": "6",
-   "streak": "W2",
-   "t": 0,
-   "w": 8
-  },
-  {
    "abbr": "CLE",
    "conf": "AFC",
    "l": 5,
    "name": "Cleveland Browns",
    "pa": 259,
    "pf": 255,
-   "seed": "7",
+   "seed": "6",
    "streak": "W2",
+   "t": 0,
+   "w": 8
+  },
+  {
+   "abbr": "PIT",
+   "conf": "AFC",
+   "l": 5,
+   "name": "Pittsburgh Steelers",
+   "pa": 243,
+   "pf": 263,
+   "seed": "7",
+   "streak": "L1",
    "t": 0,
    "w": 8
   },
@@ -385,5 +385,5 @@
    "w": 4
   }
  ],
- "updated": "2026-12-14T07:00:53-05:00"
+ "updated": "2026-12-15T07:00:59-05:00"
 }
