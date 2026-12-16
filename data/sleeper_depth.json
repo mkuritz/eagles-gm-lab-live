@@ -76,7 +76,7 @@
    "depthOrder": 3,
    "depthPos": "LCB",
    "espnId": 2971027,
-   "injury": "Out",
+   "injury": "Questionable",
    "name": "Jonathan Jones",
    "pos": "DB",
    "status": "Active"
@@ -130,9 +130,18 @@
    "depthOrder": 2,
    "depthPos": "LOLB",
    "espnId": null,
-   "injury": "Questionable",
+   "injury": "IR",
    "name": "Jalyx Hunt",
    "pos": "DL",
+   "status": "Inactive"
+  },
+  {
+   "depthOrder": 3,
+   "depthPos": "LOLB",
+   "espnId": 4240585,
+   "injury": null,
+   "name": "A.J. Epenesa",
+   "pos": "DE",
    "status": "Active"
   },
   {
@@ -193,7 +202,7 @@
    "depthOrder": null,
    "depthPos": "OL",
    "espnId": null,
-   "injury": "Out",
+   "injury": null,
    "name": "Ajani Cornelius",
    "pos": "OL",
    "status": "Active"
@@ -202,7 +211,7 @@
    "depthOrder": null,
    "depthPos": "OL",
    "espnId": null,
-   "injury": null,
+   "injury": "Questionable",
    "name": "Drew Kendall",
    "pos": "C",
    "status": "Active"
@@ -346,7 +355,7 @@
    "depthOrder": 1,
    "depthPos": "RCB",
    "espnId": null,
-   "injury": "Out",
+   "injury": "Questionable",
    "name": "Riq Woolen",
    "pos": "DB",
    "status": "Active"
@@ -355,7 +364,7 @@
    "depthOrder": 2,
    "depthPos": "RCB",
    "espnId": null,
-   "injury": "Out",
+   "injury": "Questionable",
    "name": "Kelee Ringo",
    "pos": "DB",
    "status": "Active"
@@ -382,7 +391,7 @@
    "depthOrder": 1,
    "depthPos": "RILB",
    "espnId": null,
-   "injury": null,
+   "injury": "Questionable",
    "name": "Jihaad Campbell",
    "pos": "LB",
    "status": "Active"
@@ -391,7 +400,7 @@
    "depthOrder": 2,
    "depthPos": "RILB",
    "espnId": null,
-   "injury": "Out",
+   "injury": "Questionable",
    "name": "Jeremiah Trotter Jr.",
    "pos": "LB",
    "status": "Active"
@@ -409,10 +418,10 @@
    "depthOrder": 1,
    "depthPos": "ROLB",
    "espnId": 3916409,
-   "injury": null,
+   "injury": "IR",
    "name": "Jonathan Greenard",
    "pos": "DE",
-   "status": "Active"
+   "status": "Inactive"
   },
   {
    "depthOrder": 2,
@@ -427,7 +436,7 @@
    "depthOrder": 3,
    "depthPos": "RWR",
    "espnId": null,
-   "injury": null,
+   "injury": "Questionable",
    "name": "Darius Cooper",
    "pos": "WR",
    "status": "Active"
@@ -517,7 +526,7 @@
    "depthOrder": 5,
    "depthPos": "TE",
    "espnId": 3121023,
-   "injury": "Out",
+   "injury": "Questionable",
    "name": "Dallas Goedert",
    "pos": "TE",
    "status": "Active"
@@ -739,5 +748,5 @@
    "status": "Active"
   }
  ],
- "updated": "2026-12-15T07:01:08-05:00"
+ "updated": "2026-12-16T07:00:56-05:00"
 }

@@ -14,13 +14,23 @@
    },
    {
     "espnId": "3121023",
-    "gameStatus": "Out",
+    "gameStatus": "Questionable",
     "gsisId": "00-0034351",
     "injury": "Shoulder",
     "name": "Dallas Goedert",
     "pos": "TE",
+    "practice": "Limited Participation in Practice",
+    "statusDate": "2026-12-16T01:10Z"
+   },
+   {
+    "espnId": "4715355",
+    "gameStatus": "Questionable",
+    "gsisId": "00-0040024",
+    "injury": "Knee",
+    "name": "Darius Cooper",
+    "pos": "WR",
     "practice": "Did Not Participate In Practice",
-    "statusDate": "2026-12-14T16:46Z"
+    "statusDate": "2026-12-16T00:44Z"
    },
    {
     "espnId": "4428850",
@@ -31,6 +41,26 @@
     "pos": "WR",
     "practice": "",
     "statusDate": "2026-11-21T21:09Z"
+   },
+   {
+    "espnId": "4567802",
+    "gameStatus": "Questionable",
+    "gsisId": "00-0040587",
+    "injury": "Knee",
+    "name": "Drew Kendall",
+    "pos": "C",
+    "practice": "Did Not Participate In Practice",
+    "statusDate": "2026-12-16T00:24Z"
+   },
+   {
+    "espnId": "4685759",
+    "gameStatus": "Questionable",
+    "gsisId": "00-0038386",
+    "injury": "Neck",
+    "name": "Jalen Carter",
+    "pos": "DT",
+    "practice": "Limited Participation in Practice",
+    "statusDate": "2026-12-16T00:51Z"
    },
    {
     "espnId": "4040715",
@@ -44,23 +74,33 @@
    },
    {
     "espnId": "4571162",
-    "gameStatus": "Questionable",
-    "gsisId": "00-0039740",
-    "injury": "Shoulder",
+    "gameStatus": "IR",
+    "gsisId": null,
+    "injury": null,
     "name": "Jalyx Hunt",
     "pos": "LB",
-    "practice": "Full Participation in Practice",
-    "statusDate": "2026-12-14T20:28Z"
+    "practice": "",
+    "statusDate": "2026-12-16T00:16Z"
    },
    {
     "espnId": "4432777",
-    "gameStatus": "Out",
+    "gameStatus": "Questionable",
     "gsisId": "00-0039826",
     "injury": "Concussion",
     "name": "Jeremiah Trotter Jr.",
     "pos": "LB",
     "practice": "Limited Participation in Practice",
-    "statusDate": "2026-12-14T16:46Z"
+    "statusDate": "2026-12-16T00:49Z"
+   },
+   {
+    "espnId": "4685287",
+    "gameStatus": "Questionable",
+    "gsisId": "00-0040708",
+    "injury": "Knee",
+    "name": "Jihaad Campbell",
+    "pos": "LB",
+    "practice": "Limited Participation in Practice",
+    "statusDate": "2026-12-16T00:48Z"
    },
    {
     "espnId": "4686104",
@@ -73,24 +113,34 @@
     "statusDate": "2026-08-22T21:59Z"
    },
    {
+    "espnId": "3916409",
+    "gameStatus": "IR",
+    "gsisId": null,
+    "injury": null,
+    "name": "Jonathan Greenard",
+    "pos": "LB",
+    "practice": "",
+    "statusDate": "2026-12-16T00:10Z"
+   },
+   {
     "espnId": "2971027",
-    "gameStatus": "Out",
+    "gameStatus": "Questionable",
     "gsisId": "00-0032580",
     "injury": "Ankle",
     "name": "Jonathan Jones",
     "pos": "CB",
-    "practice": "Did Not Participate In Practice",
-    "statusDate": "2026-12-14T16:46Z"
+    "practice": "Limited Participation in Practice",
+    "statusDate": "2026-12-16T00:56Z"
    },
    {
     "espnId": "4428992",
-    "gameStatus": "Out",
+    "gameStatus": "Questionable",
     "gsisId": "00-0039140",
     "injury": "Hamstring",
     "name": "Kelee Ringo",
     "pos": "CB",
     "practice": "Did Not Participate In Practice",
-    "statusDate": "2026-12-14T16:46Z"
+    "statusDate": "2026-12-15T12:03Z"
    },
    {
     "espnId": "4240456",
@@ -99,18 +149,18 @@
     "injury": "Abdomen",
     "name": "Michael Carter II",
     "pos": "CB",
-    "practice": "Full Participation in Practice",
+    "practice": "Limited Participation in Practice",
     "statusDate": "2026-12-13T20:09Z"
    },
    {
     "espnId": "4245185",
-    "gameStatus": "Out",
+    "gameStatus": "Questionable",
     "gsisId": "00-0037079",
     "injury": "Quadricep",
     "name": "Riq Woolen",
     "pos": "CB",
     "practice": "Did Not Participate In Practice",
-    "statusDate": "2026-12-14T16:46Z"
+    "statusDate": "2026-12-16T00:46Z"
    },
    {
     "espnId": "4878896",
@@ -143,7 +193,7 @@
     "statusDate": "2026-11-22T00:14Z"
    }
   ],
-  "week": 14
+  "week": 15
  },
- "updated": "2026-12-14T17:06:10-05:00"
+ "updated": "2026-12-16T07:00:53-05:00"
 }
