@@ -407,20 +407,6 @@
    "years": 4
   },
   {
-   "apy": 1.403,
-   "apy_cap_pct": 0.005,
-   "gsis_id": "00-0036192",
-   "guaranteed": 0.688,
-   "is_active": true,
-   "otc_id": 8794,
-   "player": "A.J. Epenesa",
-   "position": "ED",
-   "team": "Eagles",
-   "value": 1.403,
-   "year_signed": 2026,
-   "years": 1
-  },
-  {
    "apy": 1.315,
    "apy_cap_pct": 0.004,
    "gsis_id": "00-0036980",
@@ -1037,5 +1023,5 @@
    "years": 1
   }
  ],
- "updated": "2026-12-14T07:00:57-05:00"
+ "updated": "2026-12-17T07:00:56-05:00"
 }

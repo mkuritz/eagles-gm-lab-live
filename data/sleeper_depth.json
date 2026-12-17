@@ -55,6 +55,15 @@
    "status": "Active"
   },
   {
+   "depthOrder": null,
+   "depthPos": "LB",
+   "espnId": 3916409,
+   "injury": "IR",
+   "name": "Jonathan Greenard",
+   "pos": "DE",
+   "status": "Inactive"
+  },
+  {
    "depthOrder": 1,
    "depthPos": "LCB",
    "espnId": null,
@@ -75,9 +84,9 @@
   {
    "depthOrder": 3,
    "depthPos": "LCB",
-   "espnId": 2971027,
+   "espnId": null,
    "injury": "Questionable",
-   "name": "Jonathan Jones",
+   "name": "Kelee Ringo",
    "pos": "DB",
    "status": "Active"
   },
@@ -103,8 +112,8 @@
    "depthOrder": 2,
    "depthPos": "LILB",
    "espnId": null,
-   "injury": null,
-   "name": "Smael Mondon Jr.",
+   "injury": "Questionable",
+   "name": "Jeremiah Trotter Jr.",
    "pos": "LB",
    "status": "Active"
   },
@@ -191,6 +200,15 @@
   },
   {
    "depthOrder": 1,
+   "depthPos": "NT",
+   "espnId": null,
+   "injury": null,
+   "name": "Byron Young",
+   "pos": "DL",
+   "status": "Active"
+  },
+  {
+   "depthOrder": 2,
    "depthPos": "NT",
    "espnId": null,
    "injury": null,
@@ -343,7 +361,7 @@
    "status": "Active"
   },
   {
-   "depthOrder": 4,
+   "depthOrder": 3,
    "depthPos": "RB",
    "espnId": null,
    "injury": null,
@@ -363,9 +381,9 @@
   {
    "depthOrder": 2,
    "depthPos": "RCB",
-   "espnId": null,
+   "espnId": 2971027,
    "injury": "Questionable",
-   "name": "Kelee Ringo",
+   "name": "Jonathan Jones",
    "pos": "DB",
    "status": "Active"
   },
@@ -375,15 +393,6 @@
    "espnId": null,
    "injury": "Questionable",
    "name": "Jalen Carter",
-   "pos": "DL",
-   "status": "Active"
-  },
-  {
-   "depthOrder": 2,
-   "depthPos": "RDE",
-   "espnId": null,
-   "injury": null,
-   "name": "Byron Young",
    "pos": "DL",
    "status": "Active"
   },
@@ -400,31 +409,13 @@
    "depthOrder": 2,
    "depthPos": "RILB",
    "espnId": null,
-   "injury": "Questionable",
-   "name": "Jeremiah Trotter Jr.",
+   "injury": null,
+   "name": "Smael Mondon Jr.",
    "pos": "LB",
    "status": "Active"
   },
   {
-   "depthOrder": 3,
-   "depthPos": "RILB",
-   "espnId": null,
-   "injury": null,
-   "name": "Mason Reiger",
-   "pos": "DE",
-   "status": "Active"
-  },
-  {
    "depthOrder": 1,
-   "depthPos": "ROLB",
-   "espnId": 3916409,
-   "injury": "IR",
-   "name": "Jonathan Greenard",
-   "pos": "DE",
-   "status": "Inactive"
-  },
-  {
-   "depthOrder": 2,
    "depthPos": "ROLB",
    "espnId": null,
    "injury": null,
@@ -433,7 +424,16 @@
    "status": "Active"
   },
   {
-   "depthOrder": 3,
+   "depthOrder": 2,
+   "depthPos": "ROLB",
+   "espnId": null,
+   "injury": null,
+   "name": "Mason Reiger",
+   "pos": "DE",
+   "status": "Active"
+  },
+  {
+   "depthOrder": 2,
    "depthPos": "RWR",
    "espnId": null,
    "injury": "Questionable",
@@ -463,13 +463,13 @@
    "depthOrder": 2,
    "depthPos": "SS",
    "espnId": null,
-   "injury": "Questionable",
+   "injury": null,
    "name": "Michael Carter II",
    "pos": "CB",
    "status": "Active"
   },
   {
-   "depthOrder": 2,
+   "depthOrder": 3,
    "depthPos": "SWR",
    "espnId": null,
    "injury": null,
@@ -489,18 +489,18 @@
   {
    "depthOrder": 1,
    "depthPos": "TE",
-   "espnId": 15835,
-   "injury": null,
-   "name": "Zach Ertz",
+   "espnId": 3121023,
+   "injury": "Questionable",
+   "name": "Dallas Goedert",
    "pos": "TE",
    "status": "Active"
   },
   {
    "depthOrder": 2,
    "depthPos": "TE",
-   "espnId": null,
+   "espnId": 15835,
    "injury": null,
-   "name": "Eli Stowers",
+   "name": "Zach Ertz",
    "pos": "TE",
    "status": "Active"
   },
@@ -509,25 +509,25 @@
    "depthPos": "TE",
    "espnId": null,
    "injury": null,
-   "name": "Grant Calcaterra",
+   "name": "Eli Stowers",
    "pos": "TE",
    "status": "Active"
   },
   {
    "depthOrder": 4,
    "depthPos": "TE",
-   "espnId": 3052096,
+   "espnId": null,
    "injury": null,
-   "name": "Johnny Mundt",
+   "name": "Grant Calcaterra",
    "pos": "TE",
    "status": "Active"
   },
   {
    "depthOrder": 5,
    "depthPos": "TE",
-   "espnId": 3121023,
-   "injury": "Questionable",
-   "name": "Dallas Goedert",
+   "espnId": 3052096,
+   "injury": null,
+   "name": "Johnny Mundt",
    "pos": "TE",
    "status": "Active"
   },
@@ -748,5 +748,5 @@
    "status": "Active"
   }
  ],
- "updated": "2026-12-16T07:00:56-05:00"
+ "updated": "2026-12-17T07:00:56-05:00"
 }
