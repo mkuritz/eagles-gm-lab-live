@@ -20,7 +20,7 @@
     "name": "Dallas Goedert",
     "pos": "TE",
     "practice": "Limited Participation in Practice",
-    "statusDate": "2026-12-16T01:10Z"
+    "statusDate": "2026-12-16T22:29Z"
    },
    {
     "espnId": "4715355",
@@ -143,16 +143,6 @@
     "statusDate": "2026-12-15T12:03Z"
    },
    {
-    "espnId": "4240456",
-    "gameStatus": "Questionable",
-    "gsisId": "00-0036501",
-    "injury": "Abdomen",
-    "name": "Michael Carter II",
-    "pos": "CB",
-    "practice": "Limited Participation in Practice",
-    "statusDate": "2026-12-13T20:09Z"
-   },
-   {
     "espnId": "4245185",
     "gameStatus": "Questionable",
     "gsisId": "00-0037079",
@@ -195,5 +185,5 @@
   ],
   "week": 15
  },
- "updated": "2026-12-16T07:00:53-05:00"
+ "updated": "2026-12-16T19:05:49-05:00"
 }
