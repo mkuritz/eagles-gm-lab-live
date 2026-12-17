@@ -14,23 +14,23 @@
    },
    {
     "espnId": "3121023",
-    "gameStatus": "Questionable",
+    "gameStatus": "Out",
     "gsisId": "00-0034351",
     "injury": "Shoulder",
     "name": "Dallas Goedert",
     "pos": "TE",
     "practice": "Limited Participation in Practice",
-    "statusDate": "2026-12-16T22:29Z"
+    "statusDate": "2026-12-17T20:58Z"
    },
    {
     "espnId": "4715355",
-    "gameStatus": "Questionable",
+    "gameStatus": "Out",
     "gsisId": "00-0040024",
     "injury": "Knee",
     "name": "Darius Cooper",
     "pos": "WR",
     "practice": "Did Not Participate In Practice",
-    "statusDate": "2026-12-17T00:09Z"
+    "statusDate": "2026-12-17T21:12Z"
    },
    {
     "espnId": "4428850",
@@ -53,16 +53,6 @@
     "statusDate": "2026-12-16T00:24Z"
    },
    {
-    "espnId": "4685759",
-    "gameStatus": "Questionable",
-    "gsisId": "00-0038386",
-    "injury": "Neck",
-    "name": "Jalen Carter",
-    "pos": "DT",
-    "practice": "Limited Participation in Practice",
-    "statusDate": "2026-12-17T01:22Z"
-   },
-   {
     "espnId": "4040715",
     "gameStatus": "IR",
     "gsisId": null,
@@ -81,26 +71,6 @@
     "pos": "LB",
     "practice": "",
     "statusDate": "2026-12-16T00:16Z"
-   },
-   {
-    "espnId": "4432777",
-    "gameStatus": "Questionable",
-    "gsisId": "00-0039826",
-    "injury": "Concussion",
-    "name": "Jeremiah Trotter Jr.",
-    "pos": "LB",
-    "practice": "Limited Participation in Practice",
-    "statusDate": "2026-12-17T01:14Z"
-   },
-   {
-    "espnId": "4685287",
-    "gameStatus": "Questionable",
-    "gsisId": "00-0040708",
-    "injury": "Knee",
-    "name": "Jihaad Campbell",
-    "pos": "LB",
-    "practice": "Limited Participation in Practice",
-    "statusDate": "2026-12-17T01:17Z"
    },
    {
     "espnId": "4686104",
@@ -134,23 +104,33 @@
    },
    {
     "espnId": "4428992",
-    "gameStatus": "Questionable",
+    "gameStatus": "Out",
     "gsisId": "00-0039140",
     "injury": "Hamstring",
     "name": "Kelee Ringo",
     "pos": "CB",
     "practice": "Did Not Participate In Practice",
-    "statusDate": "2026-12-15T12:03Z"
+    "statusDate": "2026-12-17T21:07Z"
+   },
+   {
+    "espnId": "4689651",
+    "gameStatus": "Questionable",
+    "gsisId": null,
+    "injury": null,
+    "name": "Mac McWilliams",
+    "pos": "CB",
+    "practice": "",
+    "statusDate": "2026-12-17T21:07Z"
    },
    {
     "espnId": "4245185",
-    "gameStatus": "Questionable",
+    "gameStatus": "Out",
     "gsisId": "00-0037079",
     "injury": "Quadricep",
     "name": "Riq Woolen",
     "pos": "CB",
     "practice": "Did Not Participate In Practice",
-    "statusDate": "2026-12-17T01:24Z"
+    "statusDate": "2026-12-17T21:34Z"
    },
    {
     "espnId": "4878896",
@@ -185,5 +165,5 @@
   ],
   "week": 15
  },
- "updated": "2026-12-17T07:00:53-05:00"
+ "updated": "2026-12-17T17:05:52-05:00"
 }
