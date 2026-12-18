@@ -49,7 +49,7 @@
     "injury": "Knee",
     "name": "Drew Kendall",
     "pos": "C",
-    "practice": "Did Not Participate In Practice",
+    "practice": "Limited Participation in Practice",
     "statusDate": "2026-12-16T00:24Z"
    },
    {
@@ -110,16 +110,16 @@
     "name": "Kelee Ringo",
     "pos": "CB",
     "practice": "Did Not Participate In Practice",
-    "statusDate": "2026-12-17T21:07Z"
+    "statusDate": "2026-12-18T01:30Z"
    },
    {
     "espnId": "4689651",
     "gameStatus": "Questionable",
-    "gsisId": null,
-    "injury": null,
+    "gsisId": "00-0040071",
+    "injury": "Ankle",
     "name": "Mac McWilliams",
     "pos": "CB",
-    "practice": "",
+    "practice": "Limited Participation in Practice",
     "statusDate": "2026-12-17T21:07Z"
    },
    {
@@ -165,5 +165,5 @@
   ],
   "week": 15
  },
- "updated": "2026-12-17T17:05:52-05:00"
+ "updated": "2026-12-18T07:00:54-05:00"
 }

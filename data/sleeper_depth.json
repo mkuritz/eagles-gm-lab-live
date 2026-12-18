@@ -85,7 +85,7 @@
    "depthOrder": 3,
    "depthPos": "LCB",
    "espnId": null,
-   "injury": "Questionable",
+   "injury": "Out",
    "name": "Kelee Ringo",
    "pos": "DB",
    "status": "Active"
@@ -112,7 +112,7 @@
    "depthOrder": 2,
    "depthPos": "LILB",
    "espnId": null,
-   "injury": "Questionable",
+   "injury": null,
    "name": "Jeremiah Trotter Jr.",
    "pos": "LB",
    "status": "Active"
@@ -172,7 +172,7 @@
    "status": "Active"
   },
   {
-   "depthOrder": 4,
+   "depthOrder": 3,
    "depthPos": "LWR",
    "espnId": null,
    "injury": null,
@@ -193,7 +193,7 @@
    "depthOrder": 2,
    "depthPos": "NB",
    "espnId": null,
-   "injury": null,
+   "injury": "Questionable",
    "name": "Mac McWilliams",
    "pos": "CB",
    "status": "Active"
@@ -373,7 +373,7 @@
    "depthOrder": 1,
    "depthPos": "RCB",
    "espnId": null,
-   "injury": "Questionable",
+   "injury": "Out",
    "name": "Riq Woolen",
    "pos": "DB",
    "status": "Active"
@@ -391,7 +391,7 @@
    "depthOrder": 1,
    "depthPos": "RDE",
    "espnId": null,
-   "injury": "Questionable",
+   "injury": null,
    "name": "Jalen Carter",
    "pos": "DL",
    "status": "Active"
@@ -400,7 +400,7 @@
    "depthOrder": 1,
    "depthPos": "RILB",
    "espnId": null,
-   "injury": "Questionable",
+   "injury": null,
    "name": "Jihaad Campbell",
    "pos": "LB",
    "status": "Active"
@@ -433,22 +433,22 @@
    "status": "Active"
   },
   {
-   "depthOrder": 2,
-   "depthPos": "RWR",
-   "espnId": null,
-   "injury": "Questionable",
-   "name": "Darius Cooper",
-   "pos": "WR",
-   "status": "Active"
-  },
-  {
-   "depthOrder": 6,
+   "depthOrder": 5,
    "depthPos": "RWR",
    "espnId": null,
    "injury": "IR",
    "name": "Dontayvion Wicks",
    "pos": "WR",
    "status": "Inactive"
+  },
+  {
+   "depthOrder": 8,
+   "depthPos": "RWR",
+   "espnId": null,
+   "injury": "Out",
+   "name": "Darius Cooper",
+   "pos": "WR",
+   "status": "Active"
   },
   {
    "depthOrder": 1,
@@ -469,7 +469,7 @@
    "status": "Active"
   },
   {
-   "depthOrder": 3,
+   "depthOrder": 2,
    "depthPos": "SWR",
    "espnId": null,
    "injury": null,
@@ -478,7 +478,7 @@
    "status": "Active"
   },
   {
-   "depthOrder": 5,
+   "depthOrder": 4,
    "depthPos": "SWR",
    "espnId": null,
    "injury": null,
@@ -489,9 +489,9 @@
   {
    "depthOrder": 1,
    "depthPos": "TE",
-   "espnId": 3121023,
-   "injury": "Questionable",
-   "name": "Dallas Goedert",
+   "espnId": null,
+   "injury": null,
+   "name": "Eli Stowers",
    "pos": "TE",
    "status": "Active"
   },
@@ -507,9 +507,9 @@
   {
    "depthOrder": 3,
    "depthPos": "TE",
-   "espnId": null,
+   "espnId": 3052096,
    "injury": null,
-   "name": "Eli Stowers",
+   "name": "Johnny Mundt",
    "pos": "TE",
    "status": "Active"
   },
@@ -525,14 +525,14 @@
   {
    "depthOrder": 5,
    "depthPos": "TE",
-   "espnId": 3052096,
-   "injury": null,
-   "name": "Johnny Mundt",
+   "espnId": 3121023,
+   "injury": "Out",
+   "name": "Dallas Goedert",
    "pos": "TE",
    "status": "Active"
   },
   {
-   "depthOrder": 8,
+   "depthOrder": 7,
    "depthPos": null,
    "espnId": null,
    "injury": "IR",
@@ -748,5 +748,5 @@
    "status": "Active"
   }
  ],
- "updated": "2026-12-17T07:00:56-05:00"
+ "updated": "2026-12-18T07:00:57-05:00"
 }

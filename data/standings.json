@@ -1,24 +1,24 @@
 {
  "data": [
   {
-   "abbr": "LAC",
-   "conf": "AFC",
-   "l": 11,
-   "name": "Los Angeles Chargers",
-   "pa": 339,
-   "pf": 231,
-   "seed": "14",
-   "streak": "W1",
-   "t": 0,
-   "w": 2
-  },
-  {
    "abbr": "TEN",
    "conf": "AFC",
    "l": 11,
    "name": "Tennessee Titans",
    "pa": 378,
    "pf": 268,
+   "seed": "14",
+   "streak": "L1",
+   "t": 0,
+   "w": 2
+  },
+  {
+   "abbr": "LAC",
+   "conf": "AFC",
+   "l": 12,
+   "name": "Los Angeles Chargers",
+   "pa": 370,
+   "pf": 252,
    "seed": "15",
    "streak": "L1",
    "t": 0,
@@ -197,12 +197,12 @@
    "conf": "NFC",
    "l": 1,
    "name": "San Francisco 49ers",
-   "pa": 258,
-   "pf": 396,
+   "pa": 279,
+   "pf": 427,
    "seed": "1",
-   "streak": "W6",
+   "streak": "W7",
    "t": 0,
-   "w": 12
+   "w": 13
   },
   {
    "abbr": "ARI",
@@ -385,5 +385,5 @@
    "w": 4
   }
  ],
- "updated": "2026-12-15T07:00:59-05:00"
+ "updated": "2026-12-18T07:00:54-05:00"
 }
