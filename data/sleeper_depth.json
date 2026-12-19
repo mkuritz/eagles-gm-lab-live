@@ -154,6 +154,15 @@
    "status": "Active"
   },
   {
+   "depthOrder": 3,
+   "depthPos": "LOLB",
+   "espnId": null,
+   "injury": null,
+   "name": "Keyshawn James-Newby",
+   "pos": "DE",
+   "status": "Active"
+  },
+  {
    "depthOrder": null,
    "depthPos": "LS",
    "espnId": null,
@@ -205,6 +214,15 @@
    "injury": null,
    "name": "Byron Young",
    "pos": "DL",
+   "status": "Active"
+  },
+  {
+   "depthOrder": 2,
+   "depthPos": "NT",
+   "espnId": null,
+   "injury": null,
+   "name": "Gabe Hall",
+   "pos": "DT",
    "status": "Active"
   },
   {
@@ -487,6 +505,15 @@
    "status": "Active"
   },
   {
+   "depthOrder": 6,
+   "depthPos": "SWR",
+   "espnId": null,
+   "injury": null,
+   "name": "Erik Ezukanma",
+   "pos": "WR",
+   "status": "Active"
+  },
+  {
    "depthOrder": 1,
    "depthPos": "TE",
    "espnId": null,
@@ -626,26 +653,8 @@
    "depthPos": null,
    "espnId": null,
    "injury": null,
-   "name": "Erik Ezukanma",
-   "pos": "WR",
-   "status": "Active"
-  },
-  {
-   "depthOrder": null,
-   "depthPos": null,
-   "espnId": null,
-   "injury": null,
    "name": "Evan Neal",
    "pos": "OL",
-   "status": "Active"
-  },
-  {
-   "depthOrder": null,
-   "depthPos": null,
-   "espnId": null,
-   "injury": null,
-   "name": "Gabe Hall",
-   "pos": "DT",
    "status": "Active"
   },
   {
@@ -681,15 +690,6 @@
    "espnId": null,
    "injury": null,
    "name": "Joshua Weru",
-   "pos": "DE",
-   "status": "Active"
-  },
-  {
-   "depthOrder": null,
-   "depthPos": null,
-   "espnId": null,
-   "injury": null,
-   "name": "Keyshawn James-Newby",
    "pos": "DE",
    "status": "Active"
   },
@@ -748,5 +748,5 @@
    "status": "Active"
   }
  ],
- "updated": "2026-12-18T07:00:57-05:00"
+ "updated": "2026-12-19T07:01:02-05:00"
 }

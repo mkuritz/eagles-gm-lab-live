@@ -131,6 +131,19 @@
    "status": "Active"
   },
   {
+   "age": 26,
+   "espnId": "4362186",
+   "exp": 4,
+   "group": "offense",
+   "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4362186.png",
+   "injury": null,
+   "injuryDate": null,
+   "jersey": "82",
+   "name": "Erik Ezukanma",
+   "pos": "WR",
+   "status": "Active"
+  },
+  {
    "age": 31,
    "espnId": "3121023",
    "exp": 9,
@@ -440,6 +453,32 @@
    "jersey": "29",
    "name": "Marcus Epps",
    "pos": "S",
+   "status": "Active"
+  },
+  {
+   "age": 25,
+   "espnId": "4429731",
+   "exp": 1,
+   "group": "defense",
+   "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4429731.png",
+   "injury": null,
+   "injuryDate": null,
+   "jersey": "96",
+   "name": "Gabe Hall",
+   "pos": "DT",
+   "status": "Active"
+  },
+  {
+   "age": 24,
+   "espnId": "5165139",
+   "exp": 0,
+   "group": "defense",
+   "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/5165139.png",
+   "injury": null,
+   "injuryDate": null,
+   "jersey": "50",
+   "name": "Keyshawn James-Newby",
+   "pos": "LB",
    "status": "Active"
   },
   {
@@ -833,19 +872,6 @@
    "status": "Practice Squad"
   },
   {
-   "age": 26,
-   "espnId": "4362186",
-   "exp": 4,
-   "group": "practiceSquad",
-   "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4362186.png",
-   "injury": null,
-   "injuryDate": null,
-   "jersey": "82",
-   "name": "Erik Ezukanma",
-   "pos": "WR",
-   "status": "Practice Squad"
-  },
-  {
    "age": 28,
    "espnId": "4035666",
    "exp": 7,
@@ -856,32 +882,6 @@
    "jersey": "77",
    "name": "Leki Fotu",
    "pos": "DT",
-   "status": "Practice Squad"
-  },
-  {
-   "age": 25,
-   "espnId": "4429731",
-   "exp": 1,
-   "group": "practiceSquad",
-   "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4429731.png",
-   "injury": null,
-   "injuryDate": null,
-   "jersey": "96",
-   "name": "Gabe Hall",
-   "pos": "DT",
-   "status": "Practice Squad"
-  },
-  {
-   "age": 24,
-   "espnId": "5165139",
-   "exp": 0,
-   "group": "practiceSquad",
-   "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/5165139.png",
-   "injury": null,
-   "injuryDate": null,
-   "jersey": "50",
-   "name": "Keyshawn James-Newby",
-   "pos": "LB",
    "status": "Practice Squad"
   },
   {
@@ -1015,5 +1015,5 @@
    "status": "Practice Squad"
   }
  ],
- "updated": "2026-12-18T07:00:53-05:00"
+ "updated": "2026-12-19T07:00:58-05:00"
 }
