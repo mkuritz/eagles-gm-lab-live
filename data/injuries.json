@@ -3,6 +3,16 @@
   "live": true,
   "players": [
    {
+    "espnId": "4696203",
+    "gameStatus": "Out",
+    "gsisId": null,
+    "injury": null,
+    "name": "Ajani Cornelius",
+    "pos": "OT",
+    "practice": "",
+    "statusDate": "2026-12-19T20:32Z"
+   },
+   {
     "espnId": "4250510",
     "gameStatus": "IR",
     "gsisId": null,
@@ -13,6 +23,16 @@
     "statusDate": "2026-09-01T03:46Z"
    },
    {
+    "espnId": "4879250",
+    "gameStatus": "Out",
+    "gsisId": null,
+    "injury": null,
+    "name": "Cole Payton",
+    "pos": "QB",
+    "practice": "",
+    "statusDate": "2026-12-19T20:35Z"
+   },
+   {
     "espnId": "3121023",
     "gameStatus": "Out",
     "gsisId": "00-0034351",
@@ -20,7 +40,7 @@
     "name": "Dallas Goedert",
     "pos": "TE",
     "practice": "Limited Participation in Practice",
-    "statusDate": "2026-12-17T20:58Z"
+    "statusDate": "2026-12-19T20:32Z"
    },
    {
     "espnId": "4715355",
@@ -30,7 +50,7 @@
     "name": "Darius Cooper",
     "pos": "WR",
     "practice": "Did Not Participate In Practice",
-    "statusDate": "2026-12-17T21:12Z"
+    "statusDate": "2026-12-19T20:32Z"
    },
    {
     "espnId": "4428850",
@@ -41,16 +61,6 @@
     "pos": "WR",
     "practice": "",
     "statusDate": "2026-11-21T21:09Z"
-   },
-   {
-    "espnId": "4567802",
-    "gameStatus": "Questionable",
-    "gsisId": "00-0040587",
-    "injury": "Knee",
-    "name": "Drew Kendall",
-    "pos": "C",
-    "practice": "Limited Participation in Practice",
-    "statusDate": "2026-12-16T00:24Z"
    },
    {
     "espnId": "4040715",
@@ -93,16 +103,6 @@
     "statusDate": "2026-12-16T00:10Z"
    },
    {
-    "espnId": "2971027",
-    "gameStatus": "Questionable",
-    "gsisId": "00-0032580",
-    "injury": "Ankle",
-    "name": "Jonathan Jones",
-    "pos": "CB",
-    "practice": "Limited Participation in Practice",
-    "statusDate": "2026-12-16T00:56Z"
-   },
-   {
     "espnId": "4428992",
     "gameStatus": "Out",
     "gsisId": "00-0039140",
@@ -110,17 +110,7 @@
     "name": "Kelee Ringo",
     "pos": "CB",
     "practice": "Did Not Participate In Practice",
-    "statusDate": "2026-12-18T01:30Z"
-   },
-   {
-    "espnId": "4689651",
-    "gameStatus": "Questionable",
-    "gsisId": "00-0040071",
-    "injury": "Ankle",
-    "name": "Mac McWilliams",
-    "pos": "CB",
-    "practice": "Limited Participation in Practice",
-    "statusDate": "2026-12-17T21:07Z"
+    "statusDate": "2026-12-19T20:32Z"
    },
    {
     "espnId": "4245185",
@@ -130,7 +120,7 @@
     "name": "Riq Woolen",
     "pos": "CB",
     "practice": "Did Not Participate In Practice",
-    "statusDate": "2026-12-17T21:34Z"
+    "statusDate": "2026-12-19T20:32Z"
    },
    {
     "espnId": "4878896",
@@ -165,5 +155,5 @@
   ],
   "week": 15
  },
- "updated": "2026-12-18T07:00:54-05:00"
+ "updated": "2026-12-19T16:06:04-05:00"
 }
