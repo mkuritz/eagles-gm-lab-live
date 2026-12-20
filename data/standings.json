@@ -1,6 +1,18 @@
 {
  "data": [
   {
+   "abbr": "BUF",
+   "conf": "AFC",
+   "l": 2,
+   "name": "Buffalo Bills",
+   "pa": 309,
+   "pf": 424,
+   "seed": "1",
+   "streak": "W2",
+   "t": 0,
+   "w": 12
+  },
+  {
    "abbr": "TEN",
    "conf": "AFC",
    "l": 11,
@@ -35,18 +47,6 @@
    "streak": "L7",
    "t": 0,
    "w": 1
-  },
-  {
-   "abbr": "BUF",
-   "conf": "AFC",
-   "l": 2,
-   "name": "Buffalo Bills",
-   "pa": 281,
-   "pf": 390,
-   "seed": "1",
-   "streak": "W1",
-   "t": 0,
-   "w": 11
   },
   {
    "abbr": "DEN",
@@ -255,12 +255,12 @@
   {
    "abbr": "CHI",
    "conf": "NFC",
-   "l": 2,
+   "l": 3,
    "name": "Chicago Bears",
-   "pa": 264,
-   "pf": 357,
+   "pa": 298,
+   "pf": 385,
    "seed": "2",
-   "streak": "W8",
+   "streak": "L1",
    "t": 0,
    "w": 11
   },
@@ -385,5 +385,5 @@
    "w": 5
   }
  ],
- "updated": "2026-12-19T22:01:11-05:00"
+ "updated": "2026-12-20T07:01:00-05:00"
 }

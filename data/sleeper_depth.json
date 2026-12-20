@@ -100,6 +100,15 @@
    "status": "Active"
   },
   {
+   "depthOrder": 2,
+   "depthPos": "LDE",
+   "espnId": null,
+   "injury": null,
+   "name": "Gabe Hall",
+   "pos": "DT",
+   "status": "Active"
+  },
+  {
    "depthOrder": 1,
    "depthPos": "LILB",
    "espnId": 3917657,
@@ -130,7 +139,7 @@
    "depthOrder": 1,
    "depthPos": "LOLB",
    "espnId": null,
-   "injury": null,
+   "injury": "Questionable",
    "name": "Nolan Smith Jr.",
    "pos": "LB",
    "status": "Active"
@@ -154,15 +163,6 @@
    "status": "Active"
   },
   {
-   "depthOrder": 3,
-   "depthPos": "LOLB",
-   "espnId": null,
-   "injury": null,
-   "name": "Keyshawn James-Newby",
-   "pos": "DE",
-   "status": "Active"
-  },
-  {
    "depthOrder": null,
    "depthPos": "LS",
    "espnId": null,
@@ -175,7 +175,7 @@
    "depthOrder": 1,
    "depthPos": "LWR",
    "espnId": null,
-   "injury": null,
+   "injury": "Questionable",
    "name": "DeVonta Smith",
    "pos": "WR",
    "status": "Active"
@@ -202,7 +202,7 @@
    "depthOrder": 2,
    "depthPos": "NB",
    "espnId": null,
-   "injury": "Questionable",
+   "injury": null,
    "name": "Mac McWilliams",
    "pos": "CB",
    "status": "Active"
@@ -211,18 +211,9 @@
    "depthOrder": 1,
    "depthPos": "NT",
    "espnId": null,
-   "injury": null,
+   "injury": "Questionable",
    "name": "Byron Young",
    "pos": "DL",
-   "status": "Active"
-  },
-  {
-   "depthOrder": 2,
-   "depthPos": "NT",
-   "espnId": null,
-   "injury": null,
-   "name": "Gabe Hall",
-   "pos": "DT",
    "status": "Active"
   },
   {
@@ -238,7 +229,7 @@
    "depthOrder": null,
    "depthPos": "OL",
    "espnId": null,
-   "injury": null,
+   "injury": "Out",
    "name": "Ajani Cornelius",
    "pos": "OL",
    "status": "Active"
@@ -247,7 +238,7 @@
    "depthOrder": null,
    "depthPos": "OL",
    "espnId": null,
-   "injury": "Questionable",
+   "injury": null,
    "name": "Drew Kendall",
    "pos": "C",
    "status": "Active"
@@ -328,7 +319,7 @@
    "depthOrder": 1,
    "depthPos": "QB",
    "espnId": null,
-   "injury": null,
+   "injury": "Questionable",
    "name": "Joe Milton",
    "pos": "QB",
    "status": "Active"
@@ -355,7 +346,7 @@
    "depthOrder": 4,
    "depthPos": "QB",
    "espnId": null,
-   "injury": null,
+   "injury": "Out",
    "name": "Cole Payton",
    "pos": "QB",
    "status": "Active"
@@ -364,7 +355,7 @@
    "depthOrder": 1,
    "depthPos": "RB",
    "espnId": 3929630,
-   "injury": null,
+   "injury": "Out",
    "name": "Saquon Barkley",
    "pos": "RB",
    "status": "Active"
@@ -373,7 +364,7 @@
    "depthOrder": 2,
    "depthPos": "RB",
    "espnId": null,
-   "injury": null,
+   "injury": "Questionable",
    "name": "Will Shipley",
    "pos": "RB",
    "status": "Active"
@@ -400,7 +391,7 @@
    "depthOrder": 2,
    "depthPos": "RCB",
    "espnId": 2971027,
-   "injury": "Questionable",
+   "injury": null,
    "name": "Jonathan Jones",
    "pos": "DB",
    "status": "Active"
@@ -451,6 +442,15 @@
    "status": "Active"
   },
   {
+   "depthOrder": 3,
+   "depthPos": "ROLB",
+   "espnId": null,
+   "injury": null,
+   "name": "Keyshawn James-Newby",
+   "pos": "DE",
+   "status": "Active"
+  },
+  {
    "depthOrder": 5,
    "depthPos": "RWR",
    "espnId": null,
@@ -458,6 +458,15 @@
    "name": "Dontayvion Wicks",
    "pos": "WR",
    "status": "Inactive"
+  },
+  {
+   "depthOrder": 6,
+   "depthPos": "RWR",
+   "espnId": null,
+   "injury": null,
+   "name": "Erik Ezukanma",
+   "pos": "WR",
+   "status": "Active"
   },
   {
    "depthOrder": 8,
@@ -501,15 +510,6 @@
    "espnId": null,
    "injury": null,
    "name": "Britain Covey",
-   "pos": "WR",
-   "status": "Active"
-  },
-  {
-   "depthOrder": 6,
-   "depthPos": "SWR",
-   "espnId": null,
-   "injury": null,
-   "name": "Erik Ezukanma",
    "pos": "WR",
    "status": "Active"
   },
@@ -748,5 +748,5 @@
    "status": "Active"
   }
  ],
- "updated": "2026-12-19T07:01:02-05:00"
+ "updated": "2026-12-20T07:01:05-05:00"
 }
