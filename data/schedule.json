@@ -274,22 +274,22 @@
    "week": 14
   },
   {
-   "completed": false,
+   "completed": true,
    "date": "2026-12-19T22:00Z",
    "name": "SEA @ PHI",
-   "status": "In Progress",
+   "status": "Final",
    "teams": [
     {
      "abbr": "PHI",
      "homeAway": "home",
-     "score": null,
-     "winner": null
+     "score": "17",
+     "winner": false
     },
     {
      "abbr": "SEA",
      "homeAway": "away",
-     "score": null,
-     "winner": null
+     "score": "25",
+     "winner": true
     }
    ],
    "week": 15
@@ -358,5 +358,5 @@
    "week": 18
   }
  ],
- "updated": "2026-12-19T19:05:56-05:00"
+ "updated": "2026-12-19T22:01:11-05:00"
 }

@@ -83,6 +83,16 @@
     "statusDate": "2026-12-16T00:16Z"
    },
    {
+    "espnId": "4360698",
+    "gameStatus": "Questionable",
+    "gsisId": null,
+    "injury": null,
+    "name": "Joe Milton III",
+    "pos": "QB",
+    "practice": "",
+    "statusDate": "2026-12-20T01:45Z"
+   },
+   {
     "espnId": "4686104",
     "gameStatus": "IR",
     "gsisId": null,
@@ -113,6 +123,16 @@
     "statusDate": "2026-12-19T20:32Z"
    },
    {
+    "espnId": "4426331",
+    "gameStatus": "Questionable",
+    "gsisId": null,
+    "injury": null,
+    "name": "Nolan Smith Jr.",
+    "pos": "LB",
+    "practice": "",
+    "statusDate": "2026-12-19T22:47Z"
+   },
+   {
     "espnId": "4245185",
     "gameStatus": "Out",
     "gsisId": "00-0037079",
@@ -121,6 +141,16 @@
     "pos": "CB",
     "practice": "Did Not Participate In Practice",
     "statusDate": "2026-12-19T20:32Z"
+   },
+   {
+    "espnId": "3929630",
+    "gameStatus": "Questionable",
+    "gsisId": null,
+    "injury": null,
+    "name": "Saquon Barkley",
+    "pos": "RB",
+    "practice": "",
+    "statusDate": "2026-12-20T00:59Z"
    },
    {
     "espnId": "4878896",
@@ -143,6 +173,16 @@
     "statusDate": "2026-10-10T02:19Z"
    },
    {
+    "espnId": "4431545",
+    "gameStatus": "Questionable",
+    "gsisId": null,
+    "injury": null,
+    "name": "Will Shipley",
+    "pos": "RB",
+    "practice": "",
+    "statusDate": "2026-12-20T00:48Z"
+   },
+   {
     "espnId": "3917657",
     "gameStatus": "IR",
     "gsisId": null,
@@ -155,5 +195,5 @@
   ],
   "week": 15
  },
- "updated": "2026-12-19T16:06:04-05:00"
+ "updated": "2026-12-19T22:01:12-05:00"
 }

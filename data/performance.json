@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T19:06:04-05:00",
+ "updated": "2026-12-19T22:01:19-05:00",
  "data": {
   "season": 2026,
   "window": [
@@ -88,7 +88,7 @@
      }
     ],
     "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/hfhzawkrobxrfuohtp50",
-    "rank": 4,
+    "rank": 5,
     "of": 165,
     "pct": 98,
     "key": "quinyon mitchell"
@@ -1847,62 +1847,23 @@
     "key": "jalyx hunt"
    },
    {
-    "name": "Brett Toth",
+    "name": "Markel Bell",
     "team": "PHI",
     "pos": "OL",
     "score": null,
     "note": "No free per-player OL blocking stats; availability & snap share only",
-    "sampleCur": 0,
-    "sampleWin": 363,
+    "sampleCur": 605,
+    "sampleWin": 605,
     "unit": "off_snaps",
-    "snapPct": null,
-    "gp": 17,
-    "teamG": 17,
+    "snapPct": 77,
+    "gp": 13,
+    "teamG": 13,
     "availability": 1.0,
     "injuryRisk": "Low",
     "seasons": [
-     2025
-    ],
-    "key": "brett toth"
-   },
-   {
-    "name": "Kiran Amegadjie",
-    "team": "CHI",
-    "pos": "OL",
-    "score": null,
-    "note": "No free per-player OL blocking stats; availability & snap share only",
-    "sampleCur": 0,
-    "sampleWin": 125,
-    "unit": "off_snaps",
-    "snapPct": null,
-    "gp": 6,
-    "teamG": 17,
-    "availability": 0.35,
-    "injuryRisk": "High",
-    "seasons": [
-     2024
-    ],
-    "key": "kiran amegadjie"
-   },
-   {
-    "name": "Drew Kendall",
-    "team": "PHI",
-    "pos": "OL",
-    "score": null,
-    "note": "No free per-player OL blocking stats; availability & snap share only",
-    "sampleCur": 593,
-    "sampleWin": 682,
-    "unit": "off_snaps",
-    "snapPct": 89,
-    "gp": 18,
-    "teamG": 30,
-    "availability": 0.6,
-    "injuryRisk": "High",
-    "seasons": [
-     2025,
      2026
     ],
-    "key": "drew kendall"
+    "key": "markel bell"
    },
    {
     "name": "John Ojukwu",
@@ -1926,82 +1887,25 @@
     "key": "john ojukwu"
    },
    {
-    "name": "Markel Bell",
+    "name": "Jordan Mailata",
     "team": "PHI",
     "pos": "OL",
     "score": null,
     "note": "No free per-player OL blocking stats; availability & snap share only",
-    "sampleCur": 605,
-    "sampleWin": 605,
-    "unit": "off_snaps",
-    "snapPct": 77,
-    "gp": 13,
-    "teamG": 13,
-    "availability": 1.0,
-    "injuryRisk": "Low",
-    "seasons": [
-     2026
-    ],
-    "key": "markel bell"
-   },
-   {
-    "name": "Evan Neal",
-    "team": "NYG",
-    "pos": "OL",
-    "score": null,
-    "note": "No free per-player OL blocking stats; availability & snap share only",
-    "sampleCur": 0,
-    "sampleWin": 460,
-    "unit": "off_snaps",
-    "snapPct": null,
-    "gp": 9,
-    "teamG": 17,
-    "availability": 0.53,
-    "injuryRisk": "High",
-    "seasons": [
-     2024
-    ],
-    "key": "evan neal"
-   },
-   {
-    "name": "Jack Driscoll",
-    "team": "PHI",
-    "pos": "OL",
-    "score": null,
-    "note": "No free per-player OL blocking stats; availability & snap share only",
-    "sampleCur": 0,
-    "sampleWin": 110,
-    "unit": "off_snaps",
-    "snapPct": null,
-    "gp": 13,
-    "teamG": 17,
-    "availability": 0.76,
-    "injuryRisk": "Moderate",
-    "seasons": [
-     2024
-    ],
-    "key": "jack driscoll"
-   },
-   {
-    "name": "Tyler Steen",
-    "team": "PHI",
-    "pos": "OL",
-    "score": null,
-    "note": "No free per-player OL blocking stats; availability & snap share only",
-    "sampleCur": 771,
-    "sampleWin": 2096,
+    "sampleCur": 774,
+    "sampleWin": 2549,
     "unit": "off_snaps",
     "snapPct": 98,
-    "gp": 47,
+    "gp": 41,
     "teamG": 47,
-    "availability": 1.0,
+    "availability": 0.87,
     "injuryRisk": "Low",
     "seasons": [
      2024,
      2025,
      2026
     ],
-    "key": "tyler steen"
+    "key": "jordan mailata"
    },
    {
     "name": "Jake Majors",
@@ -2023,23 +1927,23 @@
     "key": "jake majors"
    },
    {
-    "name": "Willie Lampkin",
-    "team": "PHI",
+    "name": "Kiran Amegadjie",
+    "team": "CHI",
     "pos": "OL",
     "score": null,
     "note": "No free per-player OL blocking stats; availability & snap share only",
-    "sampleCur": 143,
-    "sampleWin": 143,
+    "sampleCur": 0,
+    "sampleWin": 125,
     "unit": "off_snaps",
-    "snapPct": 18,
-    "gp": 13,
-    "teamG": 13,
-    "availability": 1.0,
-    "injuryRisk": "Low",
+    "snapPct": null,
+    "gp": 6,
+    "teamG": 17,
+    "availability": 0.35,
+    "injuryRisk": "High",
     "seasons": [
-     2026
+     2024
     ],
-    "key": "willie lampkin"
+    "key": "kiran amegadjie"
    },
    {
     "name": "Landon Dickerson",
@@ -2063,25 +1967,82 @@
     "key": "landon dickerson"
    },
    {
-    "name": "Jordan Mailata",
+    "name": "Willie Lampkin",
     "team": "PHI",
     "pos": "OL",
     "score": null,
     "note": "No free per-player OL blocking stats; availability & snap share only",
-    "sampleCur": 774,
-    "sampleWin": 2549,
+    "sampleCur": 143,
+    "sampleWin": 143,
+    "unit": "off_snaps",
+    "snapPct": 18,
+    "gp": 13,
+    "teamG": 13,
+    "availability": 1.0,
+    "injuryRisk": "Low",
+    "seasons": [
+     2026
+    ],
+    "key": "willie lampkin"
+   },
+   {
+    "name": "Tyler Steen",
+    "team": "PHI",
+    "pos": "OL",
+    "score": null,
+    "note": "No free per-player OL blocking stats; availability & snap share only",
+    "sampleCur": 771,
+    "sampleWin": 2096,
     "unit": "off_snaps",
     "snapPct": 98,
-    "gp": 41,
+    "gp": 47,
     "teamG": 47,
-    "availability": 0.87,
+    "availability": 1.0,
     "injuryRisk": "Low",
     "seasons": [
      2024,
      2025,
      2026
     ],
-    "key": "jordan mailata"
+    "key": "tyler steen"
+   },
+   {
+    "name": "Evan Neal",
+    "team": "NYG",
+    "pos": "OL",
+    "score": null,
+    "note": "No free per-player OL blocking stats; availability & snap share only",
+    "sampleCur": 0,
+    "sampleWin": 460,
+    "unit": "off_snaps",
+    "snapPct": null,
+    "gp": 9,
+    "teamG": 17,
+    "availability": 0.53,
+    "injuryRisk": "High",
+    "seasons": [
+     2024
+    ],
+    "key": "evan neal"
+   },
+   {
+    "name": "Brett Toth",
+    "team": "PHI",
+    "pos": "OL",
+    "score": null,
+    "note": "No free per-player OL blocking stats; availability & snap share only",
+    "sampleCur": 0,
+    "sampleWin": 363,
+    "unit": "off_snaps",
+    "snapPct": null,
+    "gp": 17,
+    "teamG": 17,
+    "availability": 1.0,
+    "injuryRisk": "Low",
+    "seasons": [
+     2025
+    ],
+    "key": "brett toth"
    },
    {
     "name": "Lane Johnson",
@@ -2103,6 +2064,45 @@
      2026
     ],
     "key": "lane johnson"
+   },
+   {
+    "name": "Drew Kendall",
+    "team": "PHI",
+    "pos": "OL",
+    "score": null,
+    "note": "No free per-player OL blocking stats; availability & snap share only",
+    "sampleCur": 593,
+    "sampleWin": 682,
+    "unit": "off_snaps",
+    "snapPct": 89,
+    "gp": 18,
+    "teamG": 30,
+    "availability": 0.6,
+    "injuryRisk": "High",
+    "seasons": [
+     2025,
+     2026
+    ],
+    "key": "drew kendall"
+   },
+   {
+    "name": "Jack Driscoll",
+    "team": "PHI",
+    "pos": "OL",
+    "score": null,
+    "note": "No free per-player OL blocking stats; availability & snap share only",
+    "sampleCur": 0,
+    "sampleWin": 110,
+    "unit": "off_snaps",
+    "snapPct": null,
+    "gp": 13,
+    "teamG": 17,
+    "availability": 0.76,
+    "injuryRisk": "Moderate",
+    "seasons": [
+     2024
+    ],
+    "key": "jack driscoll"
    },
    {
     "name": "Braden Mann",
@@ -2527,9 +2527,9 @@
      }
     ],
     "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/vfkdjfpiyrcuzahrmfvn",
-    "rank": 25,
+    "rank": 24,
     "of": 109,
-    "pct": 78,
+    "pct": 79,
     "key": "tank bigsby"
    },
    {
@@ -3132,9 +3132,9 @@
      }
     ],
     "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/mlmepu3ng2uaqlo4sqhx",
-    "rank": 110,
+    "rank": 111,
     "of": 139,
-    "pct": 21,
+    "pct": 20,
     "key": "marcus epps"
    },
    {
@@ -4086,7 +4086,7 @@
      }
     ],
     "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/wax90oyx9vs0x9j4nt5n",
-    "rank": 150,
+    "rank": 151,
     "of": 179,
     "pct": 16,
     "key": "elijah moore"
@@ -4610,14 +4610,14 @@
      "rank": 3
     },
     {
-     "name": "Quinyon Mitchell",
-     "team": "PHI",
+     "name": "Nohl Williams",
+     "team": "KC",
      "score": 78.5,
      "rank": 4
     },
     {
-     "name": "Nohl Williams",
-     "team": "KC",
+     "name": "Quinyon Mitchell",
+     "team": "PHI",
      "score": 78.5,
      "rank": 5
     },

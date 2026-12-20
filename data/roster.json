@@ -6,8 +6,8 @@
    "exp": 9,
    "group": "offense",
    "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3929630.png",
-   "injury": "Out",
-   "injuryDate": "2026-12-19T23:35Z",
+   "injury": "Questionable",
+   "injuryDate": "2026-12-20T00:59Z",
    "jersey": "26",
    "name": "Saquon Barkley",
    "pos": "RB",
@@ -227,8 +227,8 @@
    "exp": 3,
    "group": "offense",
    "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4360698.png",
-   "injury": null,
-   "injuryDate": null,
+   "injury": "Questionable",
+   "injuryDate": "2026-12-20T01:45Z",
    "jersey": "14",
    "name": "Joe Milton III",
    "pos": "QB",
@@ -305,8 +305,8 @@
    "exp": 3,
    "group": "offense",
    "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4431545.png",
-   "injury": null,
-   "injuryDate": null,
+   "injury": "Questionable",
+   "injuryDate": "2026-12-20T00:48Z",
    "jersey": "28",
    "name": "Will Shipley",
    "pos": "RB",
@@ -1015,5 +1015,5 @@
    "status": "Practice Squad"
   }
  ],
- "updated": "2026-12-19T19:05:55-05:00"
+ "updated": "2026-12-19T22:01:11-05:00"
 }

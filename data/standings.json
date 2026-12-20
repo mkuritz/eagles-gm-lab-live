@@ -217,6 +217,18 @@
    "w": 4
   },
   {
+   "abbr": "PHI",
+   "conf": "NFC",
+   "l": 10,
+   "name": "Philadelphia Eagles",
+   "pa": 366,
+   "pf": 261,
+   "seed": "14",
+   "streak": "L3",
+   "t": 0,
+   "w": 4
+  },
+  {
    "abbr": "ATL",
    "conf": "NFC",
    "l": 10,
@@ -281,12 +293,12 @@
    "conf": "NFC",
    "l": 5,
    "name": "Seattle Seahawks",
-   "pa": 215,
-   "pf": 314,
+   "pa": 232,
+   "pf": 339,
    "seed": "7",
-   "streak": "W2",
+   "streak": "W3",
    "t": 0,
-   "w": 8
+   "w": 9
   },
   {
    "abbr": "NYG",
@@ -371,19 +383,7 @@
    "streak": "L2",
    "t": 0,
    "w": 5
-  },
-  {
-   "abbr": "PHI",
-   "conf": "NFC",
-   "l": 9,
-   "name": "Philadelphia Eagles",
-   "pa": 341,
-   "pf": 244,
-   "seed": "14",
-   "streak": "L2",
-   "t": 0,
-   "w": 4
   }
  ],
- "updated": "2026-12-18T07:00:54-05:00"
+ "updated": "2026-12-19T22:01:11-05:00"
 }
