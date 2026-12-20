@@ -277,7 +277,7 @@
    "completed": false,
    "date": "2026-12-19T22:00Z",
    "name": "SEA @ PHI",
-   "status": "Scheduled",
+   "status": "In Progress",
    "teams": [
     {
      "abbr": "PHI",
@@ -358,5 +358,5 @@
    "week": 18
   }
  ],
- "updated": "2026-12-13T16:06:01-05:00"
+ "updated": "2026-12-19T19:05:56-05:00"
 }

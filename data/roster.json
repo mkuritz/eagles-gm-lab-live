@@ -6,8 +6,8 @@
    "exp": 9,
    "group": "offense",
    "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3929630.png",
-   "injury": null,
-   "injuryDate": null,
+   "injury": "Out",
+   "injuryDate": "2026-12-19T23:35Z",
    "jersey": "26",
    "name": "Saquon Barkley",
    "pos": "RB",
@@ -617,8 +617,8 @@
    "exp": 4,
    "group": "defense",
    "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4426331.png",
-   "injury": null,
-   "injuryDate": null,
+   "injury": "Questionable",
+   "injuryDate": "2026-12-19T22:47Z",
    "jersey": "3",
    "name": "Nolan Smith Jr.",
    "pos": "LB",
@@ -1015,5 +1015,5 @@
    "status": "Practice Squad"
   }
  ],
- "updated": "2026-12-19T16:06:03-05:00"
+ "updated": "2026-12-19T19:05:55-05:00"
 }
