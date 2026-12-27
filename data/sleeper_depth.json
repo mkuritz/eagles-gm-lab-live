@@ -10,15 +10,6 @@
    "status": "Inactive"
   },
   {
-   "depthOrder": null,
-   "depthPos": "DL",
-   "espnId": null,
-   "injury": "Out",
-   "name": "Uar Bernard",
-   "pos": "DT",
-   "status": "Active"
-  },
-  {
    "depthOrder": 1,
    "depthPos": "FS",
    "espnId": null,
@@ -85,7 +76,7 @@
    "depthOrder": 3,
    "depthPos": "LCB",
    "espnId": null,
-   "injury": "Out",
+   "injury": null,
    "name": "Kelee Ringo",
    "pos": "DB",
    "status": "Active"
@@ -94,7 +85,7 @@
    "depthOrder": 1,
    "depthPos": "LDE",
    "espnId": null,
-   "injury": null,
+   "injury": "Questionable",
    "name": "Moro Ojomo",
    "pos": "DE",
    "status": "Active"
@@ -121,7 +112,7 @@
    "depthOrder": 2,
    "depthPos": "LILB",
    "espnId": null,
-   "injury": null,
+   "injury": "Questionable",
    "name": "Jeremiah Trotter Jr.",
    "pos": "LB",
    "status": "Active"
@@ -139,7 +130,7 @@
    "depthOrder": 1,
    "depthPos": "LOLB",
    "espnId": null,
-   "injury": "Questionable",
+   "injury": null,
    "name": "Nolan Smith Jr.",
    "pos": "LB",
    "status": "Active"
@@ -163,6 +154,15 @@
    "status": "Active"
   },
   {
+   "depthOrder": 4,
+   "depthPos": "LOLB",
+   "espnId": null,
+   "injury": null,
+   "name": "Keyshawn James-Newby",
+   "pos": "DE",
+   "status": "Active"
+  },
+  {
    "depthOrder": null,
    "depthPos": "LS",
    "espnId": null,
@@ -175,7 +175,7 @@
    "depthOrder": 1,
    "depthPos": "LWR",
    "espnId": null,
-   "injury": "Questionable",
+   "injury": null,
    "name": "DeVonta Smith",
    "pos": "WR",
    "status": "Active"
@@ -211,10 +211,10 @@
    "depthOrder": 1,
    "depthPos": "NT",
    "espnId": null,
-   "injury": "Questionable",
+   "injury": "IR",
    "name": "Byron Young",
    "pos": "DL",
-   "status": "Active"
+   "status": "Inactive"
   },
   {
    "depthOrder": 2,
@@ -222,6 +222,15 @@
    "espnId": null,
    "injury": null,
    "name": "Ty Robinson",
+   "pos": "DT",
+   "status": "Active"
+  },
+  {
+   "depthOrder": 3,
+   "depthPos": "NT",
+   "espnId": null,
+   "injury": null,
+   "name": "Zion Wilson",
    "pos": "DT",
    "status": "Active"
   },
@@ -319,8 +328,8 @@
    "depthOrder": 1,
    "depthPos": "QB",
    "espnId": null,
-   "injury": "Questionable",
-   "name": "Joe Milton",
+   "injury": null,
+   "name": "Tanner McKee",
    "pos": "QB",
    "status": "Active"
   },
@@ -337,16 +346,16 @@
    "depthOrder": 3,
    "depthPos": "QB",
    "espnId": null,
-   "injury": null,
-   "name": "Tanner McKee",
+   "injury": "IR",
+   "name": "Joe Milton",
    "pos": "QB",
-   "status": "Active"
+   "status": "Inactive"
   },
   {
    "depthOrder": 4,
    "depthPos": "QB",
    "espnId": null,
-   "injury": "Out",
+   "injury": null,
    "name": "Cole Payton",
    "pos": "QB",
    "status": "Active"
@@ -354,27 +363,36 @@
   {
    "depthOrder": 1,
    "depthPos": "RB",
-   "espnId": 3929630,
-   "injury": "Out",
-   "name": "Saquon Barkley",
+   "espnId": null,
+   "injury": null,
+   "name": "Tank Bigsby",
    "pos": "RB",
    "status": "Active"
   },
   {
    "depthOrder": 2,
    "depthPos": "RB",
-   "espnId": null,
-   "injury": "Questionable",
-   "name": "Will Shipley",
+   "espnId": 4239934,
+   "injury": null,
+   "name": "A.J. Dillon",
    "pos": "RB",
    "status": "Active"
   },
   {
    "depthOrder": 3,
    "depthPos": "RB",
+   "espnId": 3929630,
+   "injury": "IR",
+   "name": "Saquon Barkley",
+   "pos": "RB",
+   "status": "Inactive"
+  },
+  {
+   "depthOrder": 5,
+   "depthPos": "RB",
    "espnId": null,
-   "injury": null,
-   "name": "Tank Bigsby",
+   "injury": "Out",
+   "name": "Will Shipley",
    "pos": "RB",
    "status": "Active"
   },
@@ -391,7 +409,7 @@
    "depthOrder": 2,
    "depthPos": "RCB",
    "espnId": 2971027,
-   "injury": null,
+   "injury": "Out",
    "name": "Jonathan Jones",
    "pos": "DB",
    "status": "Active"
@@ -442,15 +460,6 @@
    "status": "Active"
   },
   {
-   "depthOrder": 3,
-   "depthPos": "ROLB",
-   "espnId": null,
-   "injury": null,
-   "name": "Keyshawn James-Newby",
-   "pos": "DE",
-   "status": "Active"
-  },
-  {
    "depthOrder": 5,
    "depthPos": "RWR",
    "espnId": null,
@@ -458,15 +467,6 @@
    "name": "Dontayvion Wicks",
    "pos": "WR",
    "status": "Inactive"
-  },
-  {
-   "depthOrder": 6,
-   "depthPos": "RWR",
-   "espnId": null,
-   "injury": null,
-   "name": "Erik Ezukanma",
-   "pos": "WR",
-   "status": "Active"
   },
   {
    "depthOrder": 8,
@@ -516,6 +516,15 @@
   {
    "depthOrder": 1,
    "depthPos": "TE",
+   "espnId": 3121023,
+   "injury": null,
+   "name": "Dallas Goedert",
+   "pos": "TE",
+   "status": "Active"
+  },
+  {
+   "depthOrder": 2,
+   "depthPos": "TE",
    "espnId": null,
    "injury": null,
    "name": "Eli Stowers",
@@ -523,7 +532,7 @@
    "status": "Active"
   },
   {
-   "depthOrder": 2,
+   "depthOrder": 3,
    "depthPos": "TE",
    "espnId": 15835,
    "injury": null,
@@ -532,7 +541,7 @@
    "status": "Active"
   },
   {
-   "depthOrder": 3,
+   "depthOrder": 4,
    "depthPos": "TE",
    "espnId": 3052096,
    "injury": null,
@@ -541,20 +550,11 @@
    "status": "Active"
   },
   {
-   "depthOrder": 4,
-   "depthPos": "TE",
-   "espnId": null,
-   "injury": null,
-   "name": "Grant Calcaterra",
-   "pos": "TE",
-   "status": "Active"
-  },
-  {
    "depthOrder": 5,
    "depthPos": "TE",
-   "espnId": 3121023,
+   "espnId": null,
    "injury": "Out",
-   "name": "Dallas Goedert",
+   "name": "Grant Calcaterra",
    "pos": "TE",
    "status": "Active"
   },
@@ -575,15 +575,6 @@
    "name": null,
    "pos": "DEF",
    "status": null
-  },
-  {
-   "depthOrder": null,
-   "depthPos": null,
-   "espnId": 4239934,
-   "injury": null,
-   "name": "A.J. Dillon",
-   "pos": "RB",
-   "status": "Active"
   },
   {
    "depthOrder": null,
@@ -647,6 +638,15 @@
    "name": "Duplicate Player",
    "pos": "CB",
    "status": "Inactive"
+  },
+  {
+   "depthOrder": null,
+   "depthPos": null,
+   "espnId": null,
+   "injury": null,
+   "name": "Erik Ezukanma",
+   "pos": "WR",
+   "status": "Active"
   },
   {
    "depthOrder": null,
@@ -743,10 +743,10 @@
    "depthPos": null,
    "espnId": null,
    "injury": null,
-   "name": "Zion Wilson",
+   "name": "Uar Bernard",
    "pos": "DT",
    "status": "Active"
   }
  ],
- "updated": "2026-12-20T07:01:05-05:00"
+ "updated": "2026-12-27T13:22:24-05:00"
 }

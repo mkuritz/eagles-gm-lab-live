@@ -295,29 +295,29 @@
    "week": 15
   },
   {
-   "completed": false,
+   "completed": true,
    "date": "2026-12-25T01:15Z",
    "name": "HOU @ PHI",
-   "status": "Scheduled",
+   "status": "Final",
    "teams": [
     {
      "abbr": "PHI",
      "homeAway": "home",
-     "score": null,
-     "winner": null
+     "score": "13",
+     "winner": false
     },
     {
      "abbr": "HOU",
      "homeAway": "away",
-     "score": null,
-     "winner": null
+     "score": "17",
+     "winner": true
     }
    ],
    "week": 16
   },
   {
    "completed": false,
-   "date": "2027-01-04T01:20Z",
+   "date": "2027-01-03T21:25Z",
    "name": "PHI @ SF",
    "status": "Scheduled",
    "teams": [
@@ -358,5 +358,5 @@
    "week": 18
   }
  ],
- "updated": "2026-12-19T22:01:11-05:00"
+ "updated": "2026-12-27T13:22:20-05:00"
 }

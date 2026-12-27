@@ -1,19 +1,6 @@
 {
  "data": [
   {
-   "age": 29,
-   "espnId": "3929630",
-   "exp": 9,
-   "group": "offense",
-   "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3929630.png",
-   "injury": "Questionable",
-   "injuryDate": "2026-12-20T00:59Z",
-   "jersey": "26",
-   "name": "Saquon Barkley",
-   "pos": "RB",
-   "status": "Active"
-  },
-  {
    "age": 22,
    "espnId": "5219831",
    "exp": 0,
@@ -45,8 +32,8 @@
    "exp": 5,
    "group": "offense",
    "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4241374.png",
-   "injury": null,
-   "injuryDate": null,
+   "injury": "Out",
+   "injuryDate": "2026-12-24T23:48Z",
    "jersey": "81",
    "name": "Grant Calcaterra",
    "pos": "TE",
@@ -59,7 +46,7 @@
    "group": "offense",
    "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4715355.png",
    "injury": "Out",
-   "injuryDate": "2026-12-19T20:32Z",
+   "injuryDate": "2026-12-24T23:48Z",
    "jersey": "80",
    "name": "Darius Cooper",
    "pos": "WR",
@@ -72,7 +59,7 @@
    "group": "offense",
    "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4696203.png",
    "injury": "Out",
-   "injuryDate": "2026-12-19T20:32Z",
+   "injuryDate": "2026-12-24T23:48Z",
    "jersey": "74",
    "name": "Ajani Cornelius",
    "pos": "OT",
@@ -149,11 +136,24 @@
    "exp": 9,
    "group": "offense",
    "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3121023.png",
-   "injury": "Out",
-   "injuryDate": "2026-12-19T20:32Z",
+   "injury": null,
+   "injuryDate": null,
    "jersey": "88",
    "name": "Dallas Goedert",
    "pos": "TE",
+   "status": "Active"
+  },
+  {
+   "age": 36,
+   "espnId": "15797",
+   "exp": 14,
+   "group": "offense",
+   "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/15797.png",
+   "injury": "Out",
+   "injuryDate": "2026-10-26T22:53Z",
+   "jersey": "65",
+   "name": "Lane Johnson",
+   "pos": "OT",
    "status": "Active"
   },
   {
@@ -223,19 +223,6 @@
   },
   {
    "age": 26,
-   "espnId": "4360698",
-   "exp": 3,
-   "group": "offense",
-   "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4360698.png",
-   "injury": "Questionable",
-   "injuryDate": "2026-12-20T01:32Z",
-   "jersey": "14",
-   "name": "Joe Milton III",
-   "pos": "QB",
-   "status": "Active"
-  },
-  {
-   "age": 26,
    "espnId": "4372414",
    "exp": 6,
    "group": "offense",
@@ -292,8 +279,8 @@
    "exp": 0,
    "group": "offense",
    "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4879250.png",
-   "injury": "Out",
-   "injuryDate": "2026-12-19T20:35Z",
+   "injury": null,
+   "injuryDate": null,
    "jersey": "18",
    "name": "Cole Payton",
    "pos": "QB",
@@ -305,8 +292,8 @@
    "exp": 3,
    "group": "offense",
    "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4431545.png",
-   "injury": "Questionable",
-   "injuryDate": "2026-12-20T00:48Z",
+   "injury": "Out",
+   "injuryDate": "2026-12-24T23:48Z",
    "jersey": "28",
    "name": "Will Shipley",
    "pos": "RB",
@@ -323,6 +310,19 @@
    "jersey": "6",
    "name": "DeVonta Smith",
    "pos": "WR",
+   "status": "Active"
+  },
+  {
+   "age": 24,
+   "espnId": "4714365",
+   "exp": 2,
+   "group": "offense",
+   "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4714365.png",
+   "injury": null,
+   "injuryDate": null,
+   "jersey": "34",
+   "name": "Carson Steele",
+   "pos": "RB",
    "status": "Active"
   },
   {
@@ -487,8 +487,8 @@
    "exp": 11,
    "group": "defense",
    "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/2971027.png",
-   "injury": null,
-   "injuryDate": null,
+   "injury": "Out",
+   "injuryDate": "2026-12-24T23:51Z",
    "jersey": "31",
    "name": "Jonathan Jones",
    "pos": "CB",
@@ -591,8 +591,8 @@
    "exp": 4,
    "group": "defense",
    "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4428992.png",
-   "injury": "Out",
-   "injuryDate": "2026-12-19T20:32Z",
+   "injury": null,
+   "injuryDate": null,
    "jersey": "7",
    "name": "Kelee Ringo",
    "pos": "CB",
@@ -617,24 +617,37 @@
    "exp": 4,
    "group": "defense",
    "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4426331.png",
-   "injury": "Questionable",
-   "injuryDate": "2026-12-19T22:47Z",
+   "injury": null,
+   "injuryDate": null,
    "jersey": "3",
    "name": "Nolan Smith Jr.",
    "pos": "LB",
    "status": "Active"
   },
   {
-   "age": 23,
+   "age": 24,
    "espnId": "4432777",
    "exp": 3,
    "group": "defense",
    "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4432777.png",
-   "injury": null,
-   "injuryDate": null,
+   "injury": "Questionable",
+   "injuryDate": "2026-12-25T02:09Z",
    "jersey": "54",
    "name": "Jeremiah Trotter Jr.",
    "pos": "LB",
+   "status": "Active"
+  },
+  {
+   "age": 23,
+   "espnId": "4872850",
+   "exp": 0,
+   "group": "defense",
+   "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4872850.png",
+   "injury": null,
+   "injuryDate": null,
+   "jersey": "79",
+   "name": "Zion Wilson",
+   "pos": "DT",
    "status": "Active"
   },
   {
@@ -657,23 +670,10 @@
    "group": "defense",
    "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4245185.png",
    "injury": "Out",
-   "injuryDate": "2026-12-19T20:32Z",
+   "injuryDate": "2026-12-24T23:48Z",
    "jersey": "2",
    "name": "Riq Woolen",
    "pos": "CB",
-   "status": "Active"
-  },
-  {
-   "age": 26,
-   "espnId": "4567123",
-   "exp": 4,
-   "group": "defense",
-   "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4567123.png",
-   "injury": null,
-   "injuryDate": null,
-   "jersey": "94",
-   "name": "Byron Young",
-   "pos": "DT",
    "status": "Active"
   },
   {
@@ -714,6 +714,19 @@
    "name": "Rocco Underwood",
    "pos": "LS",
    "status": "Active"
+  },
+  {
+   "age": 29,
+   "espnId": "3929630",
+   "exp": 9,
+   "group": "injuredReserveOrOut",
+   "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3929630.png",
+   "injury": "Injured Reserve",
+   "injuryDate": "2026-12-23T21:08Z",
+   "jersey": "26",
+   "name": "Saquon Barkley",
+   "pos": "RB",
+   "status": "Day-To-Day"
   },
   {
    "age": 29,
@@ -781,6 +794,19 @@
    "status": "Day-To-Day"
   },
   {
+   "age": 26,
+   "espnId": "4360698",
+   "exp": 3,
+   "group": "injuredReserveOrOut",
+   "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4360698.png",
+   "injury": "Injured Reserve",
+   "injuryDate": "2026-12-23T21:47Z",
+   "jersey": "14",
+   "name": "Joe Milton III",
+   "pos": "QB",
+   "status": "Day-To-Day"
+  },
+  {
    "age": 27,
    "espnId": "4250510",
    "exp": 1,
@@ -820,6 +846,19 @@
    "status": "Day-To-Day"
   },
   {
+   "age": 26,
+   "espnId": "4567123",
+   "exp": 4,
+   "group": "injuredReserveOrOut",
+   "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4567123.png",
+   "injury": "Injured Reserve",
+   "injuryDate": "2026-12-23T22:39Z",
+   "jersey": "94",
+   "name": "Byron Young",
+   "pos": "DT",
+   "status": "Day-To-Day"
+  },
+  {
    "age": 24,
    "espnId": "4883090",
    "exp": 3,
@@ -838,8 +877,8 @@
    "exp": 0,
    "group": "practiceSquad",
    "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/5344966.png",
-   "injury": "Out",
-   "injuryDate": "2026-10-10T02:19Z",
+   "injury": null,
+   "injuryDate": null,
    "jersey": "93",
    "name": "Uar Bernard",
    "pos": "DT",
@@ -950,7 +989,7 @@
    "status": "Practice Squad"
   },
   {
-   "age": 24,
+   "age": 25,
    "espnId": "4613050",
    "exp": 1,
    "group": "practiceSquad",
@@ -960,19 +999,6 @@
    "jersey": "84",
    "name": "Quentin Skinner",
    "pos": "WR",
-   "status": "Practice Squad"
-  },
-  {
-   "age": 24,
-   "espnId": "4714365",
-   "exp": 2,
-   "group": "practiceSquad",
-   "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4714365.png",
-   "injury": null,
-   "injuryDate": null,
-   "jersey": "34",
-   "name": "Carson Steele",
-   "pos": "RB",
    "status": "Practice Squad"
   },
   {
@@ -1000,20 +1026,7 @@
    "name": "Joshua Weru",
    "pos": "LB",
    "status": "Practice Squad"
-  },
-  {
-   "age": 23,
-   "espnId": "4872850",
-   "exp": 0,
-   "group": "practiceSquad",
-   "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4872850.png",
-   "injury": null,
-   "injuryDate": null,
-   "jersey": "79",
-   "name": "Zion Wilson",
-   "pos": "DT",
-   "status": "Practice Squad"
   }
  ],
- "updated": "2026-12-20T12:46:35-05:00"
+ "updated": "2026-12-27T13:22:19-05:00"
 }
