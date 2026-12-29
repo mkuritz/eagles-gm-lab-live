@@ -211,7 +211,7 @@
    "name": "Carolina Panthers",
    "pa": 380,
    "pf": 422,
-   "seed": "4",
+   "seed": "3",
    "streak": "W3",
    "t": 0,
    "w": 9
@@ -233,12 +233,12 @@
    "conf": "NFC",
    "l": 3,
    "name": "Detroit Lions",
-   "pa": 319,
-   "pf": 401,
+   "pa": 329,
+   "pf": 418,
    "seed": "5",
-   "streak": "W3",
+   "streak": "W4",
    "t": 0,
-   "w": 11
+   "w": 12
   },
   {
    "abbr": "TB",
@@ -339,12 +339,12 @@
   {
    "abbr": "NYG",
    "conf": "NFC",
-   "l": 5,
+   "l": 6,
    "name": "New York Giants",
-   "pa": 328,
-   "pf": 314,
-   "seed": "3",
-   "streak": "W1",
+   "pa": 345,
+   "pf": 324,
+   "seed": "4",
+   "streak": "L1",
    "t": 1,
    "w": 8
   },
@@ -385,5 +385,5 @@
    "w": 7
   }
  ],
- "updated": "2026-12-28T07:00:50-05:00"
+ "updated": "2026-12-29T07:00:54-05:00"
 }

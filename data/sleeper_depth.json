@@ -48,6 +48,15 @@
   {
    "depthOrder": null,
    "depthPos": "LB",
+   "espnId": null,
+   "injury": "Questionable",
+   "name": "Jeremiah Trotter Jr.",
+   "pos": "LB",
+   "status": "Active"
+  },
+  {
+   "depthOrder": null,
+   "depthPos": "LB",
    "espnId": 3916409,
    "injury": "IR",
    "name": "Jonathan Greenard",
@@ -112,17 +121,8 @@
    "depthOrder": 2,
    "depthPos": "LILB",
    "espnId": null,
-   "injury": "Questionable",
-   "name": "Jeremiah Trotter Jr.",
-   "pos": "LB",
-   "status": "Active"
-  },
-  {
-   "depthOrder": 3,
-   "depthPos": "LILB",
-   "espnId": null,
    "injury": null,
-   "name": "Chance Campbell",
+   "name": "Smael Mondon Jr.",
    "pos": "LB",
    "status": "Active"
   },
@@ -181,7 +181,7 @@
    "status": "Active"
   },
   {
-   "depthOrder": 3,
+   "depthOrder": 4,
    "depthPos": "LWR",
    "espnId": null,
    "injury": null,
@@ -372,6 +372,15 @@
   {
    "depthOrder": 2,
    "depthPos": "RB",
+   "espnId": null,
+   "injury": "Out",
+   "name": "Will Shipley",
+   "pos": "RB",
+   "status": "Active"
+  },
+  {
+   "depthOrder": 3,
+   "depthPos": "RB",
    "espnId": 4239934,
    "injury": null,
    "name": "A.J. Dillon",
@@ -379,22 +388,13 @@
    "status": "Active"
   },
   {
-   "depthOrder": 3,
+   "depthOrder": 4,
    "depthPos": "RB",
    "espnId": 3929630,
    "injury": "IR",
    "name": "Saquon Barkley",
    "pos": "RB",
    "status": "Inactive"
-  },
-  {
-   "depthOrder": 5,
-   "depthPos": "RB",
-   "espnId": null,
-   "injury": "Out",
-   "name": "Will Shipley",
-   "pos": "RB",
-   "status": "Active"
   },
   {
    "depthOrder": 1,
@@ -437,7 +437,7 @@
    "depthPos": "RILB",
    "espnId": null,
    "injury": null,
-   "name": "Smael Mondon Jr.",
+   "name": "Chance Campbell",
    "pos": "LB",
    "status": "Active"
   },
@@ -460,22 +460,22 @@
    "status": "Active"
   },
   {
-   "depthOrder": 5,
-   "depthPos": "RWR",
-   "espnId": null,
-   "injury": "IR",
-   "name": "Dontayvion Wicks",
-   "pos": "WR",
-   "status": "Inactive"
-  },
-  {
-   "depthOrder": 8,
+   "depthOrder": 3,
    "depthPos": "RWR",
    "espnId": null,
    "injury": "Out",
    "name": "Darius Cooper",
    "pos": "WR",
    "status": "Active"
+  },
+  {
+   "depthOrder": 6,
+   "depthPos": "RWR",
+   "espnId": null,
+   "injury": "IR",
+   "name": "Dontayvion Wicks",
+   "pos": "WR",
+   "status": "Inactive"
   },
   {
    "depthOrder": 1,
@@ -505,7 +505,7 @@
    "status": "Active"
   },
   {
-   "depthOrder": 4,
+   "depthOrder": 5,
    "depthPos": "SWR",
    "espnId": null,
    "injury": null,
@@ -543,15 +543,6 @@
   {
    "depthOrder": 4,
    "depthPos": "TE",
-   "espnId": 3052096,
-   "injury": null,
-   "name": "Johnny Mundt",
-   "pos": "TE",
-   "status": "Active"
-  },
-  {
-   "depthOrder": 5,
-   "depthPos": "TE",
    "espnId": null,
    "injury": "Out",
    "name": "Grant Calcaterra",
@@ -559,7 +550,16 @@
    "status": "Active"
   },
   {
-   "depthOrder": 7,
+   "depthOrder": 5,
+   "depthPos": "TE",
+   "espnId": 3052096,
+   "injury": null,
+   "name": "Johnny Mundt",
+   "pos": "TE",
+   "status": "Active"
+  },
+  {
+   "depthOrder": 8,
    "depthPos": null,
    "espnId": null,
    "injury": "IR",
@@ -748,5 +748,5 @@
    "status": "Active"
   }
  ],
- "updated": "2026-12-27T13:22:24-05:00"
+ "updated": "2026-12-29T07:01:00-05:00"
 }

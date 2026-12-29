@@ -3,16 +3,6 @@
   "live": true,
   "players": [
    {
-    "espnId": "4696203",
-    "gameStatus": "Out",
-    "gsisId": null,
-    "injury": null,
-    "name": "Ajani Cornelius",
-    "pos": "OT",
-    "practice": "",
-    "statusDate": "2026-12-24T23:48Z"
-   },
-   {
     "espnId": "4250510",
     "gameStatus": "IR",
     "gsisId": null,
@@ -40,7 +30,7 @@
     "name": "Darius Cooper",
     "pos": "WR",
     "practice": "Did Not Participate In Practice",
-    "statusDate": "2026-12-24T23:48Z"
+    "statusDate": "2026-12-28T18:40Z"
    },
    {
     "espnId": "4428850",
@@ -51,16 +41,6 @@
     "pos": "WR",
     "practice": "",
     "statusDate": "2026-11-21T21:09Z"
-   },
-   {
-    "espnId": "4241374",
-    "gameStatus": "Out",
-    "gsisId": null,
-    "injury": null,
-    "name": "Grant Calcaterra",
-    "pos": "TE",
-    "practice": "",
-    "statusDate": "2026-12-24T23:48Z"
    },
    {
     "espnId": "4040715",
@@ -84,13 +64,13 @@
    },
    {
     "espnId": "4432777",
-    "gameStatus": "Questionable",
+    "gameStatus": "Doubtful",
     "gsisId": "00-0039826",
     "injury": "Knee",
     "name": "Jeremiah Trotter Jr.",
     "pos": "LB",
     "practice": "Full Participation in Practice",
-    "statusDate": "2026-12-25T02:09Z"
+    "statusDate": "2026-12-28T19:12Z"
    },
    {
     "espnId": "4360698",
@@ -130,7 +110,7 @@
     "name": "Jonathan Jones",
     "pos": "CB",
     "practice": "Limited Participation in Practice",
-    "statusDate": "2026-12-24T23:51Z"
+    "statusDate": "2026-12-28T18:40Z"
    },
    {
     "espnId": "15797",
@@ -150,7 +130,7 @@
     "name": "Riq Woolen",
     "pos": "CB",
     "practice": "Limited Participation in Practice",
-    "statusDate": "2026-12-24T23:48Z"
+    "statusDate": "2026-12-28T18:40Z"
    },
    {
     "espnId": "3929630",
@@ -180,7 +160,7 @@
     "name": "Will Shipley",
     "pos": "RB",
     "practice": "Did Not Participate In Practice",
-    "statusDate": "2026-12-24T23:48Z"
+    "statusDate": "2026-12-28T18:40Z"
    },
    {
     "espnId": "3917657",
@@ -195,5 +175,5 @@
   ],
   "week": 16
  },
- "updated": "2026-12-27T13:22:20-05:00"
+ "updated": "2026-12-29T07:00:55-05:00"
 }
