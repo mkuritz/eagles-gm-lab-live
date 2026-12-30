@@ -24,13 +24,13 @@
    },
    {
     "espnId": "4715355",
-    "gameStatus": "Out",
+    "gameStatus": "Questionable",
     "gsisId": "00-0040024",
     "injury": "Knee",
     "name": "Darius Cooper",
     "pos": "WR",
     "practice": "Did Not Participate In Practice",
-    "statusDate": "2026-12-28T18:40Z"
+    "statusDate": "2026-12-29T12:07Z"
    },
    {
     "espnId": "4428850",
@@ -64,13 +64,13 @@
    },
    {
     "espnId": "4432777",
-    "gameStatus": "Doubtful",
+    "gameStatus": "IR",
     "gsisId": "00-0039826",
     "injury": "Knee",
     "name": "Jeremiah Trotter Jr.",
     "pos": "LB",
     "practice": "Full Participation in Practice",
-    "statusDate": "2026-12-28T19:12Z"
+    "statusDate": "2026-12-29T22:37Z"
    },
    {
     "espnId": "4360698",
@@ -104,13 +104,13 @@
    },
    {
     "espnId": "2971027",
-    "gameStatus": "Out",
+    "gameStatus": "Questionable",
     "gsisId": "00-0032580",
     "injury": "Ankle",
     "name": "Jonathan Jones",
     "pos": "CB",
     "practice": "Limited Participation in Practice",
-    "statusDate": "2026-12-28T18:40Z"
+    "statusDate": "2026-12-29T12:07Z"
    },
    {
     "espnId": "15797",
@@ -124,13 +124,13 @@
    },
    {
     "espnId": "4245185",
-    "gameStatus": "Out",
+    "gameStatus": "Questionable",
     "gsisId": "00-0037079",
     "injury": "Quadricep",
     "name": "Riq Woolen",
     "pos": "CB",
     "practice": "Limited Participation in Practice",
-    "statusDate": "2026-12-28T18:40Z"
+    "statusDate": "2026-12-29T12:07Z"
    },
    {
     "espnId": "3929630",
@@ -154,13 +154,13 @@
    },
    {
     "espnId": "4431545",
-    "gameStatus": "Out",
+    "gameStatus": "Questionable",
     "gsisId": "00-0039746",
     "injury": "Abdomen",
     "name": "Will Shipley",
     "pos": "RB",
     "practice": "Did Not Participate In Practice",
-    "statusDate": "2026-12-28T18:40Z"
+    "statusDate": "2026-12-29T12:07Z"
    },
    {
     "espnId": "3917657",
@@ -175,5 +175,5 @@
   ],
   "week": 16
  },
- "updated": "2026-12-29T07:00:55-05:00"
+ "updated": "2026-12-30T07:00:53-05:00"
 }
