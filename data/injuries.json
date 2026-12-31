@@ -15,11 +15,11 @@
    {
     "espnId": "4567123",
     "gameStatus": "IR",
-    "gsisId": "00-0038978",
-    "injury": "Pectoral",
+    "gsisId": null,
+    "injury": null,
     "name": "Byron Young",
     "pos": "DT",
-    "practice": "Did Not Participate In Practice",
+    "practice": "",
     "statusDate": "2026-12-23T22:39Z"
    },
    {
@@ -36,10 +36,10 @@
     "espnId": "4241478",
     "gameStatus": "Questionable",
     "gsisId": "00-0036912",
-    "injury": "Glute",
+    "injury": "Calf",
     "name": "DeVonta Smith",
     "pos": "WR",
-    "practice": "Full Participation in Practice",
+    "practice": "Did Not Participate In Practice",
     "statusDate": "2026-12-30T22:53Z"
    },
    {
@@ -56,11 +56,11 @@
     "espnId": "4685759",
     "gameStatus": "Questionable",
     "gsisId": "00-0038386",
-    "injury": "Neck",
+    "injury": "Hand",
     "name": "Jalen Carter",
     "pos": "DT",
     "practice": "Did Not Participate In Practice",
-    "statusDate": "2026-12-30T23:16Z"
+    "statusDate": "2026-12-31T00:21Z"
    },
    {
     "espnId": "4040715",
@@ -85,31 +85,31 @@
    {
     "espnId": "4432777",
     "gameStatus": "IR",
-    "gsisId": "00-0039826",
-    "injury": "Knee",
+    "gsisId": null,
+    "injury": null,
     "name": "Jeremiah Trotter Jr.",
     "pos": "LB",
-    "practice": "Full Participation in Practice",
+    "practice": "",
     "statusDate": "2026-12-29T22:37Z"
    },
    {
     "espnId": "4685287",
     "gameStatus": "Questionable",
     "gsisId": "00-0040708",
-    "injury": "Hip",
+    "injury": "Neck",
     "name": "Jihaad Campbell",
     "pos": "LB",
-    "practice": "Full Participation in Practice",
-    "statusDate": "2026-12-30T23:19Z"
+    "practice": "Limited Participation in Practice",
+    "statusDate": "2026-12-31T00:19Z"
    },
    {
     "espnId": "4360698",
     "gameStatus": "IR",
-    "gsisId": "00-0039398",
-    "injury": "Ankle",
+    "gsisId": null,
+    "injury": null,
     "name": "Joe Milton III",
     "pos": "QB",
-    "practice": "Did Not Participate In Practice",
+    "practice": "",
     "statusDate": "2026-12-23T21:47Z"
    },
    {
@@ -145,21 +145,21 @@
    {
     "espnId": "4334215",
     "gameStatus": "Questionable",
-    "gsisId": null,
-    "injury": null,
+    "gsisId": "00-0034429",
+    "injury": "Knee",
     "name": "Jordan Mailata",
     "pos": "OT",
-    "practice": "",
+    "practice": "Did Not Participate In Practice",
     "statusDate": "2026-12-30T23:17Z"
    },
    {
     "espnId": "4218312",
     "gameStatus": "Questionable",
-    "gsisId": null,
-    "injury": null,
+    "gsisId": "00-0033393",
+    "injury": "Foot",
     "name": "Kenny Moore II",
     "pos": "CB",
-    "practice": "",
+    "practice": "Limited Participation in Practice",
     "statusDate": "2026-12-30T23:20Z"
    },
    {
@@ -185,21 +185,21 @@
    {
     "espnId": "3139368",
     "gameStatus": "Questionable",
-    "gsisId": null,
-    "injury": null,
+    "gsisId": "00-0034993",
+    "injury": "Shoulder",
     "name": "Marcus Epps",
     "pos": "S",
-    "practice": "",
+    "practice": "Did Not Participate In Practice",
     "statusDate": "2026-12-30T23:16Z"
    },
    {
     "espnId": "4362116",
     "gameStatus": "Questionable",
-    "gsisId": null,
-    "injury": null,
+    "gsisId": "00-0038412",
+    "injury": "Groin",
     "name": "Moro Ojomo",
     "pos": "DT",
-    "practice": "",
+    "practice": "Did Not Participate In Practice",
     "statusDate": "2026-12-30T23:18Z"
    },
    {
@@ -215,11 +215,11 @@
    {
     "espnId": "4686273",
     "gameStatus": "Questionable",
-    "gsisId": null,
-    "injury": null,
+    "gsisId": "00-0039888",
+    "injury": "Shoulder",
     "name": "Quinyon Mitchell",
     "pos": "CB",
-    "practice": "",
+    "practice": "Did Not Participate In Practice",
     "statusDate": "2026-12-30T23:17Z"
    },
    {
@@ -235,11 +235,11 @@
    {
     "espnId": "3929630",
     "gameStatus": "IR",
-    "gsisId": "00-0034844",
-    "injury": "Neck",
+    "gsisId": null,
+    "injury": null,
     "name": "Saquon Barkley",
     "pos": "RB",
-    "practice": "Did Not Participate In Practice",
+    "practice": "",
     "statusDate": "2026-12-23T21:08Z"
    },
    {
@@ -255,11 +255,11 @@
    {
     "espnId": "4362805",
     "gameStatus": "Questionable",
-    "gsisId": null,
-    "injury": null,
+    "gsisId": "00-0039001",
+    "injury": "Neck",
     "name": "Tyler Steen",
     "pos": "G",
-    "practice": "",
+    "practice": "Limited Participation in Practice",
     "statusDate": "2026-12-30T23:20Z"
    },
    {
@@ -283,7 +283,7 @@
     "statusDate": "2026-11-22T00:14Z"
    }
   ],
-  "week": 16
+  "week": 17
  },
- "updated": "2026-12-30T19:05:46-05:00"
+ "updated": "2026-12-31T07:00:53-05:00"
 }

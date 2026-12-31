@@ -64,19 +64,10 @@
    "status": "Inactive"
   },
   {
-   "depthOrder": null,
-   "depthPos": "LB",
-   "espnId": null,
-   "injury": null,
-   "name": "Junior Colson",
-   "pos": "LB",
-   "status": "Active"
-  },
-  {
    "depthOrder": 1,
    "depthPos": "LCB",
    "espnId": null,
-   "injury": null,
+   "injury": "Questionable",
    "name": "Quinyon Mitchell",
    "pos": "CB",
    "status": "Active"
@@ -85,7 +76,7 @@
    "depthOrder": 2,
    "depthPos": "LCB",
    "espnId": 4218312,
-   "injury": null,
+   "injury": "Questionable",
    "name": "Kenny Moore II",
    "pos": "CB",
    "status": "Active"
@@ -103,7 +94,7 @@
    "depthOrder": 1,
    "depthPos": "LDE",
    "espnId": null,
-   "injury": null,
+   "injury": "Questionable",
    "name": "Moro Ojomo",
    "pos": "DE",
    "status": "Active"
@@ -136,10 +127,19 @@
    "status": "Active"
   },
   {
+   "depthOrder": 3,
+   "depthPos": "LILB",
+   "espnId": null,
+   "injury": null,
+   "name": "Junior Colson",
+   "pos": "LB",
+   "status": "Active"
+  },
+  {
    "depthOrder": 1,
    "depthPos": "LOLB",
    "espnId": null,
-   "injury": null,
+   "injury": "Questionable",
    "name": "Nolan Smith Jr.",
    "pos": "LB",
    "status": "Active"
@@ -184,7 +184,7 @@
    "depthOrder": 1,
    "depthPos": "LWR",
    "espnId": null,
-   "injury": null,
+   "injury": "Questionable",
    "name": "DeVonta Smith",
    "pos": "WR",
    "status": "Active"
@@ -274,7 +274,7 @@
    "depthOrder": null,
    "depthPos": "OL",
    "espnId": 4334215,
-   "injury": null,
+   "injury": "Questionable",
    "name": "Jordan Mailata",
    "pos": "T",
    "status": "Active"
@@ -283,7 +283,7 @@
    "depthOrder": null,
    "depthPos": "OL",
    "espnId": null,
-   "injury": null,
+   "injury": "Questionable",
    "name": "Landon Dickerson",
    "pos": "OL",
    "status": "Active"
@@ -310,7 +310,7 @@
    "depthOrder": null,
    "depthPos": "OL",
    "espnId": null,
-   "injury": null,
+   "injury": "Questionable",
    "name": "Tyler Steen",
    "pos": "OL",
    "status": "Active"
@@ -381,18 +381,18 @@
   {
    "depthOrder": 2,
    "depthPos": "RB",
-   "espnId": null,
-   "injury": "Questionable",
-   "name": "Will Shipley",
+   "espnId": 4239934,
+   "injury": null,
+   "name": "A.J. Dillon",
    "pos": "RB",
    "status": "Active"
   },
   {
    "depthOrder": 3,
    "depthPos": "RB",
-   "espnId": 4239934,
-   "injury": null,
-   "name": "A.J. Dillon",
+   "espnId": null,
+   "injury": "Questionable",
+   "name": "Will Shipley",
    "pos": "RB",
    "status": "Active"
   },
@@ -427,7 +427,7 @@
    "depthOrder": 1,
    "depthPos": "RDE",
    "espnId": null,
-   "injury": null,
+   "injury": "Questionable",
    "name": "Jalen Carter",
    "pos": "DL",
    "status": "Active"
@@ -436,7 +436,7 @@
    "depthOrder": 1,
    "depthPos": "RILB",
    "espnId": null,
-   "injury": null,
+   "injury": "Questionable",
    "name": "Jihaad Campbell",
    "pos": "LB",
    "status": "Active"
@@ -490,7 +490,7 @@
    "depthOrder": 1,
    "depthPos": "SS",
    "espnId": 3139368,
-   "injury": null,
+   "injury": "Questionable",
    "name": "Marcus Epps",
    "pos": "DB",
    "status": "Active"
@@ -775,5 +775,5 @@
    "status": "Active"
   }
  ],
- "updated": "2026-12-30T07:00:58-05:00"
+ "updated": "2026-12-31T07:00:57-05:00"
 }
