@@ -30,7 +30,17 @@
     "name": "Darius Cooper",
     "pos": "WR",
     "practice": "Did Not Participate In Practice",
-    "statusDate": "2026-12-30T20:33Z"
+    "statusDate": "2026-12-30T23:50Z"
+   },
+   {
+    "espnId": "4241478",
+    "gameStatus": "Questionable",
+    "gsisId": "00-0036912",
+    "injury": "Glute",
+    "name": "DeVonta Smith",
+    "pos": "WR",
+    "practice": "Full Participation in Practice",
+    "statusDate": "2026-12-30T22:53Z"
    },
    {
     "espnId": "4428850",
@@ -41,6 +51,16 @@
     "pos": "WR",
     "practice": "",
     "statusDate": "2026-11-21T21:09Z"
+   },
+   {
+    "espnId": "4685759",
+    "gameStatus": "Questionable",
+    "gsisId": "00-0038386",
+    "injury": "Neck",
+    "name": "Jalen Carter",
+    "pos": "DT",
+    "practice": "Did Not Participate In Practice",
+    "statusDate": "2026-12-30T23:16Z"
    },
    {
     "espnId": "4040715",
@@ -71,6 +91,16 @@
     "pos": "LB",
     "practice": "Full Participation in Practice",
     "statusDate": "2026-12-29T22:37Z"
+   },
+   {
+    "espnId": "4685287",
+    "gameStatus": "Questionable",
+    "gsisId": "00-0040708",
+    "injury": "Hip",
+    "name": "Jihaad Campbell",
+    "pos": "LB",
+    "practice": "Full Participation in Practice",
+    "statusDate": "2026-12-30T23:19Z"
    },
    {
     "espnId": "4360698",
@@ -113,6 +143,36 @@
     "statusDate": "2026-12-29T12:07Z"
    },
    {
+    "espnId": "4334215",
+    "gameStatus": "Questionable",
+    "gsisId": null,
+    "injury": null,
+    "name": "Jordan Mailata",
+    "pos": "OT",
+    "practice": "",
+    "statusDate": "2026-12-30T23:17Z"
+   },
+   {
+    "espnId": "4218312",
+    "gameStatus": "Questionable",
+    "gsisId": null,
+    "injury": null,
+    "name": "Kenny Moore II",
+    "pos": "CB",
+    "practice": "",
+    "statusDate": "2026-12-30T23:20Z"
+   },
+   {
+    "espnId": "4035624",
+    "gameStatus": "Questionable",
+    "gsisId": "00-0037002",
+    "injury": "Ankle",
+    "name": "Landon Dickerson",
+    "pos": "G",
+    "practice": "Limited Participation in Practice",
+    "statusDate": "2026-12-30T23:19Z"
+   },
+   {
     "espnId": "15797",
     "gameStatus": "Out",
     "gsisId": null,
@@ -121,6 +181,46 @@
     "pos": "OT",
     "practice": "",
     "statusDate": "2026-10-26T22:53Z"
+   },
+   {
+    "espnId": "3139368",
+    "gameStatus": "Questionable",
+    "gsisId": null,
+    "injury": null,
+    "name": "Marcus Epps",
+    "pos": "S",
+    "practice": "",
+    "statusDate": "2026-12-30T23:16Z"
+   },
+   {
+    "espnId": "4362116",
+    "gameStatus": "Questionable",
+    "gsisId": null,
+    "injury": null,
+    "name": "Moro Ojomo",
+    "pos": "DT",
+    "practice": "",
+    "statusDate": "2026-12-30T23:18Z"
+   },
+   {
+    "espnId": "4426331",
+    "gameStatus": "Questionable",
+    "gsisId": "00-0039013",
+    "injury": "Elbow",
+    "name": "Nolan Smith Jr.",
+    "pos": "LB",
+    "practice": "Limited Participation in Practice",
+    "statusDate": "2026-12-30T23:20Z"
+   },
+   {
+    "espnId": "4686273",
+    "gameStatus": "Questionable",
+    "gsisId": null,
+    "injury": null,
+    "name": "Quinyon Mitchell",
+    "pos": "CB",
+    "practice": "",
+    "statusDate": "2026-12-30T23:17Z"
    },
    {
     "espnId": "4245185",
@@ -153,6 +253,16 @@
     "statusDate": "2026-05-06T04:03Z"
    },
    {
+    "espnId": "4362805",
+    "gameStatus": "Questionable",
+    "gsisId": null,
+    "injury": null,
+    "name": "Tyler Steen",
+    "pos": "G",
+    "practice": "",
+    "statusDate": "2026-12-30T23:20Z"
+   },
+   {
     "espnId": "4431545",
     "gameStatus": "Questionable",
     "gsisId": "00-0039746",
@@ -160,7 +270,7 @@
     "name": "Will Shipley",
     "pos": "RB",
     "practice": "Did Not Participate In Practice",
-    "statusDate": "2026-12-30T20:31Z"
+    "statusDate": "2026-12-30T23:43Z"
    },
    {
     "espnId": "3917657",
@@ -175,5 +285,5 @@
   ],
   "week": 16
  },
- "updated": "2026-12-30T17:05:49-05:00"
+ "updated": "2026-12-30T19:05:46-05:00"
 }
