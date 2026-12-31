@@ -40,7 +40,7 @@
     "name": "DeVonta Smith",
     "pos": "WR",
     "practice": "Did Not Participate In Practice",
-    "statusDate": "2026-12-30T22:53Z"
+    "statusDate": "2026-12-31T19:41Z"
    },
    {
     "espnId": "4428850",
@@ -184,13 +184,13 @@
    },
    {
     "espnId": "3139368",
-    "gameStatus": "Questionable",
+    "gameStatus": "IR",
     "gsisId": "00-0034993",
     "injury": "Shoulder",
     "name": "Marcus Epps",
     "pos": "S",
     "practice": "Did Not Participate In Practice",
-    "statusDate": "2026-12-30T23:16Z"
+    "statusDate": "2026-12-31T19:55Z"
    },
    {
     "espnId": "4362116",
@@ -285,5 +285,5 @@
   ],
   "week": 17
  },
- "updated": "2026-12-31T07:00:53-05:00"
+ "updated": "2026-12-31T15:05:46-05:00"
 }
