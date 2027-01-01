@@ -29,8 +29,8 @@
     "injury": "Knee",
     "name": "Darius Cooper",
     "pos": "WR",
-    "practice": "Did Not Participate In Practice",
-    "statusDate": "2026-12-30T23:50Z"
+    "practice": "Limited Participation in Practice",
+    "statusDate": "2027-01-01T00:36Z"
    },
    {
     "espnId": "4241478",
@@ -59,8 +59,8 @@
     "injury": "Hand",
     "name": "Jalen Carter",
     "pos": "DT",
-    "practice": "Did Not Participate In Practice",
-    "statusDate": "2026-12-31T00:21Z"
+    "practice": "Limited Participation in Practice",
+    "statusDate": "2027-01-01T03:59Z"
    },
    {
     "espnId": "4040715",
@@ -189,7 +189,7 @@
     "injury": "Groin",
     "name": "Moro Ojomo",
     "pos": "DT",
-    "practice": "Did Not Participate In Practice",
+    "practice": "Limited Participation in Practice",
     "statusDate": "2026-12-30T23:18Z"
    },
    {
@@ -200,7 +200,7 @@
     "name": "Nolan Smith Jr.",
     "pos": "LB",
     "practice": "Limited Participation in Practice",
-    "statusDate": "2026-12-30T23:20Z"
+    "statusDate": "2027-01-01T04:03Z"
    },
    {
     "espnId": "4686273",
@@ -240,7 +240,7 @@
     "name": "Will Shipley",
     "pos": "RB",
     "practice": "Did Not Participate In Practice",
-    "statusDate": "2026-12-30T23:43Z"
+    "statusDate": "2027-01-01T00:32Z"
    },
    {
     "espnId": "3917657",
@@ -255,5 +255,5 @@
   ],
   "week": 17
  },
- "updated": "2026-12-31T19:06:02-05:00"
+ "updated": "2027-01-01T07:01:08-05:00"
 }

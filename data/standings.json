@@ -25,6 +25,18 @@
    "w": 11
   },
   {
+   "abbr": "CIN",
+   "conf": "AFC",
+   "l": 5,
+   "name": "Cincinnati Bengals",
+   "pa": 369,
+   "pf": 455,
+   "seed": "4",
+   "streak": "W2",
+   "t": 0,
+   "w": 11
+  },
+  {
    "abbr": "DEN",
    "conf": "AFC",
    "l": 4,
@@ -75,12 +87,12 @@
   {
    "abbr": "BAL",
    "conf": "AFC",
-   "l": 9,
+   "l": 10,
    "name": "Baltimore Ravens",
-   "pa": 386,
-   "pf": 333,
+   "pa": 423,
+   "pf": 363,
    "seed": "12",
-   "streak": "W1",
+   "streak": "L1",
    "t": 1,
    "w": 5
   },
@@ -131,18 +143,6 @@
    "streak": "L9",
    "t": 0,
    "w": 1
-  },
-  {
-   "abbr": "CIN",
-   "conf": "AFC",
-   "l": 5,
-   "name": "Cincinnati Bengals",
-   "pa": 339,
-   "pf": 418,
-   "seed": "4",
-   "streak": "W1",
-   "t": 0,
-   "w": 10
   },
   {
    "abbr": "KC",
@@ -385,5 +385,5 @@
    "w": 7
   }
  ],
- "updated": "2026-12-29T07:00:54-05:00"
+ "updated": "2027-01-01T07:01:08-05:00"
 }

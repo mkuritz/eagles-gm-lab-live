@@ -46,7 +46,7 @@
    "group": "offense",
    "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4715355.png",
    "injury": "Questionable",
-   "injuryDate": "2026-12-30T23:50Z",
+   "injuryDate": "2027-01-01T00:36Z",
    "jersey": "80",
    "name": "Darius Cooper",
    "pos": "WR",
@@ -141,6 +141,19 @@
    "jersey": "88",
    "name": "Dallas Goedert",
    "pos": "TE",
+   "status": "Active"
+  },
+  {
+   "age": 23,
+   "espnId": "4685381",
+   "exp": null,
+   "group": "offense",
+   "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4685381.png",
+   "injury": null,
+   "injuryDate": null,
+   "jersey": null,
+   "name": "Emmanuel Henderson Jr.",
+   "pos": "WR",
    "status": "Active"
   },
   {
@@ -293,7 +306,7 @@
    "group": "offense",
    "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4431545.png",
    "injury": "Questionable",
-   "injuryDate": "2026-12-30T23:43Z",
+   "injuryDate": "2027-01-01T00:32Z",
    "jersey": "28",
    "name": "Will Shipley",
    "pos": "RB",
@@ -306,7 +319,7 @@
    "group": "offense",
    "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4241478.png",
    "injury": "Questionable",
-   "injuryDate": "2026-12-30T22:53Z",
+   "injuryDate": "2026-12-31T19:41Z",
    "jersey": "6",
    "name": "DeVonta Smith",
    "pos": "WR",
@@ -331,8 +344,8 @@
    "exp": 4,
    "group": "offense",
    "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4362805.png",
-   "injury": "Questionable",
-   "injuryDate": "2026-12-30T23:20Z",
+   "injury": null,
+   "injuryDate": null,
    "jersey": "56",
    "name": "Tyler Steen",
    "pos": "G",
@@ -370,8 +383,8 @@
    "exp": 2,
    "group": "defense",
    "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4685287.png",
-   "injury": "Questionable",
-   "injuryDate": "2026-12-31T00:19Z",
+   "injury": null,
+   "injuryDate": null,
    "jersey": "11",
    "name": "Jihaad Campbell",
    "pos": "LB",
@@ -384,7 +397,7 @@
    "group": "defense",
    "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4685759.png",
    "injury": "Questionable",
-   "injuryDate": "2026-12-31T00:21Z",
+   "injuryDate": "2027-01-01T03:59Z",
    "jersey": "98",
    "name": "Jalen Carter",
    "pos": "DT",
@@ -453,19 +466,6 @@
    "jersey": "57",
    "name": "A.J. Epenesa",
    "pos": "DE",
-   "status": "Active"
-  },
-  {
-   "age": 30,
-   "espnId": "3139368",
-   "exp": 8,
-   "group": "defense",
-   "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3139368.png",
-   "injury": "Questionable",
-   "injuryDate": "2026-12-30T23:16Z",
-   "jersey": "29",
-   "name": "Marcus Epps",
-   "pos": "S",
    "status": "Active"
   },
   {
@@ -631,7 +631,7 @@
    "group": "defense",
    "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4426331.png",
    "injury": "Questionable",
-   "injuryDate": "2026-12-30T23:20Z",
+   "injuryDate": "2027-01-01T04:03Z",
    "jersey": "3",
    "name": "Nolan Smith Jr.",
    "pos": "LB",
@@ -669,8 +669,8 @@
    "exp": 5,
    "group": "defense",
    "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4245185.png",
-   "injury": "Questionable",
-   "injuryDate": "2026-12-29T12:07Z",
+   "injury": null,
+   "injuryDate": null,
    "jersey": "2",
    "name": "Riq Woolen",
    "pos": "CB",
@@ -729,7 +729,7 @@
    "status": "Day-To-Day"
   },
   {
-   "age": 29,
+   "age": 30,
    "espnId": "3917657",
    "exp": 7,
    "group": "injuredReserveOrOut",
@@ -739,6 +739,19 @@
    "jersey": "53",
    "name": "Zack Baun",
    "pos": "LB",
+   "status": "Day-To-Day"
+  },
+  {
+   "age": 30,
+   "espnId": "3139368",
+   "exp": 8,
+   "group": "injuredReserveOrOut",
+   "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3139368.png",
+   "injury": "Injured Reserve",
+   "injuryDate": "2026-12-31T20:02Z",
+   "jersey": "29",
+   "name": "Marcus Epps",
+   "pos": "S",
    "status": "Day-To-Day"
   },
   {
@@ -1015,6 +1028,19 @@
    "status": "Practice Squad"
   },
   {
+   "age": 24,
+   "espnId": "4433901",
+   "exp": null,
+   "group": "practiceSquad",
+   "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4433901.png",
+   "injury": null,
+   "injuryDate": null,
+   "jersey": null,
+   "name": "Corey Rucker",
+   "pos": "WR",
+   "status": "Practice Squad"
+  },
+  {
    "age": 26,
    "espnId": "4361426",
    "exp": 4,
@@ -1067,5 +1093,5 @@
    "status": "Practice Squad"
   }
  ],
- "updated": "2026-12-31T07:00:52-05:00"
+ "updated": "2027-01-01T07:01:08-05:00"
 }

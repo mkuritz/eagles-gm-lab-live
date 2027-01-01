@@ -310,7 +310,7 @@
    "depthOrder": null,
    "depthPos": "OL",
    "espnId": null,
-   "injury": "Questionable",
+   "injury": null,
    "name": "Tyler Steen",
    "pos": "OL",
    "status": "Active"
@@ -409,7 +409,7 @@
    "depthOrder": 1,
    "depthPos": "RCB",
    "espnId": null,
-   "injury": "Questionable",
+   "injury": null,
    "name": "Riq Woolen",
    "pos": "DB",
    "status": "Active"
@@ -436,7 +436,7 @@
    "depthOrder": 1,
    "depthPos": "RILB",
    "espnId": null,
-   "injury": "Questionable",
+   "injury": null,
    "name": "Jihaad Campbell",
    "pos": "LB",
    "status": "Active"
@@ -487,13 +487,22 @@
    "status": "Inactive"
   },
   {
+   "depthOrder": 11,
+   "depthPos": "RWR",
+   "espnId": null,
+   "injury": null,
+   "name": "Emmanuel Henderson Jr.",
+   "pos": "WR",
+   "status": "Active"
+  },
+  {
    "depthOrder": 1,
    "depthPos": "SS",
    "espnId": 3139368,
-   "injury": "Questionable",
+   "injury": "IR",
    "name": "Marcus Epps",
    "pos": "DB",
-   "status": "Active"
+   "status": "Inactive"
   },
   {
    "depthOrder": 2,
@@ -653,6 +662,15 @@
    "depthPos": null,
    "espnId": null,
    "injury": null,
+   "name": "Corey Rucker",
+   "pos": "WR",
+   "status": "Active"
+  },
+  {
+   "depthOrder": null,
+   "depthPos": null,
+   "espnId": null,
+   "injury": null,
    "name": "Dean Clark",
    "pos": "DB",
    "status": "Active"
@@ -775,5 +793,5 @@
    "status": "Active"
   }
  ],
- "updated": "2026-12-31T07:00:57-05:00"
+ "updated": "2027-01-01T07:01:12-05:00"
 }
