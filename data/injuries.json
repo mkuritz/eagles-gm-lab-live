@@ -93,16 +93,6 @@
     "statusDate": "2026-12-29T22:37Z"
    },
    {
-    "espnId": "4685287",
-    "gameStatus": "Questionable",
-    "gsisId": "00-0040708",
-    "injury": "Neck",
-    "name": "Jihaad Campbell",
-    "pos": "LB",
-    "practice": "Limited Participation in Practice",
-    "statusDate": "2026-12-31T00:19Z"
-   },
-   {
     "espnId": "4360698",
     "gameStatus": "IR",
     "gsisId": null,
@@ -223,16 +213,6 @@
     "statusDate": "2026-12-30T23:17Z"
    },
    {
-    "espnId": "4245185",
-    "gameStatus": "Questionable",
-    "gsisId": "00-0037079",
-    "injury": "Quadricep",
-    "name": "Riq Woolen",
-    "pos": "CB",
-    "practice": "Limited Participation in Practice",
-    "statusDate": "2026-12-29T12:07Z"
-   },
-   {
     "espnId": "3929630",
     "gameStatus": "IR",
     "gsisId": null,
@@ -251,16 +231,6 @@
     "pos": "S",
     "practice": "",
     "statusDate": "2026-05-06T04:03Z"
-   },
-   {
-    "espnId": "4362805",
-    "gameStatus": "Questionable",
-    "gsisId": "00-0039001",
-    "injury": "Neck",
-    "name": "Tyler Steen",
-    "pos": "G",
-    "practice": "Limited Participation in Practice",
-    "statusDate": "2026-12-30T23:20Z"
    },
    {
     "espnId": "4431545",
@@ -285,5 +255,5 @@
   ],
   "week": 17
  },
- "updated": "2026-12-31T16:06:01-05:00"
+ "updated": "2026-12-31T19:06:02-05:00"
 }
