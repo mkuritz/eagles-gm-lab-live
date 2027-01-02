@@ -40,7 +40,7 @@
     "name": "DeVonta Smith",
     "pos": "WR",
     "practice": "Did Not Participate In Practice",
-    "statusDate": "2027-01-01T21:19Z"
+    "statusDate": "2027-01-01T17:23Z"
    },
    {
     "espnId": "4428850",
@@ -60,7 +60,7 @@
     "name": "Jalen Carter",
     "pos": "DT",
     "practice": "Limited Participation in Practice",
-    "statusDate": "2027-01-01T03:59Z"
+    "statusDate": "2027-01-02T01:04Z"
    },
    {
     "espnId": "4040715",
@@ -149,8 +149,8 @@
     "injury": "Foot",
     "name": "Kenny Moore II",
     "pos": "CB",
-    "practice": "Limited Participation in Practice",
-    "statusDate": "2027-01-01T22:24Z"
+    "practice": "Did Not Participate In Practice",
+    "statusDate": "2027-01-02T03:12Z"
    },
    {
     "espnId": "15797",
@@ -180,7 +180,7 @@
     "name": "Quinyon Mitchell",
     "pos": "CB",
     "practice": "Did Not Participate In Practice",
-    "statusDate": "2027-01-01T22:24Z"
+    "statusDate": "2027-01-02T01:14Z"
    },
    {
     "espnId": "3929630",
@@ -225,5 +225,5 @@
   ],
   "week": 17
  },
- "updated": "2027-01-01T19:05:48-05:00"
+ "updated": "2027-01-02T07:00:52-05:00"
 }
