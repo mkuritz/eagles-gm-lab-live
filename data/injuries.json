@@ -30,7 +30,7 @@
     "name": "Darius Cooper",
     "pos": "WR",
     "practice": "Limited Participation in Practice",
-    "statusDate": "2027-01-01T00:36Z"
+    "statusDate": "2027-01-01T22:38Z"
    },
    {
     "espnId": "4241478",
@@ -54,7 +54,7 @@
    },
    {
     "espnId": "4685759",
-    "gameStatus": "Questionable",
+    "gameStatus": "Doubtful",
     "gsisId": "00-0038386",
     "injury": "Hand",
     "name": "Jalen Carter",
@@ -134,33 +134,23 @@
    },
    {
     "espnId": "4334215",
-    "gameStatus": "Questionable",
+    "gameStatus": "Out",
     "gsisId": "00-0034429",
     "injury": "Knee",
     "name": "Jordan Mailata",
     "pos": "OT",
     "practice": "Did Not Participate In Practice",
-    "statusDate": "2026-12-30T23:17Z"
+    "statusDate": "2027-01-01T22:24Z"
    },
    {
     "espnId": "4218312",
-    "gameStatus": "Questionable",
+    "gameStatus": "Out",
     "gsisId": "00-0033393",
     "injury": "Foot",
     "name": "Kenny Moore II",
     "pos": "CB",
     "practice": "Limited Participation in Practice",
-    "statusDate": "2026-12-30T23:20Z"
-   },
-   {
-    "espnId": "4035624",
-    "gameStatus": "Questionable",
-    "gsisId": "00-0037002",
-    "injury": "Ankle",
-    "name": "Landon Dickerson",
-    "pos": "G",
-    "practice": "Limited Participation in Practice",
-    "statusDate": "2026-12-30T23:19Z"
+    "statusDate": "2027-01-01T22:24Z"
    },
    {
     "espnId": "15797",
@@ -183,34 +173,14 @@
     "statusDate": "2026-12-31T20:02Z"
    },
    {
-    "espnId": "4362116",
-    "gameStatus": "Questionable",
-    "gsisId": "00-0038412",
-    "injury": "Groin",
-    "name": "Moro Ojomo",
-    "pos": "DT",
-    "practice": "Limited Participation in Practice",
-    "statusDate": "2026-12-30T23:18Z"
-   },
-   {
-    "espnId": "4426331",
-    "gameStatus": "Questionable",
-    "gsisId": "00-0039013",
-    "injury": "Elbow",
-    "name": "Nolan Smith Jr.",
-    "pos": "LB",
-    "practice": "Limited Participation in Practice",
-    "statusDate": "2027-01-01T04:03Z"
-   },
-   {
     "espnId": "4686273",
-    "gameStatus": "Questionable",
+    "gameStatus": "Out",
     "gsisId": "00-0039888",
     "injury": "Shoulder",
     "name": "Quinyon Mitchell",
     "pos": "CB",
     "practice": "Did Not Participate In Practice",
-    "statusDate": "2026-12-30T23:17Z"
+    "statusDate": "2027-01-01T22:24Z"
    },
    {
     "espnId": "3929630",
@@ -234,13 +204,13 @@
    },
    {
     "espnId": "4431545",
-    "gameStatus": "Questionable",
+    "gameStatus": "Out",
     "gsisId": "00-0039746",
     "injury": "Abdomen",
     "name": "Will Shipley",
     "pos": "RB",
     "practice": "Did Not Participate In Practice",
-    "statusDate": "2027-01-01T00:32Z"
+    "statusDate": "2027-01-01T22:40Z"
    },
    {
     "espnId": "3917657",
@@ -255,5 +225,5 @@
   ],
   "week": 17
  },
- "updated": "2027-01-01T18:06:24-05:00"
+ "updated": "2027-01-01T19:05:48-05:00"
 }
